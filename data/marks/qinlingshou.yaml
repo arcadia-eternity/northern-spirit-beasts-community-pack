@@ -1,0 +1,83 @@
+- id: mark_ability_lingqin
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  tags:
+  - ability
+  behaviors:
+  - useId: block-freeze
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: block-freeze
+  - useId: gain-ten-rage-after-undamaged-round
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: gain-ten-rage-after-undamaged-round
+  effect:
+  - effect_mark_immune_status
+- id: mark_emblem_hanshuang
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  tags:
+  - emblem
+  behaviors:
+  - useId: grant-frost-field-on-entry
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: grant-frost-field-on-entry
+- id: mark_hanshuanglingyu
+  tags:
+  - area
+  config:
+    persistent: true
+    transferOnSwitch: true
+    inheritOnFaint: true
+    stackable: false
+  behaviors:
+  - useId: increase-critical-damage-fifteen-percent-below-half
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: increase-critical-damage-fifteen-percent-below-half
+- id: mark_shuangling
+  config:
+    persistent: false
+    duration: 5
+    durationClock:
+      kind: globalRound
+    stackable: false
+    stackStrategy: refresh
+  effect:
+  - effect_mark_immune_exceptional
+  - effect_mark_skill_sure_hit
+- id: mark_xuemaidongjie
+  config:
+    persistent: false
+    duration: 5
+    durationClock:
+      kind: globalRound
+    stackable: false
+    stackStrategy: refresh
+  effect:
+  - effect_mark_prevent_owner_healing
+- id: mark_tianhandidong
+  config:
+    persistent: true
+    stackable: false
+  behaviors:
+  - useId: reduce-next-sorted-skill-priority-by-one
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: reduce-next-sorted-skill-priority-by-one

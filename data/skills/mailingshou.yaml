@@ -1,0 +1,196 @@
+- id: skill_paiji
+  element: Normal
+  category: Physical
+  power: 50
+  rage: 0
+  accuracy: 100
+  effect:
+  - effect_skill_reduce_opponent_spa_1_stage_5_percent
+- id: skill_jilang
+  element: Water
+  category: Special
+  power: 65
+  rage: 5
+  accuracy: 100
+  effect:
+  - effect_skill_reduce_opponent_atk_1_stage_5_percent
+- id: skill_ningxue
+  element: Water
+  category: Status
+  power: 0
+  rage: 10
+  accuracy: 100
+  effect:
+  - effect_skill_raise_spa_1_stage
+  behaviors:
+  - useId: pay-50-hp-for-extra-special-attack
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: pay-50-hp-for-extra-special-attack
+  target: self
+- id: skill_xueyi
+  element: Water
+  category: Status
+  power: 0
+  rage: 15
+  accuracy: 100
+  behaviors:
+  - useId: create-or-refill-blood-shield
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: create-or-refill-blood-shield
+  target: self
+  priority: 1
+- id: skill_xuemaijiliu
+  element: Water
+  category: Special
+  power: 75
+  rage: 15
+  accuracy: 100
+  behaviors:
+  - useId: pay-35-hp-for-50-power
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: pay-35-hp-for-50-power
+- id: skill_xuemaikuosan
+  element: Water
+  category: Physical
+  power: 80
+  rage: 15
+  accuracy: 100
+  behaviors:
+  - useId: pay-45-hp-for-60-damage
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: pay-45-hp-for-60-damage
+- id: skill_xueyong
+  element: Water
+  category: Status
+  power: 0
+  rage: 15
+  accuracy: 100
+  effect:
+  - effect_skill_add_mark_opponent_nishui
+- id: skill_penyong
+  element: Water
+  category: Special
+  power: 75
+  rage: 15
+  accuracy: 100
+  behaviors:
+  - useId: add-hit-against-drowning
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: add-hit-against-drowning
+- id: skill_huanbu
+  element: Water
+  category: Status
+  power: 0
+  rage: 10
+  accuracy: 100
+  effect:
+  - effect_skill_reduce_opponent_spe_1_stage
+- id: skill_xuemaikuangtao
+  element: Water
+  category: Special
+  power: 100
+  rage: 40
+  accuracy: 100
+  behaviors:
+  - useId: pay-55-hp-for-65-percent-damage
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: pay-55-hp-for-65-percent-damage
+- id: skill_feixue
+  element: Water
+  category: Special
+  power: 110
+  rage: 45
+  accuracy: 100
+  behaviors:
+  - useId: pay-65-hp-for-75-crit
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: pay-65-hp-for-75-crit
+- id: skill_xuemailinghua
+  element: Water
+  category: Status
+  power: 0
+  rage: 20
+  accuracy: 100
+  effect:
+  - effect_skill_raise_def_1_stage
+  - effect_skill_add_mark_self_mianyiruohua_after_check
+  target: self
+- id: skill_haitianyise
+  element: Water
+  category: Climax
+  power: 175
+  rage: 100
+  accuracy: 100
+  effect:
+  - effect_skill_add_mark_self_mianyiyichang_for_3_turns_after_check
+  sureHit: true
+- id: skill_xuemaipenzhang
+  element: Water
+  category: Physical
+  power: 10
+  rage: 20
+  accuracy: 100
+  behaviors:
+  - useId: add-one-fifth-max-hp-damage
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: add-one-fifth-max-hp-damage
+- id: skill_xuemaixijing
+  element: Water
+  category: Status
+  power: 0
+  rage: 20
+  accuracy: 100
+  effect:
+  - effect_skill_opponent_clear_stage
+- id: skill_xuemainiliu
+  element: Water
+  category: Status
+  power: 0
+  rage: 10
+  accuracy: 100
+  behaviors:
+  - useId: fill-rage-pay-actual-gain
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: fill-rage-pay-actual-gain
+  target: self
+- id: skill_shenmai
+  element: Normal
+  category: Climax
+  power: 200
+  rage: 100
+  accuracy: 100
+  sureHit: true
+  behaviors:
+  - useId: minimum-200-direct-damage
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: minimum-200-direct-damage

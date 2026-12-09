@@ -1,0 +1,208 @@
+- id: skill_tida
+  element: Normal
+  category: Physical
+  power: 50
+  rage: 0
+  accuracy: 100
+  effect:
+  - effect_skill_reduce_opponent_def_1_stage_5_percent
+- id: skill_lvguang
+  element: Grass
+  category: Special
+  power: 65
+  rage: 5
+  accuracy: 100
+  effect:
+  - effect_skill_reduce_opponent_spd_1_stage_5_percent
+- id: skill_jinghua
+  element: Grass
+  category: Status
+  power: 0
+  rage: 20
+  accuracy: 100
+  effect:
+  - effect_skill_heal_self_quarter
+  target: self
+- id: skill_boduo
+  element: Normal
+  category: Physical
+  power: 70
+  rage: 10
+  accuracy: 100
+  behaviors:
+  - useId: inflict-wuli
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: inflict-wuli
+- id: skill_lingmuzhiguang
+  element: Normal
+  category: Special
+  power: 80
+  rage: 15
+  accuracy: 100
+  behaviors:
+  - useId: add-65-fixed-damage
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: add-65-fixed-damage
+- id: skill_xieli
+  element: Normal
+  category: Status
+  power: 0
+  rage: 20
+  accuracy: 100
+  effect:
+  - effect_skill_reduce_opponent_atk_1_stage
+  - effect_skill_reduce_opponent_spa_1_stage
+  target: opponent
+- id: skill_shengmingtongdao
+  element: Grass
+  category: Physical
+  power: 70
+  rage: 20
+  accuracy: 100
+  behaviors:
+  - useId: drain-13-percent-target-hp-up-to-100
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: drain-13-percent-target-hp-up-to-100
+- id: skill_shengminghongliu
+  element: Grass
+  category: Special
+  power: 75
+  rage: 20
+  accuracy: 100
+  behaviors:
+  - useId: inflict-hongliu
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: inflict-hongliu
+- id: skill_shengmingdaoliu
+  element: Grass
+  category: Physical
+  power: 75
+  rage: 20
+  accuracy: 100
+  behaviors:
+  - useId: pay-65-hp-gain-15-rage-above-half
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: pay-65-hp-gain-15-rage-above-half
+- id: skill_chunjingzhiye
+  element: Grass
+  category: Status
+  power: 0
+  rage: 20
+  accuracy: 100
+  effect:
+  - effect_skill_clear_self_negative_stage
+  target: self
+- id: skill_shengmingjiliu
+  element: Grass
+  category: Special
+  power: 75
+  rage: 15
+  accuracy: 100
+  behaviors:
+  - useId: drain-65-below-half-health
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: drain-65-below-half-health
+- id: skill_jinghuahuti
+  element: Grass
+  category: Status
+  power: 0
+  rage: 20
+  accuracy: 100
+  behaviors:
+  - useId: grant-jinghuahuti
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: grant-jinghuahuti
+  target: self
+- id: skill_tiancaojianglin
+  element: Grass
+  category: Climax
+  power: 175
+  rage: 100
+  accuracy: 100
+  behaviors:
+  - useId: heal-half-current-health
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: heal-half-current-health
+  sureHit: true
+- id: skill_shengmingfusu
+  element: Grass
+  category: Status
+  power: 0
+  rage: 40
+  accuracy: 100
+  effect:
+  - effect_skill_heal_self_quarter
+  behaviors:
+  - useId: grant-shengmingfusu
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: grant-shengmingfusu
+  target: self
+- id: skill_huiguiyuandian
+  element: Grass
+  category: Status
+  power: 0
+  rage: 40
+  accuracy: 100
+  behaviors:
+  - useId: heal-both-half-max-health
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: heal-both-half-max-health
+  target: self
+- id: skill_lingmu
+  element: Normal
+  category: Status
+  power: 0
+  rage: 20
+  accuracy: 100
+  behaviors:
+  - useId: grant-yichangfankui
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: grant-yichangfankui
+  target: self
+- id: skill_shenmu
+  element: Normal
+  category: Climax
+  power: 200
+  rage: 100
+  accuracy: 100
+  sureHit: true
+  behaviors:
+  - useId: minimum-200-direct-damage
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: minimum-200-direct-damage

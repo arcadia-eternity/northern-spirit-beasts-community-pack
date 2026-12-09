@@ -1,0 +1,101 @@
+- id: mark_ability_xueyi
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  tags:
+  - ability
+  behaviors:
+  - useId: heal-35-on-dodge
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: heal-35-on-dodge
+  effect:
+  - effect_mark_immune_status
+- id: mark_emblem_kongyu
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  tags:
+  - emblem
+  behaviors:
+  - useId: grant-sky-domain-on-entry
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: grant-sky-domain-on-entry
+- id: mark_tengfei
+  config:
+    persistent: true
+  behaviors:
+  - useId: gain-altitude-on-noncritical-hit
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: gain-altitude-on-noncritical-hit
+- id: mark_shengkong
+  config:
+    persistent: true
+    stackable: true
+    maxStacks: 4
+    stackStrategy: stack
+  behaviors:
+  - useId: add-15-evasion-per-altitude-and-clear-on-critical-hit
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: add-15-evasion-per-altitude-and-clear-on-critical-hit
+- id: mark_kongbu
+  config:
+    duration: 1
+    persistent: false
+    durationClock:
+      kind: globalRound
+      start: nextRound
+  behaviors:
+  - useId: prevent-and-reflect-35-percent-next-round
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: prevent-and-reflect-35-percent-next-round
+- id: mark_caihongyu
+  config:
+    persistent: true
+  behaviors:
+  - useId: lose-100-hp-when-dealing-critical-hit
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: lose-100-hp-when-dealing-critical-hit
+- id: mark_lingkonglingyu
+  config:
+    persistent: true
+    transferOnSwitch: true
+    inheritOnFaint: true
+  behaviors:
+  - useId: add-15-evasion-below-half-hp
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: add-15-evasion-below-half-hp
+- id: mark_yinyueyinji
+  config:
+    persistent: true
+    transferOnSwitch: true
+    inheritOnFaint: true
+  behaviors:
+  - useId: grant-70-evasion-on-entry-round
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: grant-70-evasion-on-entry-round

@@ -1,0 +1,197 @@
+- id: skill_pusha
+  element: Normal
+  category: Physical
+  power: 50
+  rage: 0
+  accuracy: 100
+  effect:
+  - effect_skill_reduce_opponent_def_1_stage_5_percent
+- id: skill_bingfeng
+  element: Ice
+  category: Special
+  power: 65
+  rage: 5
+  accuracy: 100
+  effect:
+  - effect_skill_reduce_opponent_spa_1_stage_5_percent
+- id: skill_zhihan
+  element: Ice
+  category: Status
+  power: 0
+  rage: 10
+  accuracy: 100
+  target: self
+  effect:
+  - effect_skill_raise_atk_1_stage
+- id: skill_qinlingdongjie
+  element: Ice
+  category: Physical
+  power: 70
+  rage: 20
+  accuracy: 100
+  priority: 1
+  behaviors:
+  - useId: freeze-30-or-guaranteed-against-stage-above-two
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: freeze-30-or-guaranteed-against-stage-above-two
+- id: skill_hanbingjienan
+  element: Ice
+  category: Physical
+  power: 90
+  rage: 20
+  accuracy: 100
+  effect:
+  - effect_skill_sure_crit_if_opponent_bingdong
+- id: skill_hanfengcigu
+  element: Ice
+  category: Status
+  power: 0
+  rage: 15
+  accuracy: 100
+  behaviors:
+  - useId: apply-frostbite-on-hit
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: apply-frostbite-on-hit
+- id: skill_hanbingzhui
+  element: Ice
+  category: Special
+  power: 90
+  rage: 20
+  accuracy: 100
+  behaviors:
+  - useId: add-100-damage-against-frostbite
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: add-100-damage-against-frostbite
+- id: skill_hanbingxueci
+  element: Ice
+  category: Physical
+  power: 85
+  rage: 20
+  accuracy: 100
+  behaviors:
+  - useId: apply-strong-bleed-and-heal-50-if-present
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: apply-strong-bleed-and-heal-50-if-present
+- id: skill_shuangling
+  element: Ice
+  category: Status
+  power: 0
+  rage: 20
+  accuracy: 100
+  target: self
+  behaviors:
+  - useId: grant-frost-spirit
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: grant-frost-spirit
+- id: skill_xuemaidongjie
+  element: Ice
+  category: Physical
+  power: 100
+  rage: 20
+  accuracy: 100
+  behaviors:
+  - useId: apply-frozen-blood
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: apply-frozen-blood
+- id: skill_rulvbobing
+  element: Ice
+  category: Status
+  power: 0
+  rage: 10
+  accuracy: 100
+  effect:
+  - effect_skill_reduce_opponent_spe_1_stage
+- id: skill_bingdongkongjian
+  element: Ice
+  category: Physical
+  power: 115
+  rage: 25
+  accuracy: 100
+  sureHit: true
+- id: skill_tianhandidong
+  element: Ice
+  category: Climax
+  power: 175
+  rage: 100
+  accuracy: 100
+  behaviors:
+  - useId: apply-next-skill-priority-penalty
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: apply-next-skill-priority-penalty
+- id: skill_qinlingjuexing
+  element: Ice
+  category: Status
+  power: 0
+  rage: 20
+  accuracy: 100
+  target: self
+  effect:
+  - effect_skill_raise_atk_1_stage
+  - effect_skill_raise_spd_1_stage
+- id: skill_qinlingzhixi
+  element: Ice
+  category: Special
+  power: 90
+  rage: 20
+  accuracy: 100
+  behaviors:
+  - useId: clear-negative-stages-and-heal-seven-percent-per-level
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: clear-negative-stages-and-heal-seven-percent-per-level
+- id: skill_qinlingzhiying
+  element: Ice
+  category: Physical
+  power: 70
+  rage: 20
+  accuracy: 100
+  behaviors:
+  - useId: raise-speed-30-or-guaranteed-against-frostbite
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: raise-speed-30-or-guaranteed-against-frostbite
+  - useId: apply-frostbite-70-percent
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: apply-frostbite-70-percent
+- id: skill_shenqin
+  element: Normal
+  category: Climax
+  power: 200
+  rage: 100
+  accuracy: 100
+  sureHit: true
+  behaviors:
+  - useId: minimum-200-direct-damage
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: minimum-200-direct-damage

@@ -1,0 +1,105 @@
+- id: mark_ability_linghuan
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  tags:
+  - ability
+  behaviors:
+  - useId: effect_ability_double_rage_store_overflow_and_transfer_half
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: effect_ability_double_rage_store_overflow_and_transfer_half
+  effect:
+  - effect_mark_immune_status
+- id: mark_emblem_liehuo
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  tags:
+  - emblem
+  behaviors:
+  - useId: effect_emblem_add_liehuolingyu_on_entry
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: effect_emblem_add_liehuolingyu_on_entry
+- id: mark_jihuo
+  config:
+    duration: 3
+    stackStrategy: refresh
+  effect:
+  - effect_mark_add_rage_10_per_turn
+- id: mark_bumielieyan
+  config:
+    isShield: true
+    persistent: true
+    stackable: true
+    maxStacks: 150
+    stackStrategy: replace
+  behaviors:
+  - useId: effect_mark_add_rage_35_on_shield_removal
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: effect_mark_add_rage_35_on_shield_removal
+- id: mark_liehuo
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    stackStrategy: refresh
+  behaviors:
+  - useId: effect_mark_raise_def_spd_70
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: effect_mark_raise_def_spd_70
+- id: mark_tisu
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    stackStrategy: refresh
+  behaviors:
+  - useId: effect_mark_raise_spe_35
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: effect_mark_raise_spe_35
+- id: mark_menghuo
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    stackStrategy: refresh
+  behaviors:
+  - useId: effect_mark_raise_atk_spa_35
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: effect_mark_raise_atk_spa_35
+- id: mark_chucunnuqi
+  config:
+    persistent: true
+    stackable: true
+    maxStacks: 100
+    stackStrategy: stack
+- id: mark_liehuolingyu
+  config:
+    persistent: true
+    transferOnSwitch: true
+    inheritOnFaint: true
+    stackStrategy: refresh
+  behaviors:
+  - useId: effect_mark_add_rage_10_at_turn_end_below_half_hp
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: effect_mark_add_rage_10_at_turn_end_below_half_hp

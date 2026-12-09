@@ -1,0 +1,64 @@
+- id: mark_ability_lingmai
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  tags:
+  - ability
+  behaviors:
+  - useId: fill-rage-at-one-hp
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: fill-rage-at-one-hp
+  - useId: block-critical-damage-with-blood-shield
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: block-critical-damage-with-blood-shield
+  effect:
+  - effect_mark_immune_status
+- id: mark_emblem_chaoxi
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  tags:
+  - emblem
+  behaviors:
+  - useId: grant-tide-on-entry
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: grant-tide-on-entry
+- id: mark_xueyi
+  config:
+    isShield: true
+    persistent: true
+    stackable: true
+    maxStacks: 2147483647
+    stackStrategy: replace
+  behaviors:
+  - useId: hold-overflow-and-end-at-one-hp
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: hold-overflow-and-end-at-one-hp
+- id: mark_chaoxilingyu
+  config:
+    persistent: true
+    transferOnSwitch: true
+    inheritOnFaint: true
+  behaviors:
+  - useId: add-40-damage-below-half-hp
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: add-40-damage-below-half-hp
+  tags:
+  - area

@@ -1,0 +1,179 @@
+- id: skill_tupo
+  element: Normal
+  category: Physical
+  power: 50
+  rage: 0
+  accuracy: 100
+  effect:
+  - effect_skill_reduce_opponent_def_1_stage_5_percent
+- id: skill_chiti
+  element: Fire
+  category: Special
+  power: 65
+  rage: 5
+  accuracy: 100
+  effect:
+  - effect_skill_reduce_opponent_spa_1_stage_5_percent
+- id: skill_huanyan
+  element: Fire
+  category: Status
+  power: 0
+  rage: 10
+  accuracy: 100
+  effect:
+  - effect_skill_raise_atk_1_stage
+  target: self
+- id: skill_huoyingwuzong
+  element: Fire
+  category: Physical
+  power: 70
+  rage: 15
+  accuracy: 100
+  priority: 1
+- id: skill_nuyanzhao
+  element: Fire
+  category: Physical
+  power: 85
+  rage: 15
+  accuracy: 100
+  effect:
+  - effect_skill_add_rage_25
+- id: skill_huankonghuo
+  element: Fire
+  category: Special
+  power: 90
+  rage: 25
+  accuracy: 100
+  behaviors:
+  - useId: effect_skill_add_power_50_if_rage_above_50
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: effect_skill_add_power_50_if_rage_above_50
+- id: skill_shayan
+  element: Fire
+  category: Status
+  power: 0
+  rage: 10
+  accuracy: 100
+  effect:
+  - effect_skill_raise_spa_1_stage
+  target: self
+- id: skill_shiyanlian
+  element: Fire
+  category: Special
+  power: 90
+  rage: 20
+  accuracy: 100
+  effect:
+  - effect_skill_clear_self_negative_stage
+- id: skill_baoyantu
+  element: Fire
+  category: Physical
+  power: 110
+  rage: 25
+  accuracy: 100
+  ignoreOpponentStageStrategy: positive
+- id: skill_jihuozhisu
+  element: Fire
+  category: Status
+  power: 0
+  rage: 15
+  accuracy: 100
+  effect:
+  - effect_skill_raise_spe_1_stage
+  behaviors:
+  - useId: effect_skill_add_mark_self_jihuo
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: effect_skill_add_mark_self_jihuo
+  target: self
+- id: skill_huanlingtuxi
+  element: Normal
+  category: Physical
+  power: 110
+  rage: 25
+  accuracy: 100
+  sureHit: true
+- id: skill_bumielieyan
+  element: Fire
+  category: Status
+  power: 0
+  rage: 20
+  accuracy: 100
+  behaviors:
+  - useId: effect_skill_add_self_shield_150_and_defenses_70
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: effect_skill_add_self_shield_150_and_defenses_70
+  target: self
+- id: skill_fenhuotianqu
+  element: Fire
+  category: Climax
+  power: 175
+  rage: 100
+  accuracy: 100
+  behaviors:
+  - useId: effect_skill_add_damage_equal_to_stored_rage_before_payment
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: effect_skill_add_damage_equal_to_stored_rage_before_payment
+  sureHit: true
+- id: skill_huanyingchilian
+  element: Fire
+  category: Physical
+  power: 140
+  rage: 40
+  accuracy: 100
+  behaviors:
+  - useId: effect_skill_add_mark_self_tisu_35
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: effect_skill_add_mark_self_tisu_35
+- id: skill_menghuoranshao
+  element: Fire
+  category: Status
+  power: 0
+  rage: 20
+  accuracy: 100
+  effect:
+  - effect_skill_raise_atk_spa_1_stage
+  behaviors:
+  - useId: effect_skill_add_mark_self_menghuo
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: effect_skill_add_mark_self_menghuo
+  target: self
+- id: skill_huanlingchengjie
+  element: Fire
+  category: Special
+  power: 110
+  rage: 30
+  accuracy: 100
+  effect:
+  - effect_skill_add_mark_opponent_shaoshang_50_percent
+- id: skill_shenhuan
+  element: Normal
+  category: Climax
+  power: 200
+  rage: 100
+  accuracy: 100
+  sureHit: true
+  behaviors:
+  - useId: minimum-200-direct-damage
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: minimum-200-direct-damage

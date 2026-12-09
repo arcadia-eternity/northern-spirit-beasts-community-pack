@@ -1,0 +1,190 @@
+- id: skill_yingjiao
+  element: Normal
+  category: Physical
+  power: 50
+  rage: 0
+  accuracy: 100
+  effect:
+  - effect_skill_reduce_opponent_spa_1_stage_5_percent
+- id: skill_fazhou
+  element: Ground
+  category: Special
+  power: 65
+  rage: 5
+  accuracy: 100
+  effect:
+  - effect_skill_reduce_opponent_atk_1_stage_5_percent
+- id: skill_dihu
+  element: Ground
+  category: Status
+  power: 0
+  rage: 10
+  accuracy: 100
+  effect:
+  - effect_skill_raise_def_1_stage
+  target: self
+- id: skill_nuyi
+  element: Ground
+  category: Physical
+  power: 70
+  rage: 15
+  accuracy: 100
+  behaviors:
+  - useId: apply-next-round-attack-drops
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: apply-next-round-attack-drops
+- id: skill_dizhen
+  element: Ground
+  category: Physical
+  power: 80
+  rage: 15
+  accuracy: 100
+  behaviors:
+  - useId: increase-damage-against-weakened-target
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: increase-damage-against-weakened-target
+- id: skill_qiangzhenbo
+  element: Ground
+  category: Special
+  power: 80
+  rage: 25
+  accuracy: 100
+  behaviors:
+  - useId: stun-more-often-against-full-hp
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: stun-more-often-against-full-hp
+- id: skill_diyuehujia
+  element: Ground
+  category: Status
+  power: 0
+  rage: 20
+  accuracy: 100
+  behaviors:
+  - useId: grant-earth-moon-armor
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: grant-earth-moon-armor
+  target: self
+- id: skill_dixian
+  element: Ground
+  category: Special
+  power: 85
+  rage: 20
+  accuracy: 100
+  behaviors:
+  - useId: apply-ground-collapse-on-nonconsecutive-use
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: apply-ground-collapse-on-nonconsecutive-use
+- id: skill_yuelingfanbu
+  element: Ground
+  category: Physical
+  power: 90
+  rage: 20
+  accuracy: 100
+  effect:
+  - effect_skill_heal_25_percent_damage_dealt
+- id: skill_jiayu
+  element: Ground
+  category: Special
+  power: 95
+  rage: 25
+  accuracy: 100
+  effect:
+  - effect_skill_raise_self_atk_1_stage_50_percent
+- id: skill_lingyuedixi
+  element: Ground
+  category: Physical
+  power: 110
+  rage: 25
+  accuracy: 100
+  sureHit: true
+- id: skill_lingyuejinghua
+  element: Ground
+  category: Status
+  power: 0
+  rage: 15
+  accuracy: 100
+  effect:
+  - effect_skill_clear_self_negative_stage
+  target: self
+- id: skill_shanbengdilie
+  element: Ground
+  category: Climax
+  power: 170
+  rage: 100
+  accuracy: 100
+  behaviors:
+  - useId: grant-next-round-moon-armor
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: grant-next-round-moon-armor
+  sureHit: true
+- id: skill_juedituxi
+  element: Ground
+  category: Physical
+  power: 100
+  rage: 30
+  accuracy: 100
+  effect:
+  - effect_skill_min_damage_100
+  behaviors:
+  - useId: apply-strong-bleed
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: apply-strong-bleed
+- id: skill_yuelingzhizhu
+  element: Ground
+  category: Status
+  power: 0
+  rage: 20
+  accuracy: 100
+  target: self
+  effect:
+  - effect_skill_raise_def_1_stage
+  - effect_skill_raise_spd_1_stage
+- id: skill_yuelingxisheng
+  element: Ground
+  category: Status
+  power: 0
+  rage: 10
+  accuracy: 100
+  behaviors:
+  - useId: sacrifice-hp-to-weaken-highest-two-stats
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: sacrifice-hp-to-weaken-highest-two-stats
+  target: opponent
+- id: skill_shenyue
+  element: Normal
+  category: Climax
+  power: 200
+  rage: 100
+  accuracy: 100
+  sureHit: true
+  behaviors:
+  - useId: minimum-200-direct-damage
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: minimum-200-direct-damage

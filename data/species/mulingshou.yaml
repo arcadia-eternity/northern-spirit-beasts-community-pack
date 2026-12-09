@@ -1,0 +1,149 @@
+id: pet_mulingshou
+num: 301
+element: Grass
+baseStats:
+  hp: 200
+  atk: 155
+  def: 185
+  spa: 160
+  spd: 180
+  spe: 155
+heightRange:
+- 110
+- 115
+weightRange:
+- 65
+- 70
+genderRatio:
+- 0
+- 10
+ability:
+- $ref:
+    projectId: northern-spirit-beasts-community
+    kind: mark
+    id: mark_ability_muling
+emblem:
+- $ref:
+    projectId: northern-spirit-beasts-community
+    kind: mark
+    id: mark_emblem_fusu
+learnable_skills:
+- skill_id:
+    $ref:
+      projectId: northern-spirit-beasts-community
+      kind: skill
+      id: skill_tida
+  level: 1
+  hidden: false
+- skill_id:
+    $ref:
+      projectId: northern-spirit-beasts-community
+      kind: skill
+      id: skill_lvguang
+  level: 5
+  hidden: false
+- skill_id:
+    $ref:
+      projectId: northern-spirit-beasts-community
+      kind: skill
+      id: skill_jinghua
+  level: 10
+  hidden: false
+- skill_id:
+    $ref:
+      projectId: northern-spirit-beasts-community
+      kind: skill
+      id: skill_boduo
+  level: 15
+  hidden: false
+- skill_id:
+    $ref:
+      projectId: northern-spirit-beasts-community
+      kind: skill
+      id: skill_lingmuzhiguang
+  level: 20
+  hidden: false
+- skill_id:
+    $ref:
+      projectId: northern-spirit-beasts-community
+      kind: skill
+      id: skill_xieli
+  level: 25
+  hidden: false
+- skill_id:
+    $ref:
+      projectId: northern-spirit-beasts-community
+      kind: skill
+      id: skill_shengmingtongdao
+  level: 30
+  hidden: false
+- skill_id:
+    $ref:
+      projectId: northern-spirit-beasts-community
+      kind: skill
+      id: skill_shengminghongliu
+  level: 35
+  hidden: false
+- skill_id:
+    $ref:
+      projectId: northern-spirit-beasts-community
+      kind: skill
+      id: skill_shengmingdaoliu
+  level: 40
+  hidden: false
+- skill_id:
+    $ref:
+      projectId: northern-spirit-beasts-community
+      kind: skill
+      id: skill_chunjingzhiye
+  level: 45
+  hidden: false
+- skill_id:
+    $ref:
+      projectId: northern-spirit-beasts-community
+      kind: skill
+      id: skill_shengmingjiliu
+  level: 50
+  hidden: false
+- skill_id:
+    $ref:
+      projectId: northern-spirit-beasts-community
+      kind: skill
+      id: skill_jinghuahuti
+  level: 55
+  hidden: false
+- skill_id:
+    $ref:
+      projectId: northern-spirit-beasts-community
+      kind: skill
+      id: skill_tiancaojianglin
+  level: 60
+  hidden: false
+- skill_id:
+    $ref:
+      projectId: northern-spirit-beasts-community
+      kind: skill
+      id: skill_shengmingfusu
+  level: 60
+  hidden: true
+- skill_id:
+    $ref:
+      projectId: northern-spirit-beasts-community
+      kind: skill
+      id: skill_huiguiyuandian
+  level: 60
+  hidden: true
+- skill_id:
+    $ref:
+      projectId: northern-spirit-beasts-community
+      kind: skill
+      id: skill_lingmu
+  level: 60
+  hidden: true
+- skill_id:
+    $ref:
+      projectId: northern-spirit-beasts-community
+      kind: skill
+      id: skill_shenmu
+  level: 60
+  hidden: true

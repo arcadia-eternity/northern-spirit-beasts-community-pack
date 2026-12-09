@@ -1,0 +1,211 @@
+- id: pet_qinlingshou
+  target:
+    kind: species
+    id: pet_qinlingshou
+  icon: qinlingshou-icon
+  portrait: qinlingshou-portrait
+  cry: qinlingshou-cry
+  battle:
+    renderer: seer2-swf
+    source: qinlingshou-fight
+    fallback: qinlingshou-portrait
+- id: mark_ability_lingqin
+  target:
+    kind: marks
+    id: mark_ability_lingqin
+  icon:
+    namespace: base
+    id: mark:default-ability
+- id: mark_emblem_hanshuang
+  target:
+    kind: marks
+    id: mark_emblem_hanshuang
+  icon:
+    namespace: base
+    id: mark:default-emblem
+- id: mark_hanshuanglingyu
+  target:
+    kind: marks
+    id: mark_hanshuanglingyu
+  icon: icon-3573
+- id: mark_shuangling
+  target:
+    kind: marks
+    id: mark_shuangling
+  icon: icon-3574
+- id: mark_xuemaidongjie
+  target:
+    kind: marks
+    id: mark_xuemaidongjie
+  icon: icon-3575
+- id: mark_tianhandidong
+  target:
+    kind: marks
+    id: mark_tianhandidong
+  icon: icon-3576
+- id: skill_pusha
+  target:
+    kind: skills
+    id: skill_pusha
+  sfx:
+    namespace: base
+    id: skillSound:10_1_003
+  vfx:
+    namespace: base
+    id: skillVfx:01_1_004
+- id: skill_bingfeng
+  target:
+    kind: skills
+    id: skill_bingfeng
+  sfx:
+    namespace: base
+    id: skillSound:10_2_002
+  vfx:
+    namespace: base
+    id: skillVfx:10_2_008
+- id: skill_zhihan
+  target:
+    kind: skills
+    id: skill_zhihan
+  sfx:
+    namespace: base
+    id: skillSound:10_3_003
+  vfx:
+    namespace: base
+    id: skillVfx:10_3_010
+- id: skill_qinlingdongjie
+  target:
+    kind: skills
+    id: skill_qinlingdongjie
+  sfx:
+    namespace: base
+    id: skillSound:10_2_001
+  vfx:
+    namespace: base
+    id: skillVfx:10_1_014
+- id: skill_hanbingjienan
+  target:
+    kind: skills
+    id: skill_hanbingjienan
+  sfx:
+    namespace: base
+    id: skillSound:10_1_001
+  vfx:
+    namespace: base
+    id: skillVfx:10_1_014
+- id: skill_hanfengcigu
+  target:
+    kind: skills
+    id: skill_hanfengcigu
+  sfx:
+    namespace: base
+    id: skillSound:10_3_001
+  vfx:
+    namespace: base
+    id: skillVfx:10_3_010
+- id: skill_hanbingzhui
+  target:
+    kind: skills
+    id: skill_hanbingzhui
+  sfx:
+    namespace: base
+    id: skillSound:10_2_001
+  vfx:
+    namespace: base
+    id: skillVfx:10_2_008
+- id: skill_hanbingxueci
+  target:
+    kind: skills
+    id: skill_hanbingxueci
+  sfx:
+    namespace: base
+    id: skillSound:10_1_003
+  vfx:
+    namespace: base
+    id: skillVfx:10_1_014
+- id: skill_shuangling
+  target:
+    kind: skills
+    id: skill_shuangling
+  sfx:
+    namespace: base
+    id: skillSound:10_3_003
+  vfx:
+    namespace: base
+    id: skillVfx:10_3_010
+- id: skill_xuemaidongjie
+  target:
+    kind: skills
+    id: skill_xuemaidongjie
+  sfx:
+    namespace: base
+    id: skillSound:10_1_002
+  vfx:
+    namespace: base
+    id: skillVfx:10_1_014
+- id: skill_rulvbobing
+  target:
+    kind: skills
+    id: skill_rulvbobing
+  sfx:
+    namespace: base
+    id: skillSound:10_3_001
+  vfx:
+    namespace: base
+    id: skillVfx:10_3_010
+- id: skill_bingdongkongjian
+  target:
+    kind: skills
+    id: skill_bingdongkongjian
+  sfx:
+    namespace: base
+    id: skillSound:10_1_003
+  vfx:
+    namespace: base
+    id: skillVfx:10_1_014
+- id: skill_tianhandidong
+  target:
+    kind: skills
+    id: skill_tianhandidong
+  sfx: sfx-12594
+  vfx:
+    namespace: base
+    id: skillVfx:13_3_011
+- id: skill_qinlingjuexing
+  target:
+    kind: skills
+    id: skill_qinlingjuexing
+  sfx:
+    namespace: base
+    id: skillSound:10_3_002
+  vfx:
+    namespace: base
+    id: skillVfx:10_3_010
+- id: skill_qinlingzhixi
+  target:
+    kind: skills
+    id: skill_qinlingzhixi
+  sfx:
+    namespace: base
+    id: skillSound:10_2_001
+  vfx:
+    namespace: base
+    id: skillVfx:10_2_008
+- id: skill_qinlingzhiying
+  target:
+    kind: skills
+    id: skill_qinlingzhiying
+  sfx:
+    namespace: base
+    id: skillSound:10_1_003
+  vfx:
+    namespace: base
+    id: skillVfx:10_1_014
+- id: skill_shenqin
+  target:
+    kind: skills
+    id: skill_shenqin
+  sfx: sfx-12594
+  vfx:
+    namespace: base
+    id: skillVfx:01_1_004

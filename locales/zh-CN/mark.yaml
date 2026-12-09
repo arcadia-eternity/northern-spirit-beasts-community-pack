@@ -1,0 +1,150 @@
+mark_ability_muling:
+  name: 目灵
+  description: 免疫不良 体力＜13%时恢复自身最大体力的13%
+mark_emblem_fusu:
+  name: 复苏
+  description: 使自身获得复苏领域
+mark_shengmingfusu:
+  name: 生命复苏
+  description: 恢复下只出场精灵最大体力的25%
+mark_wuli:
+  name: 无力
+  description: 造成伤害减少25%
+mark_hongliu:
+  name: 洪流
+  description: 每回合受到55点伤害
+mark_jinghuahuti:
+  name: 精华护体
+  description: 前3回合受到物攻伤害减半 后2回合受到特攻伤害减半
+mark_yichangfankui:
+  name: 异常反馈
+  description: 行动成功时复制自身异常给对手
+mark_fusulingyu:
+  name: 复苏领域
+  description: 体力＜50%时恢复最大体力的9% 换场继承
+mark_ability_lingmai:
+  name: 灵脉
+  description: 使自身获得不良免疫 体力为1点时回满怒气 具有血衣时抵挡暴击伤害
+mark_emblem_chaoxi:
+  name: 潮汐
+  description: 出场时获得潮汐领域
+mark_xueyi:
+  name: 血衣
+  description: 结束时体力降至1点 抵挡等同于剩余层数的伤害
+mark_chaoxilingyu:
+  name: 潮汐领域
+  description: 体力＜50%时附加40点固伤 换场继承
+mark_ability_linghuan:
+  name: 灵幻
+  description: 使自身获得不良免疫 储存怒气 怒气获得量翻倍 主动换场时恢复下只精灵自身怒气的50%
+mark_emblem_liehuo:
+  name: 烈火
+  description: 出场时获得烈火领域
+mark_jihuo:
+  name: 疾火
+  description: 每回合恢复10点怒气
+mark_bumielieyan:
+  name: 不灭烈焰
+  description: 每层抵挡1点伤害 结束时恢复35点怒气
+mark_liehuo:
+  name: 烈火
+  description: 双防值增加70点
+mark_tisu:
+  name: 提速
+  description: 速度值增加35点
+mark_menghuo:
+  name: 猛火
+  description: 双攻值增加35点
+mark_chucunnuqi:
+  name: 储存怒气
+  description: 怒气＞100点时存储并恢复超额怒气 每层储存1点 最多100点
+mark_liehuolingyu:
+  name: 烈火领域
+  description: 体力＜50%时每回合恢复10点怒气
+mark_ability_lingqin:
+  name: 灵沁
+  description: 免疫冰冻 使自身获得不良免疫 没有受到伤害时恢复10点怒气
+mark_emblem_hanshuang:
+  name: 寒霜
+  description: 出场时获得寒霜领域
+mark_hanshuanglingyu:
+  name: 寒霜领域
+  description: 体力低于50%时暴击伤害增加15% 换场继承
+mark_shuangling:
+  name: 霜灵
+  description: 5回合免疫异常 所有技能必中
+mark_xuemaidongjie:
+  name: 血脉冻结
+  description: 5回合无法恢复体力
+mark_tianhandidong:
+  name: 天寒地冻
+  description: 下一个技能后制-1
+mark_ability_lingzhao:
+  name: 灵爪
+  description: 使自身获得不良免疫 受到暴击强化自身双攻1级
+mark_emblem_shamo:
+  name: 沙漠
+  description: 出场时获得沙漠领域
+mark_shazhou:
+  name: 沙咒
+  description: 受到暴击伤害提高35%
+mark_shabaotunshi:
+  name: 沙暴吞噬
+  description: 每层使下一次攻击造成伤害提高10%
+mark_songzang:
+  name: 送葬
+  description: 造成伤害增加60%
+mark_shapo:
+  name: 沙魄
+  description: 下一个技能必中且攻击技必定造成暴击
+mark_fazhou:
+  name: 法咒
+  description: 下回合开始时使双防降低1级
+mark_shamolingyu:
+  name: 沙漠领域
+  description: 体力＜50%时造成伤害提高15% 换场继承
+mark_ability_lingyue:
+  name: 灵月
+  description: 使自身获得不良免疫 受到暴击强化自身双防1级
+mark_emblem_didun:
+  name: 地盾
+  description: 出场时获得地盾领域
+mark_nuyi:
+  name: 奴役
+  description: 下回合开始时使双攻降低1级
+mark_diyuehujia:
+  name: 地月护甲
+  description: 每回合吸收65点伤害
+mark_dixian:
+  name: 地陷
+  description: 下回合攻击技能无效
+mark_yuelinghujia:
+  name: 月灵护甲
+  description: 下回合受到伤害减少60%
+mark_didunlingyu:
+  name: 地盾领域
+  description: 体力＜50%时受到伤害降低15% 换场继承
+mark_ability_xueyi:
+  name: 血翼
+  description: 使自身获得不良免疫 闪避时恢复35点体力
+mark_emblem_kongyu:
+  name: 空域
+  description: 出场时获得空域领域
+mark_tengfei:
+  name: 腾飞
+  description: 每受到1次攻击获得1层升空状态 最高4层
+mark_shengkong:
+  name: 升空
+  description: 每层闪避率提高15% 最高4层 受到暴击后消失
+mark_kongbu:
+  name: 空步
+  description: 下回合抵挡并反弹伤害的35% 无上限
+mark_caihongyu:
+  name: 彩虹羽
+  description: 若给对手造成暴击则自己失去100点体力
+mark_lingkonglingyu:
+  name: 灵空领域
+  description: 体力＜50%时闪避率提高15% 换场继承
+mark_yinyueyinji:
+  name: 银月印记
+  description: 使下一只上场的精灵第一回合获得70%的闪避率

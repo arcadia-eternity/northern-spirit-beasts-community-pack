@@ -1,0 +1,189 @@
+- id: skill_zhongquan
+  element: Normal
+  category: Physical
+  power: 50
+  rage: 0
+  accuracy: 100
+  effect:
+  - effect_skill_kadundudu_reduce_spe_10_percent
+- id: skill_zhenhou
+  element: Desert
+  category: Special
+  power: 65
+  rage: 5
+  accuracy: 100
+  effect:
+  - effect_skill_reduce_opponent_def_1_stage_10_percent
+- id: skill_shashipifu
+  element: Desert
+  category: Status
+  power: 0
+  rage: 10
+  accuracy: 100
+  target: self
+  effect:
+  - effect_skill_raise_atk_1_stage
+- id: skill_lingzhaofazhou
+  element: Desert
+  category: Special
+  power: 70
+  rage: 15
+  accuracy: 100
+  behaviors:
+  - useId: effect_skill_add_fazhou_to_target
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: effect_skill_add_fazhou_to_target
+- id: skill_shabaoquan
+  element: Desert
+  category: Physical
+  power: 80
+  rage: 15
+  accuracy: 100
+  behaviors:
+  - useId: effect_skill_gain_30_rage_if_target_has_stat_drop
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: effect_skill_gain_30_rage_if_target_has_stat_drop
+- id: skill_baolishaquan
+  element: Desert
+  category: Physical
+  power: 80
+  rage: 20
+  accuracy: 100
+  behaviors:
+  - useId: effect_skill_add_20_crit_rate_per_target_boost_stage
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: effect_skill_add_20_crit_rate_per_target_boost_stage
+- id: skill_zhimingshazhou
+  element: Desert
+  category: Special
+  power: 90
+  rage: 20
+  accuracy: 100
+  behaviors:
+  - useId: effect_skill_add_shazhou_to_target
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: effect_skill_add_shazhou_to_target
+- id: skill_xifuliusha
+  element: Desert
+  category: Physical
+  power: 90
+  rage: 20
+  accuracy: 100
+  effect:
+  - effect_skill_heal_25_percent_damage_dealt
+- id: skill_shashunshen
+  element: Desert
+  category: Physical
+  power: 60
+  rage: 15
+  accuracy: 100
+  priority: 1
+- id: skill_shalinglizhao
+  element: Desert
+  category: Physical
+  power: 110
+  rage: 25
+  accuracy: 100
+  sureHit: true
+- id: skill_shalingfenghua
+  element: Desert
+  category: Special
+  power: 90
+  rage: 20
+  accuracy: 100
+  behaviors:
+  - useId: effect_skill_petrify_10_percent_or_60_on_crit
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: effect_skill_petrify_10_percent_or_60_on_crit
+- id: skill_shabaotunshi
+  element: Desert
+  category: Status
+  power: 0
+  rage: 20
+  accuracy: 100
+  target: self
+  behaviors:
+  - useId: effect_skill_gain_shabaotunshi_per_cleared_negative_stage
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: effect_skill_gain_shabaotunshi_per_cleared_negative_stage
+- id: skill_shapubaimuzang
+  element: Desert
+  category: Climax
+  power: 170
+  rage: 100
+  accuracy: 100
+  sureHit: true
+  behaviors:
+  - useId: effect_skill_add_songzang_to_self
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: effect_skill_add_songzang_to_self
+- id: skill_buhuoshahun
+  element: Desert
+  category: Physical
+  power: 100
+  rage: 20
+  accuracy: 100
+  behaviors:
+  - useId: effect_skill_gain_shapo_on_defeat
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: effect_skill_gain_shapo_on_defeat
+- id: skill_zhaolingzhaohuan
+  element: Desert
+  category: Status
+  power: 0
+  rage: 20
+  accuracy: 100
+  target: self
+  effect:
+  - effect_skill_raise_atk_spa_1_stage
+- id: skill_huangquanshabao
+  element: Desert
+  category: Physical
+  power: 80
+  rage: 25
+  accuracy: 100
+  behaviors:
+  - useId: effect_skill_reduce_hp_to_one_add_lost_hp_power_max_514
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: effect_skill_reduce_hp_to_one_add_lost_hp_power_max_514
+- id: skill_shenzhao
+  element: Normal
+  category: Climax
+  power: 200
+  rage: 100
+  accuracy: 100
+  sureHit: true
+  behaviors:
+  - useId: minimum-200-direct-damage
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: minimum-200-direct-damage

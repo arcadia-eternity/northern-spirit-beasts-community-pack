@@ -1,0 +1,106 @@
+- id: mark_ability_muling
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  tags:
+  - ability
+  behaviors:
+  - useId: heal-13-percent-when-damaged-below-13-percent
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: heal-13-percent-when-damaged-below-13-percent
+  effect:
+  - effect_mark_immune_status
+- id: mark_emblem_fusu
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  tags:
+  - emblem
+  behaviors:
+  - useId: grant-fusulingyu-on-entry
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: grant-fusulingyu-on-entry
+- id: mark_shengmingfusu
+  config:
+    persistent: true
+    transferOnSwitch: true
+    inheritOnFaint: true
+  behaviors:
+  - useId: heal-next-entrant-quarter
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: heal-next-entrant-quarter
+- id: mark_wuli
+  config:
+    persistent: true
+  behaviors:
+  - useId: reduce-outgoing-attack-damage-25-percent
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: reduce-outgoing-attack-damage-25-percent
+- id: mark_hongliu
+  config:
+    duration: 3
+    persistent: false
+    stackable: true
+    maxStacks: 1
+    stackStrategy: refresh
+  behaviors:
+  - useId: take-55-damage-at-turn-end
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: take-55-damage-at-turn-end
+- id: mark_jinghuahuti
+  config:
+    duration: 5
+    persistent: false
+    stackable: true
+    maxStacks: 1
+    stackStrategy: refresh
+  behaviors:
+  - useId: halve-physical-then-special-damage
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: halve-physical-then-special-damage
+- id: mark_yichangfankui
+  config:
+    duration: 5
+    persistent: false
+    stackable: true
+    maxStacks: 1
+    stackStrategy: refresh
+  behaviors:
+  - useId: copy-statuses-on-successful-action
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: copy-statuses-on-successful-action
+- id: mark_fusulingyu
+  config:
+    persistent: true
+    transferOnSwitch: true
+    inheritOnFaint: true
+  behaviors:
+  - useId: heal-9-percent-below-half-at-turn-end
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: heal-9-percent-below-half-at-turn-end

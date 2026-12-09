@@ -1,0 +1,104 @@
+- id: mark_ability_lingyue
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  tags:
+  - ability
+  behaviors:
+  - useId: raise-defenses-after-critical-hit
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: raise-defenses-after-critical-hit
+  effect:
+  - effect_mark_immune_status
+- id: mark_emblem_didun
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  tags:
+  - emblem
+  behaviors:
+  - useId: grant-earth-shield-field-on-entry
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: grant-earth-shield-field-on-entry
+- id: mark_nuyi
+  config:
+    persistent: false
+    duration: 1
+    durationClock:
+      kind: globalRound
+      start: nextRound
+    stackable: true
+    maxStacks: 1
+    stackStrategy: refresh
+  behaviors:
+  - useId: lower-both-attacks-next-round
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: lower-both-attacks-next-round
+- id: mark_diyuehujia
+  config:
+    persistent: false
+    duration: 3
+    durationClock:
+      kind: globalRound
+    stackable: true
+    maxStacks: 1
+    stackStrategy: refresh
+  behaviors:
+  - useId: absorb-65-attack-damage-per-round
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: absorb-65-attack-damage-per-round
+- id: mark_dixian
+  config:
+    persistent: false
+    duration: 1
+    durationClock:
+      kind: globalRound
+      start: nextRound
+    stackable: true
+    maxStacks: 1
+    stackStrategy: refresh
+  effect:
+  - effect_mark_disable_attacking_skills_next_turn
+- id: mark_yuelinghujia
+  config:
+    persistent: false
+    duration: 1
+    durationClock:
+      kind: globalRound
+      start: nextRound
+    stackable: true
+    maxStacks: 1
+    stackStrategy: refresh
+  behaviors:
+  - useId: reduce-next-round-incoming-damage-60-percent
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: reduce-next-round-incoming-damage-60-percent
+- id: mark_didunlingyu
+  config:
+    persistent: true
+    transferOnSwitch: true
+    inheritOnFaint: true
+  behaviors:
+  - useId: reduce-incoming-damage-15-percent-below-half
+    definitionId:
+      $ref:
+        projectId: northern-spirit-beasts-community
+        kind: behavior
+        id: reduce-incoming-damage-15-percent-below-half
