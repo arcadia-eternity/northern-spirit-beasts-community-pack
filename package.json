@@ -23,6 +23,13 @@
     "fflate": "0.8.3",
     "typescript": "6.0.3"
   },
+  "arcadiaDisplayName": {
+    "defaultLocale": "zh-CN",
+    "names": {
+      "zh-CN": "北半球灵兽",
+      "en": "Northern Spirit Beasts"
+    }
+  },
   "arcadia": {
     "formatVersion": 1,
     "projectId": "northern-spirit-beasts-community",
