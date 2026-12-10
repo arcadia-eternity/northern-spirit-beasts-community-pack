@@ -24,7 +24,7 @@ test('法咒次回合降低双防 沙暴吞噬按解除的等级蓄力 只强化
   const hp = b.activePet.currentHp
   await round('zhongquan')
   const boosted = hp - b.activePet.currentHp
-  assert.equal(charge(), undefined)
+  assert.equal(charge()?.baseId, undefined)
   const before = b.activePet.currentHp
   await round('zhongquan')
   const normal = before - b.activePet.currentHp
@@ -86,7 +86,7 @@ test('沙咒提高受到的暴击伤害 挨暴击后利爪分别强化双攻', a
 
 test('黄泉沙暴实际支付体力 附加威力到514点封顶', async t => {
   const { a, b, battle, round } = await scenario(t, 305, ['huangquanshabao'], {
-    right: 305, rightOverrides: { level: 1 },
+    right: 305, rightMoves: ['zhongquan'], rightOverrides: { level: 1 },
     leftOverrides: { evs: { hp: 255, atk: 0, def: 0, spa: 0, spd: 0, spe: 0 } },
   })
   battle.random = () => 0.5

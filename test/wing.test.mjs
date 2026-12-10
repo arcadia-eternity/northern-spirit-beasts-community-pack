@@ -51,6 +51,7 @@ test('腾飞按命中累加升空，四层封顶，暴击清空后重新累加',
 test('空步仅在下一回合抵挡35%并等额反弹，连续使用不续期', async t => {
   const { a, b, battle, round } = await scenario(t, 307, ['lingyikongbu'], { right: 307, rightMoves: ['jianjiao'] })
   battle.random = () => 0.5
+  a.currentRage = a.maxRage
   const damages = []
   battle.registerListener(({ type, data }) => {
     if (type === 'DAMAGE') damages.push(data)
@@ -60,6 +61,7 @@ test('空步仅在下一回合抵挡35%并等额反弹，连续使用不续期',
   assert.equal(damages.length, 1)
   assert.ok(!damages[0].result.trace.some(s => s.kind === 'prevent'))
   damages.length = 0
+  a.currentRage = a.maxRage
   await round('lingyikongbu', 'jianjiao')
   const incoming = damages.find(hit => hit.target === a.activePet.id)
   const reflected = damages.filter(hit => hit.target === b.activePet.id)
@@ -117,10 +119,13 @@ test('闪避回复35体力，彩虹羽使持有者每次打出暴击扣100体力
 })
 
 test('灵翼奔袭仅在对手已出招时提升速度', async t => {
-  const { a, battle, round } = await scenario(t, 307, ['lingyibenxi'], { right: 307, rightMoves: ['yilingjianglin'] })
+  const { a, b, battle, round } = await scenario(t, 307, ['lingyibenxi'], { right: 307, rightMoves: ['yilingjianglin'] })
   battle.random = () => 0.5
+  a.currentRage = a.maxRage
   await round('lingyibenxi')
   assert.equal(has(a.activePet, 'stat_stage_spe_up'), false)
+  a.currentRage = a.maxRage
+  b.currentRage = b.maxRage
   await round('lingyibenxi', 'yilingjianglin')
   assert.equal(has(a.activePet, 'stat_stage_spe_up'), true)
 })

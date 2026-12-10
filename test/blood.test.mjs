@@ -32,7 +32,7 @@ test('血衣再用扣三成当前体力并重新充满 破盾时剩1体力且回
   assert.ok(hits[0].result.modifiedDamage > 7)
   assert.equal(hits[0].result.shieldAbsorbed, 7)
   assert.equal(hits[0].damage, 0)
-  assert.equal(shield(), undefined)
+  assert.equal(shield()?.baseId, undefined)
   assert.equal(pet.currentHp, 1)
   assert.equal(a.currentRage, a.maxRage)
 })
@@ -50,6 +50,8 @@ test('灵脉在血衣存在时抵挡暴击且不消耗护盾', async t => {
 
 test('溺水目标保证凝血支付50点体力升两级特攻 喷涌命中两次', async t => {
   const { a, b, battle, round } = await scenario(t, 302, ['xueyong', 'ningxue', 'penyong'], {
+    rightMoves: ['skill_qiaoda'],
+    rightOverrides: { species: 'pet_shugenshizhe', ability: 'mark_ability_jianqiang', emblem: 'mark_emblem_shupi' },
     battleOptions: { combineMultihitPower: false },
   })
   t.mock.method(battle, 'random', () => 0.7)
@@ -68,7 +70,7 @@ test('溺水目标保证凝血支付50点体力升两级特攻 喷涌命中两�
 })
 
 test('血脉扩散只在能支付45体力时附加60伤害 潮汐领域可传给队友', async t => {
-  const { a, b, battle, round } = await scenario(t, 302, ['xuemaikuosan'], { bench: true })
+  const { a, b, battle, round } = await scenario(t, 302, ['xuemaikuosan'], { bench: true, right: 302 })
   t.mock.method(battle, 'random', () => 0.5)
   const pet = a.activePet
   const hits = strikesOn(battle, b.activePet)

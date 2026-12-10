@@ -24,12 +24,17 @@ test('灵沁只在当回合没有受到伤害时回怒 寒霜领域随队友换�
 })
 
 test('寒冰血刺首次施加强力流血 再次命中才回复50点', async t => {
-  const { a, b, round } = await scenario(t, 304, ['hanbingxueci'])
+  const { a, b, battle, round } = await scenario(t, 304, ['hanbingxueci'], {
+    rightMoves: ['skill_paida'],
+    rightOverrides: { species: 'pet_dilante', ability: 'mark_ability_zhongjie', emblem: 'mark_emblem_zhuiji' },
+  })
+  battle.random = () => 0.5
   a.activePet.currentHp = 100
   a.currentRage = 100
   await round('hanbingxueci')
   assert.ok(has(b.activePet, 'mark_qiangliliuxie'))
   assert.equal(a.activePet.currentHp, 100)
+  b.activePet.currentHp = b.activePet.stat.maxHp
   await round('hanbingxueci')
   assert.equal(a.activePet.currentHp, 150)
 })
@@ -70,7 +75,7 @@ test('冻伤使寒冰锥的本击增加100点固伤并保证沁灵之影强化�
 })
 
 test('沁灵冻结在单项强化超过两级时无视30%概率 灵沁独立免疫冰冻', async t => {
-  const { a, b, battle, round } = await scenario(t, 304, ['qinlingdongjie', 'qinlingjuexing'], {
+  const { a, b, battle, round, close } = await scenario(t, 304, ['qinlingdongjie', 'qinlingjuexing'], {
     rightMoves: ['skill_qili'],
   })
   battle.random = () => 0.55
@@ -81,6 +86,7 @@ test('沁灵冻结在单项强化超过两级时无视30%概率 灵沁独立免�
   assert.equal(has(b.activePet, 'mark_bingdong'), false)
   await round('qinlingdongjie')
   assert.ok(has(b.activePet, 'mark_bingdong'))
+  await close()
   const mirror = await scenario(t, 304, ['zhihan'], { right: 304, rightMoves: ['qinlingdongjie'] })
   mirror.battle.random = () => 0.1
   mirror.b.currentRage = 100

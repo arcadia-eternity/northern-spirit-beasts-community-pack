@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import { after, before } from 'node:test'
-import { randomUUID } from 'node:crypto'
+import { randomBytes } from 'node:crypto'
 import { prepareSandboxContent } from '@arcadia-eternity/battle/sandbox/effects'
 import { browserSandboxStartup } from '@arcadia-eternity/battle/sandbox'
 import { resolveEnvironmentMechanics, resolveEnvironmentBattleOptions } from '@arcadia-eternity/const'
@@ -17,6 +17,11 @@ export const skill = name => ns + 'skill_' + name
 export const mark = name => ns + 'mark_' + name
 export let project
 let sandbox
+
+function runtimeId() {
+  return randomBytes(16).toString('base64url').slice(0, 21)
+}
+
 before(
   async () => {
     project = await prepareContentPack(process.cwd(), { environmentId: 'baseline' })
@@ -65,8 +70,8 @@ export async function scenario(t, formId, leftMoves, options = {}) {
   }
   for (const player of players) {
     project.assertTeam(player.team)
-    player.id = randomUUID()
-    for (const pet of player.team) pet.id = randomUUID()
+    player.id = runtimeId()
+    for (const pet of player.team) pet.id = runtimeId()
   }
   const rules = project.effectiveRules
   const { allowFaintSwitch, individualValues, enhancement } = resolveEnvironmentMechanics(rules)
@@ -123,9 +128,11 @@ export async function scenario(t, formId, leftMoves, options = {}) {
     ]) {
       const action = select(player, name)
       assert.equal(battle.setSelection(action), true, JSON.stringify(action))
-      if (name === undefined) player.setDisabledSelections([])
     }
     await next
+    for (const [player, name] of [[a, left], [b, right]]) {
+      if (name === undefined) player.setDisabledSelections([])
+    }
   }
   return { a, b, battle, round, close }
 }

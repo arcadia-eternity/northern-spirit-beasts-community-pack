@@ -92,8 +92,13 @@ test('月灵牺牲以20%为界 按实际能力排名弱化至两级', async t =>
 })
 
 test('强震波按命中前满血判定 掘地突袭保底并施加强力流血', async t => {
-  const { a, b, battle, round } = await scenario(t, 306, ['qiangzhenbo', 'juedituxi'], { leftOverrides: { level: 60 } })
+  const { a, b, battle, round } = await scenario(t, 306, ['qiangzhenbo', 'juedituxi'], {
+    leftOverrides: { level: 60 },
+    rightMoves: ['skill_paida'],
+    rightOverrides: { species: 'pet_dilante', ability: 'mark_ability_zhongjie', emblem: 'mark_emblem_zhuiji' },
+  })
   battle.random = () => 0.3
+  a.currentRage = 100
   b.activePet.currentHp -= 1
   await round('qiangzhenbo')
   assert.equal(has(b.activePet, 'mark_hunmi'), false)
@@ -101,10 +106,12 @@ test('强震波按命中前满血判定 掘地突袭保底并施加强力流血'
   a.currentRage = 100
   await round('qiangzhenbo')
   assert.ok(has(b.activePet, 'mark_hunmi'))
-  b.activePet.currentHp = 5000
+  const hp = b.activePet.stat.maxHp
+  b.activePet.currentHp = hp
+  a.currentRage = 100
   await round('juedituxi')
   assert.ok(has(b.activePet, 'mark_qiangliliuxie'))
-  assert.equal(5000 - b.activePet.currentHp, 150)
+  assert.equal(hp - b.activePet.currentHp, 150)
 })
 
 test('灵月在受到暴击后提升双防 山崩地裂仅在下一回合减伤60%', async t => {

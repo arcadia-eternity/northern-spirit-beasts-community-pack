@@ -2,6 +2,7 @@ import {
   conditions,
   contexts,
   defineCodeEffect,
+  defineEffectState,
   effect,
   EffectTrigger as T,
   on,
@@ -121,16 +122,27 @@ export class PayHpForPower {
   }
 }
 
-function paidDamage(ctx: Frame<T.OnBeforeCalculateDamage>, cost: number, change: { percent: number; delta: number }) {
-  if (conditions.selfUsesSkill(ctx) && ctx.parent.origin.trigger !== 'effect' && payHp(ctx, cost))
-    ops.modifyDamage(change)(ctx, [ctx.parent])
+function paidDamage(content: EffectModuleContext, id: string, cost: number, change: { percent: number; delta: number }) {
+  const paid = defineEffectState({ id: content.id(`${id}-paid`), type: 'boolean', default: false })
+  return defineCodeEffect({
+    id: content.id(id),
+    sourceKind: 'skill',
+    triggers: [T.BeforeHit, T.OnBeforeCalculateDamage],
+    apply(ctx) {
+      if (!conditions.selfUsesSkill(ctx)) return
+      if (ctx.trigger === T.BeforeHit) {
+        ctx.ops.setEffectState(paid, payHp(ctx, cost))
+      } else if (ctx.parent.origin.trigger !== 'effect' && ctx.getEffectState(paid)) {
+        ops.modifyDamage(change)(ctx, [ctx.parent])
+      }
+    },
+  })
 }
 
 @effect({ id: 'pay-45-hp-for-60-damage', sourceKind: 'skill' })
 export class PayHpForFlatDamage {
-  @on(T.OnBeforeCalculateDamage)
-  static boost(ctx: Frame<T.OnBeforeCalculateDamage>) {
-    paidDamage(ctx, 45, { percent: 0, delta: 60 })
+  static create(content: EffectModuleContext) {
+    return paidDamage(content, 'pay-45-hp-for-60-damage', 45, { percent: 0, delta: 60 })
   }
 }
 
@@ -145,9 +157,8 @@ export class AddHitAgainstDrowning {
 
 @effect({ id: 'pay-55-hp-for-65-percent-damage', sourceKind: 'skill' })
 export class PayHpForPercentDamage {
-  @on(T.OnBeforeCalculateDamage)
-  static boost(ctx: Frame<T.OnBeforeCalculateDamage>) {
-    paidDamage(ctx, 55, { percent: 65, delta: 0 })
+  static create(content: EffectModuleContext) {
+    return paidDamage(content, 'pay-55-hp-for-65-percent-damage', 55, { percent: 65, delta: 0 })
   }
 }
 

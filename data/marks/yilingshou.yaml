@@ -42,6 +42,7 @@
   config:
     persistent: true
     stackable: true
+    defaultStacks: 1
     maxStacks: 4
     stackStrategy: stack
   behaviors:
