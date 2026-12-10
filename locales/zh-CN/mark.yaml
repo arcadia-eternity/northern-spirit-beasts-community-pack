@@ -129,7 +129,7 @@ mark_ability_xueyi:
   description: 使自身获得不良免疫 闪避时恢复35点体力
 mark_emblem_kongyu:
   name: 空域
-  description: 出场时获得空域领域
+  description: 出场时获得空之领域
 mark_tengfei:
   name: 腾飞
   description: 每受到1次攻击获得1层升空状态 最高4层
@@ -143,7 +143,7 @@ mark_caihongyu:
   name: 彩虹羽
   description: 若给对手造成暴击则自己失去100点体力
 mark_lingkonglingyu:
-  name: 灵空领域
+  name: 空之领域
   description: 体力＜50%时闪避率提高15% 换场继承
 mark_yinyueyinji:
   name: 银月印记
