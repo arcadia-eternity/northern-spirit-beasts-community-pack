@@ -1,0 +1,3430 @@
+{
+  "version": 2,
+  "bindings": [
+    {
+      "id": "mark_ability_linghuan",
+      "target": {
+        "kind": "marks",
+        "id": "mark_ability_linghuan"
+      },
+      "icon": {
+        "namespace": "base",
+        "id": "mark:default-ability"
+      }
+    },
+    {
+      "id": "mark_ability_lingmai",
+      "target": {
+        "kind": "marks",
+        "id": "mark_ability_lingmai"
+      },
+      "icon": {
+        "namespace": "base",
+        "id": "mark:default-ability"
+      }
+    },
+    {
+      "id": "mark_ability_lingqin",
+      "target": {
+        "kind": "marks",
+        "id": "mark_ability_lingqin"
+      },
+      "icon": {
+        "namespace": "base",
+        "id": "mark:default-ability"
+      }
+    },
+    {
+      "id": "mark_ability_lingyue",
+      "target": {
+        "kind": "marks",
+        "id": "mark_ability_lingyue"
+      },
+      "icon": {
+        "namespace": "base",
+        "id": "mark:default-ability"
+      }
+    },
+    {
+      "id": "mark_ability_lingzhao",
+      "target": {
+        "kind": "marks",
+        "id": "mark_ability_lingzhao"
+      },
+      "icon": {
+        "namespace": "base",
+        "id": "mark:default-ability"
+      }
+    },
+    {
+      "id": "mark_ability_muling",
+      "target": {
+        "kind": "marks",
+        "id": "mark_ability_muling"
+      },
+      "icon": {
+        "namespace": "base",
+        "id": "mark:default-ability"
+      }
+    },
+    {
+      "id": "mark_ability_xueyi",
+      "target": {
+        "kind": "marks",
+        "id": "mark_ability_xueyi"
+      },
+      "icon": {
+        "namespace": "base",
+        "id": "mark:default-ability"
+      }
+    },
+    {
+      "id": "mark_bumielieyan",
+      "target": {
+        "kind": "marks",
+        "id": "mark_bumielieyan"
+      },
+      "icon": "icon-3514"
+    },
+    {
+      "id": "mark_caihongyu",
+      "target": {
+        "kind": "marks",
+        "id": "mark_caihongyu"
+      },
+      "icon": "icon-3680"
+    },
+    {
+      "id": "mark_chaoxilingyu",
+      "target": {
+        "kind": "marks",
+        "id": "mark_chaoxilingyu"
+      },
+      "icon": "icon-3469"
+    },
+    {
+      "id": "mark_chucunnuqi",
+      "target": {
+        "kind": "marks",
+        "id": "mark_chucunnuqi"
+      },
+      "icon": "icon-3517"
+    },
+    {
+      "id": "mark_didunlingyu",
+      "target": {
+        "kind": "marks",
+        "id": "mark_didunlingyu"
+      },
+      "icon": "icon-3622"
+    },
+    {
+      "id": "mark_dixian",
+      "target": {
+        "kind": "marks",
+        "id": "mark_dixian"
+      },
+      "icon": "icon-3620"
+    },
+    {
+      "id": "mark_diyuehujia",
+      "target": {
+        "kind": "marks",
+        "id": "mark_diyuehujia"
+      },
+      "icon": "icon-3619"
+    },
+    {
+      "id": "mark_emblem_chaoxi",
+      "target": {
+        "kind": "marks",
+        "id": "mark_emblem_chaoxi"
+      },
+      "icon": {
+        "namespace": "base",
+        "id": "mark:default-emblem"
+      }
+    },
+    {
+      "id": "mark_emblem_didun",
+      "target": {
+        "kind": "marks",
+        "id": "mark_emblem_didun"
+      },
+      "icon": {
+        "namespace": "base",
+        "id": "mark:default-emblem"
+      }
+    },
+    {
+      "id": "mark_emblem_fusu",
+      "target": {
+        "kind": "marks",
+        "id": "mark_emblem_fusu"
+      },
+      "icon": {
+        "namespace": "base",
+        "id": "mark:default-emblem"
+      }
+    },
+    {
+      "id": "mark_emblem_hanshuang",
+      "target": {
+        "kind": "marks",
+        "id": "mark_emblem_hanshuang"
+      },
+      "icon": {
+        "namespace": "base",
+        "id": "mark:default-emblem"
+      }
+    },
+    {
+      "id": "mark_emblem_kongyu",
+      "target": {
+        "kind": "marks",
+        "id": "mark_emblem_kongyu"
+      },
+      "icon": {
+        "namespace": "base",
+        "id": "mark:default-emblem"
+      }
+    },
+    {
+      "id": "mark_emblem_liehuo",
+      "target": {
+        "kind": "marks",
+        "id": "mark_emblem_liehuo"
+      },
+      "icon": {
+        "namespace": "base",
+        "id": "mark:default-emblem"
+      }
+    },
+    {
+      "id": "mark_emblem_shamo",
+      "target": {
+        "kind": "marks",
+        "id": "mark_emblem_shamo"
+      },
+      "icon": {
+        "namespace": "base",
+        "id": "mark:default-emblem"
+      }
+    },
+    {
+      "id": "mark_fazhou",
+      "target": {
+        "kind": "marks",
+        "id": "mark_fazhou"
+      },
+      "icon": "icon-3667"
+    },
+    {
+      "id": "mark_fusulingyu",
+      "target": {
+        "kind": "marks",
+        "id": "mark_fusulingyu"
+      },
+      "icon": "icon-3408"
+    },
+    {
+      "id": "mark_hanshuanglingyu",
+      "target": {
+        "kind": "marks",
+        "id": "mark_hanshuanglingyu"
+      },
+      "icon": "icon-3573"
+    },
+    {
+      "id": "mark_hongliu",
+      "target": {
+        "kind": "marks",
+        "id": "mark_hongliu"
+      },
+      "icon": "icon-3405"
+    },
+    {
+      "id": "mark_jihuo",
+      "target": {
+        "kind": "marks",
+        "id": "mark_jihuo"
+      },
+      "icon": "icon-3513"
+    },
+    {
+      "id": "mark_jinghuahuti",
+      "target": {
+        "kind": "marks",
+        "id": "mark_jinghuahuti"
+      },
+      "icon": "icon-3406"
+    },
+    {
+      "id": "mark_kongbu",
+      "target": {
+        "kind": "marks",
+        "id": "mark_kongbu"
+      },
+      "icon": "icon-3679"
+    },
+    {
+      "id": "mark_liehuolingyu",
+      "target": {
+        "kind": "marks",
+        "id": "mark_liehuolingyu"
+      },
+      "icon": "icon-3518"
+    },
+    {
+      "id": "mark_lingkonglingyu",
+      "target": {
+        "kind": "marks",
+        "id": "mark_lingkonglingyu"
+      },
+      "icon": "icon-3681"
+    },
+    {
+      "id": "mark_menghuo",
+      "target": {
+        "kind": "marks",
+        "id": "mark_menghuo"
+      },
+      "icon": "icon-3515"
+    },
+    {
+      "id": "mark_nuyi",
+      "target": {
+        "kind": "marks",
+        "id": "mark_nuyi"
+      },
+      "icon": "icon-3618"
+    },
+    {
+      "id": "mark_shabaotunshi",
+      "target": {
+        "kind": "marks",
+        "id": "mark_shabaotunshi"
+      },
+      "icon": "icon-3664"
+    },
+    {
+      "id": "mark_shamolingyu",
+      "target": {
+        "kind": "marks",
+        "id": "mark_shamolingyu"
+      },
+      "icon": "icon-3668"
+    },
+    {
+      "id": "mark_shapo",
+      "target": {
+        "kind": "marks",
+        "id": "mark_shapo"
+      },
+      "icon": "icon-3666"
+    },
+    {
+      "id": "mark_shazhou",
+      "target": {
+        "kind": "marks",
+        "id": "mark_shazhou"
+      },
+      "icon": "icon-3663"
+    },
+    {
+      "id": "mark_shengkong",
+      "target": {
+        "kind": "marks",
+        "id": "mark_shengkong"
+      },
+      "icon": "icon-3678"
+    },
+    {
+      "id": "mark_shengmingfusu",
+      "target": {
+        "kind": "marks",
+        "id": "mark_shengmingfusu"
+      },
+      "icon": "icon-3403"
+    },
+    {
+      "id": "mark_shuangling",
+      "target": {
+        "kind": "marks",
+        "id": "mark_shuangling"
+      },
+      "icon": "icon-3574"
+    },
+    {
+      "id": "mark_songzang",
+      "target": {
+        "kind": "marks",
+        "id": "mark_songzang"
+      },
+      "icon": "icon-3665"
+    },
+    {
+      "id": "mark_tengfei",
+      "target": {
+        "kind": "marks",
+        "id": "mark_tengfei"
+      },
+      "icon": "icon-3677"
+    },
+    {
+      "id": "mark_tianhandidong",
+      "target": {
+        "kind": "marks",
+        "id": "mark_tianhandidong"
+      },
+      "icon": "icon-3576"
+    },
+    {
+      "id": "mark_tisu",
+      "target": {
+        "kind": "marks",
+        "id": "mark_tisu"
+      },
+      "icon": "icon-3448"
+    },
+    {
+      "id": "mark_wuli",
+      "target": {
+        "kind": "marks",
+        "id": "mark_wuli"
+      },
+      "icon": "icon-3404"
+    },
+    {
+      "id": "mark_xuemaidongjie",
+      "target": {
+        "kind": "marks",
+        "id": "mark_xuemaidongjie"
+      },
+      "icon": "icon-3575"
+    },
+    {
+      "id": "mark_xueyi",
+      "target": {
+        "kind": "marks",
+        "id": "mark_xueyi"
+      },
+      "icon": "icon-3468"
+    },
+    {
+      "id": "mark_yichangfankui",
+      "target": {
+        "kind": "marks",
+        "id": "mark_yichangfankui"
+      },
+      "icon": "icon-3407"
+    },
+    {
+      "id": "mark_yinyueyinji",
+      "target": {
+        "kind": "marks",
+        "id": "mark_yinyueyinji"
+      },
+      "icon": "icon-3688"
+    },
+    {
+      "id": "mark_yuelinghujia",
+      "target": {
+        "kind": "marks",
+        "id": "mark_yuelinghujia"
+      },
+      "icon": "icon-3621"
+    },
+    {
+      "id": "pet_huanlingshou",
+      "target": {
+        "kind": "species",
+        "id": "pet_huanlingshou"
+      },
+      "icon": "huanlingshou-icon",
+      "portrait": "huanlingshou-portrait",
+      "cry": "huanlingshou-cry",
+      "battle": {
+        "renderer": "seer2-swf",
+        "source": "huanlingshou-fight",
+        "fallback": "huanlingshou-portrait"
+      }
+    },
+    {
+      "id": "pet_mailingshou",
+      "target": {
+        "kind": "species",
+        "id": "pet_mailingshou"
+      },
+      "icon": "mailingshou-icon",
+      "portrait": "mailingshou-portrait",
+      "cry": "mailingshou-cry",
+      "battle": {
+        "renderer": "seer2-swf",
+        "source": "mailingshou-fight",
+        "fallback": "mailingshou-portrait"
+      }
+    },
+    {
+      "id": "pet_mulingshou",
+      "target": {
+        "kind": "species",
+        "id": "pet_mulingshou"
+      },
+      "icon": "mulingshou-icon",
+      "portrait": "mulingshou-portrait",
+      "cry": "mulingshou-cry",
+      "battle": {
+        "renderer": "seer2-swf",
+        "source": "mulingshou-fight",
+        "fallback": "mulingshou-portrait"
+      }
+    },
+    {
+      "id": "pet_qinlingshou",
+      "target": {
+        "kind": "species",
+        "id": "pet_qinlingshou"
+      },
+      "icon": "qinlingshou-icon",
+      "portrait": "qinlingshou-portrait",
+      "cry": "qinlingshou-cry",
+      "battle": {
+        "renderer": "seer2-swf",
+        "source": "qinlingshou-fight",
+        "fallback": "qinlingshou-portrait"
+      }
+    },
+    {
+      "id": "pet_yilingshou",
+      "target": {
+        "kind": "species",
+        "id": "pet_yilingshou"
+      },
+      "icon": "yilingshou-icon",
+      "portrait": "yilingshou-portrait",
+      "cry": "yilingshou-cry",
+      "battle": {
+        "renderer": "seer2-swf",
+        "source": "yilingshou-fight",
+        "fallback": "yilingshou-portrait"
+      }
+    },
+    {
+      "id": "pet_yuelingshou",
+      "target": {
+        "kind": "species",
+        "id": "pet_yuelingshou"
+      },
+      "icon": "yuelingshou-icon",
+      "portrait": "yuelingshou-portrait",
+      "cry": "yuelingshou-cry",
+      "battle": {
+        "renderer": "seer2-swf",
+        "source": "yuelingshou-fight",
+        "fallback": "yuelingshou-portrait"
+      }
+    },
+    {
+      "id": "pet_zhaolingshou",
+      "target": {
+        "kind": "species",
+        "id": "pet_zhaolingshou"
+      },
+      "icon": "zhaolingshou-icon",
+      "portrait": "zhaolingshou-portrait",
+      "cry": "zhaolingshou-cry",
+      "battle": {
+        "renderer": "seer2-swf",
+        "source": "zhaolingshou-fight",
+        "fallback": "zhaolingshou-portrait"
+      }
+    },
+    {
+      "id": "skill_baolishaquan",
+      "target": {
+        "kind": "skills",
+        "id": "skill_baolishaquan"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:01_1_001"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:16_1_014"
+      }
+    },
+    {
+      "id": "skill_baoyantu",
+      "target": {
+        "kind": "skills",
+        "id": "skill_baoyantu"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:04_1_003"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:04_1_008"
+      }
+    },
+    {
+      "id": "skill_bingdongkongjian",
+      "target": {
+        "kind": "skills",
+        "id": "skill_bingdongkongjian"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:10_1_003"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:10_1_014"
+      }
+    },
+    {
+      "id": "skill_bingfeng",
+      "target": {
+        "kind": "skills",
+        "id": "skill_bingfeng"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:10_2_002"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:10_2_008"
+      }
+    },
+    {
+      "id": "skill_boduo",
+      "target": {
+        "kind": "skills",
+        "id": "skill_boduo"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:02_1_002"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:01_1_004"
+      }
+    },
+    {
+      "id": "skill_buhuoshahun",
+      "target": {
+        "kind": "skills",
+        "id": "skill_buhuoshahun"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:01_1_002"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:16_1_014"
+      }
+    },
+    {
+      "id": "skill_bumielieyan",
+      "target": {
+        "kind": "skills",
+        "id": "skill_bumielieyan"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:04_3_003"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:04_3_011"
+      }
+    },
+    {
+      "id": "skill_caihongxili",
+      "target": {
+        "kind": "skills",
+        "id": "skill_caihongxili"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:07_3_003"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:16_1_014"
+      }
+    },
+    {
+      "id": "skill_caihongyu",
+      "target": {
+        "kind": "skills",
+        "id": "skill_caihongyu"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:07_2_003"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:16_1_014"
+      }
+    },
+    {
+      "id": "skill_chiti",
+      "target": {
+        "kind": "skills",
+        "id": "skill_chiti"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:04_2_002"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:04_2_008"
+      }
+    },
+    {
+      "id": "skill_chunjingzhiye",
+      "target": {
+        "kind": "skills",
+        "id": "skill_chunjingzhiye"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:02_3_002"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:02_3_014"
+      }
+    },
+    {
+      "id": "skill_dihu",
+      "target": {
+        "kind": "skills",
+        "id": "skill_dihu"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:09_3_003"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:09_3_011"
+      }
+    },
+    {
+      "id": "skill_dixian",
+      "target": {
+        "kind": "skills",
+        "id": "skill_dixian"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:09_2_003"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:09_2_017"
+      }
+    },
+    {
+      "id": "skill_diyuehujia",
+      "target": {
+        "kind": "skills",
+        "id": "skill_diyuehujia"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:09_3_001"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:09_3_011"
+      }
+    },
+    {
+      "id": "skill_dizhen",
+      "target": {
+        "kind": "skills",
+        "id": "skill_dizhen"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:09_1_001"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:09_1_012"
+      }
+    },
+    {
+      "id": "skill_dujiaochuanci",
+      "target": {
+        "kind": "skills",
+        "id": "skill_dujiaochuanci"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:07_1_001"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:16_2_004"
+      }
+    },
+    {
+      "id": "skill_fazhou",
+      "target": {
+        "kind": "skills",
+        "id": "skill_fazhou"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:09_2_002"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:09_2_017"
+      }
+    },
+    {
+      "id": "skill_feixue",
+      "target": {
+        "kind": "skills",
+        "id": "skill_feixue"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:03_2_001"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:03_2_016"
+      }
+    },
+    {
+      "id": "skill_fenhuotianqu",
+      "target": {
+        "kind": "skills",
+        "id": "skill_fenhuotianqu"
+      },
+      "sfx": "sfx-12438",
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:13_3_011"
+      }
+    },
+    {
+      "id": "skill_fuchongcaita",
+      "target": {
+        "kind": "skills",
+        "id": "skill_fuchongcaita"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:07_1_001"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:16_1_014"
+      }
+    },
+    {
+      "id": "skill_haitianyise",
+      "target": {
+        "kind": "skills",
+        "id": "skill_haitianyise"
+      },
+      "sfx": "sfx-12209",
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:13_3_011"
+      }
+    },
+    {
+      "id": "skill_hanbingjienan",
+      "target": {
+        "kind": "skills",
+        "id": "skill_hanbingjienan"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:10_1_001"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:10_1_014"
+      }
+    },
+    {
+      "id": "skill_hanbingxueci",
+      "target": {
+        "kind": "skills",
+        "id": "skill_hanbingxueci"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:10_1_003"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:10_1_014"
+      }
+    },
+    {
+      "id": "skill_hanbingzhui",
+      "target": {
+        "kind": "skills",
+        "id": "skill_hanbingzhui"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:10_2_001"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:10_2_008"
+      }
+    },
+    {
+      "id": "skill_hanfengcigu",
+      "target": {
+        "kind": "skills",
+        "id": "skill_hanfengcigu"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:10_3_001"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:10_3_010"
+      }
+    },
+    {
+      "id": "skill_huanbu",
+      "target": {
+        "kind": "skills",
+        "id": "skill_huanbu"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:03_3_003"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:03_3_006"
+      }
+    },
+    {
+      "id": "skill_huangquanshabao",
+      "target": {
+        "kind": "skills",
+        "id": "skill_huangquanshabao"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:01_1_003"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:16_1_014"
+      }
+    },
+    {
+      "id": "skill_huankonghuo",
+      "target": {
+        "kind": "skills",
+        "id": "skill_huankonghuo"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:04_2_001"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:04_2_008"
+      }
+    },
+    {
+      "id": "skill_huanlingchengjie",
+      "target": {
+        "kind": "skills",
+        "id": "skill_huanlingchengjie"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:04_2_003"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:04_2_008"
+      }
+    },
+    {
+      "id": "skill_huanlingtuxi",
+      "target": {
+        "kind": "skills",
+        "id": "skill_huanlingtuxi"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:04_1_001"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:01_1_010"
+      }
+    },
+    {
+      "id": "skill_huanyan",
+      "target": {
+        "kind": "skills",
+        "id": "skill_huanyan"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:04_3_003"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:04_3_011"
+      }
+    },
+    {
+      "id": "skill_huanyingchilian",
+      "target": {
+        "kind": "skills",
+        "id": "skill_huanyingchilian"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:04_1_002"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:04_1_008"
+      }
+    },
+    {
+      "id": "skill_huiguiyuandian",
+      "target": {
+        "kind": "skills",
+        "id": "skill_huiguiyuandian"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:02_3_001"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:02_3_014"
+      }
+    },
+    {
+      "id": "skill_huoyingwuzong",
+      "target": {
+        "kind": "skills",
+        "id": "skill_huoyingwuzong"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:04_1_002"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:04_1_008"
+      }
+    },
+    {
+      "id": "skill_jianjiao",
+      "target": {
+        "kind": "skills",
+        "id": "skill_jianjiao"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:07_1_003"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:01_1_016"
+      }
+    },
+    {
+      "id": "skill_jiayu",
+      "target": {
+        "kind": "skills",
+        "id": "skill_jiayu"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:09_2_002"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:09_2_017"
+      }
+    },
+    {
+      "id": "skill_jihuozhisu",
+      "target": {
+        "kind": "skills",
+        "id": "skill_jihuozhisu"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:04_3_002"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:04_3_011"
+      }
+    },
+    {
+      "id": "skill_jilang",
+      "target": {
+        "kind": "skills",
+        "id": "skill_jilang"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:03_2_002"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:03_2_016"
+      }
+    },
+    {
+      "id": "skill_jinghua",
+      "target": {
+        "kind": "skills",
+        "id": "skill_jinghua"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:02_3_003"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:02_3_014"
+      }
+    },
+    {
+      "id": "skill_jinghuahuti",
+      "target": {
+        "kind": "skills",
+        "id": "skill_jinghuahuti"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:02_3_003"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:02_3_014"
+      }
+    },
+    {
+      "id": "skill_jingzuanti",
+      "target": {
+        "kind": "skills",
+        "id": "skill_jingzuanti"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:07_2_003"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:16_3_018"
+      }
+    },
+    {
+      "id": "skill_juedituxi",
+      "target": {
+        "kind": "skills",
+        "id": "skill_juedituxi"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:09_1_002"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:09_1_012"
+      }
+    },
+    {
+      "id": "skill_kongzhizhuzai",
+      "target": {
+        "kind": "skills",
+        "id": "skill_kongzhizhuzai"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:07_2_001"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:16_2_004"
+      }
+    },
+    {
+      "id": "skill_linghua",
+      "target": {
+        "kind": "skills",
+        "id": "skill_linghua"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:07_3_003"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:16_3_018"
+      }
+    },
+    {
+      "id": "skill_lingjue",
+      "target": {
+        "kind": "skills",
+        "id": "skill_lingjue"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:07_3_002"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:16_1_014"
+      }
+    },
+    {
+      "id": "skill_lingmu",
+      "target": {
+        "kind": "skills",
+        "id": "skill_lingmu"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:02_3_003"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:01_3_020"
+      }
+    },
+    {
+      "id": "skill_lingmuzhiguang",
+      "target": {
+        "kind": "skills",
+        "id": "skill_lingmuzhiguang"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:02_2_001"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:01_2_018"
+      }
+    },
+    {
+      "id": "skill_lingti",
+      "target": {
+        "kind": "skills",
+        "id": "skill_lingti"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:07_2_002"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:16_2_004"
+      }
+    },
+    {
+      "id": "skill_lingyibenxi",
+      "target": {
+        "kind": "skills",
+        "id": "skill_lingyibenxi"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:07_1_003"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:16_1_014"
+      }
+    },
+    {
+      "id": "skill_lingyikongbu",
+      "target": {
+        "kind": "skills",
+        "id": "skill_lingyikongbu"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:07_3_001"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:16_3_018"
+      }
+    },
+    {
+      "id": "skill_lingyuedixi",
+      "target": {
+        "kind": "skills",
+        "id": "skill_lingyuedixi"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:09_1_001"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:09_1_012"
+      }
+    },
+    {
+      "id": "skill_lingyuejinghua",
+      "target": {
+        "kind": "skills",
+        "id": "skill_lingyuejinghua"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:09_3_003"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:09_3_011"
+      }
+    },
+    {
+      "id": "skill_lingzhaofazhou",
+      "target": {
+        "kind": "skills",
+        "id": "skill_lingzhaofazhou"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:01_2_001"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:16_2_004"
+      }
+    },
+    {
+      "id": "skill_lvguang",
+      "target": {
+        "kind": "skills",
+        "id": "skill_lvguang"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:02_2_002"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:02_2_005"
+      }
+    },
+    {
+      "id": "skill_menghuoranshao",
+      "target": {
+        "kind": "skills",
+        "id": "skill_menghuoranshao"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:04_3_001"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:04_3_011"
+      }
+    },
+    {
+      "id": "skill_ningxue",
+      "target": {
+        "kind": "skills",
+        "id": "skill_ningxue"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:03_3_003"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:03_3_006"
+      }
+    },
+    {
+      "id": "skill_nuyanzhao",
+      "target": {
+        "kind": "skills",
+        "id": "skill_nuyanzhao"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:04_1_001"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:04_1_008"
+      }
+    },
+    {
+      "id": "skill_nuyi",
+      "target": {
+        "kind": "skills",
+        "id": "skill_nuyi"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:09_1_001"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:09_1_012"
+      }
+    },
+    {
+      "id": "skill_paiji",
+      "target": {
+        "kind": "skills",
+        "id": "skill_paiji"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:03_1_003"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:01_1_010"
+      }
+    },
+    {
+      "id": "skill_penyong",
+      "target": {
+        "kind": "skills",
+        "id": "skill_penyong"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:03_2_003"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:03_2_016"
+      }
+    },
+    {
+      "id": "skill_pusha",
+      "target": {
+        "kind": "skills",
+        "id": "skill_pusha"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:10_1_003"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:01_1_004"
+      }
+    },
+    {
+      "id": "skill_qiangzhenbo",
+      "target": {
+        "kind": "skills",
+        "id": "skill_qiangzhenbo"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:09_2_001"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:09_2_017"
+      }
+    },
+    {
+      "id": "skill_qicaishenghongbo",
+      "target": {
+        "kind": "skills",
+        "id": "skill_qicaishenghongbo"
+      },
+      "sfx": "sfx-13103",
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:13_3_011"
+      }
+    },
+    {
+      "id": "skill_qinlingdongjie",
+      "target": {
+        "kind": "skills",
+        "id": "skill_qinlingdongjie"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:10_2_001"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:10_1_014"
+      }
+    },
+    {
+      "id": "skill_qinlingjuexing",
+      "target": {
+        "kind": "skills",
+        "id": "skill_qinlingjuexing"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:10_3_002"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:10_3_010"
+      }
+    },
+    {
+      "id": "skill_qinlingzhixi",
+      "target": {
+        "kind": "skills",
+        "id": "skill_qinlingzhixi"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:10_2_001"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:10_2_008"
+      }
+    },
+    {
+      "id": "skill_qinlingzhiying",
+      "target": {
+        "kind": "skills",
+        "id": "skill_qinlingzhiying"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:10_1_003"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:10_1_014"
+      }
+    },
+    {
+      "id": "skill_rulvbobing",
+      "target": {
+        "kind": "skills",
+        "id": "skill_rulvbobing"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:10_3_001"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:10_3_010"
+      }
+    },
+    {
+      "id": "skill_shabaoquan",
+      "target": {
+        "kind": "skills",
+        "id": "skill_shabaoquan"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:01_1_001"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:16_1_014"
+      }
+    },
+    {
+      "id": "skill_shabaotunshi",
+      "target": {
+        "kind": "skills",
+        "id": "skill_shabaotunshi"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:01_3_003"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:16_3_018"
+      }
+    },
+    {
+      "id": "skill_shalingfenghua",
+      "target": {
+        "kind": "skills",
+        "id": "skill_shalingfenghua"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:01_2_001"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:16_2_004"
+      }
+    },
+    {
+      "id": "skill_shalinglizhao",
+      "target": {
+        "kind": "skills",
+        "id": "skill_shalinglizhao"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:01_1_002"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:16_1_014"
+      }
+    },
+    {
+      "id": "skill_shanbengdilie",
+      "target": {
+        "kind": "skills",
+        "id": "skill_shanbengdilie"
+      },
+      "sfx": "sfx-12811",
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:13_3_011"
+      }
+    },
+    {
+      "id": "skill_shapubaimuzang",
+      "target": {
+        "kind": "skills",
+        "id": "skill_shapubaimuzang"
+      },
+      "sfx": "sfx-13008",
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:13_3_011"
+      }
+    },
+    {
+      "id": "skill_shashipifu",
+      "target": {
+        "kind": "skills",
+        "id": "skill_shashipifu"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:01_3_003"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:16_3_018"
+      }
+    },
+    {
+      "id": "skill_shashunshen",
+      "target": {
+        "kind": "skills",
+        "id": "skill_shashunshen"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:01_1_003"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:16_1_014"
+      }
+    },
+    {
+      "id": "skill_shayan",
+      "target": {
+        "kind": "skills",
+        "id": "skill_shayan"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:04_3_001"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:04_3_011"
+      }
+    },
+    {
+      "id": "skill_shengmingdaoliu",
+      "target": {
+        "kind": "skills",
+        "id": "skill_shengmingdaoliu"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:02_1_003"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:02_1_011"
+      }
+    },
+    {
+      "id": "skill_shengmingfusu",
+      "target": {
+        "kind": "skills",
+        "id": "skill_shengmingfusu"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:02_3_002"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:02_3_014"
+      }
+    },
+    {
+      "id": "skill_shengminghongliu",
+      "target": {
+        "kind": "skills",
+        "id": "skill_shengminghongliu"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:02_2_003"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:02_2_005"
+      }
+    },
+    {
+      "id": "skill_shengmingjiliu",
+      "target": {
+        "kind": "skills",
+        "id": "skill_shengmingjiliu"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:02_2_001"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:02_2_005"
+      }
+    },
+    {
+      "id": "skill_shengmingtongdao",
+      "target": {
+        "kind": "skills",
+        "id": "skill_shengmingtongdao"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:02_1_001"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:02_1_011"
+      }
+    },
+    {
+      "id": "skill_shenhuan",
+      "target": {
+        "kind": "skills",
+        "id": "skill_shenhuan"
+      },
+      "sfx": "sfx-12438",
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:01_1_004"
+      }
+    },
+    {
+      "id": "skill_shenmai",
+      "target": {
+        "kind": "skills",
+        "id": "skill_shenmai"
+      },
+      "sfx": "sfx-12209",
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:01_1_004"
+      }
+    },
+    {
+      "id": "skill_shenmu",
+      "target": {
+        "kind": "skills",
+        "id": "skill_shenmu"
+      },
+      "sfx": "sfx-11860",
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:01_1_004"
+      }
+    },
+    {
+      "id": "skill_shenqin",
+      "target": {
+        "kind": "skills",
+        "id": "skill_shenqin"
+      },
+      "sfx": "sfx-12594",
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:01_1_004"
+      }
+    },
+    {
+      "id": "skill_shenyi",
+      "target": {
+        "kind": "skills",
+        "id": "skill_shenyi"
+      },
+      "sfx": "sfx-13008",
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:01_1_004"
+      }
+    },
+    {
+      "id": "skill_shenyue",
+      "target": {
+        "kind": "skills",
+        "id": "skill_shenyue"
+      },
+      "sfx": "sfx-12815",
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:01_1_004"
+      }
+    },
+    {
+      "id": "skill_shenzhao",
+      "target": {
+        "kind": "skills",
+        "id": "skill_shenzhao"
+      },
+      "sfx": "sfx-13008",
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:01_1_004"
+      }
+    },
+    {
+      "id": "skill_shiyanlian",
+      "target": {
+        "kind": "skills",
+        "id": "skill_shiyanlian"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:04_2_003"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:04_2_008"
+      }
+    },
+    {
+      "id": "skill_shuangling",
+      "target": {
+        "kind": "skills",
+        "id": "skill_shuangling"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:10_3_003"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:10_3_010"
+      }
+    },
+    {
+      "id": "skill_tiancaojianglin",
+      "target": {
+        "kind": "skills",
+        "id": "skill_tiancaojianglin"
+      },
+      "sfx": "sfx-11860",
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:13_3_011"
+      }
+    },
+    {
+      "id": "skill_tianhandidong",
+      "target": {
+        "kind": "skills",
+        "id": "skill_tianhandidong"
+      },
+      "sfx": "sfx-12594",
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:13_3_011"
+      }
+    },
+    {
+      "id": "skill_tida",
+      "target": {
+        "kind": "skills",
+        "id": "skill_tida"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:02_1_003"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:01_1_004"
+      }
+    },
+    {
+      "id": "skill_tupo",
+      "target": {
+        "kind": "skills",
+        "id": "skill_tupo"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:04_1_003"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:01_1_010"
+      }
+    },
+    {
+      "id": "skill_wucailingbo",
+      "target": {
+        "kind": "skills",
+        "id": "skill_wucailingbo"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:07_2_001"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:16_1_014"
+      }
+    },
+    {
+      "id": "skill_xieli",
+      "target": {
+        "kind": "skills",
+        "id": "skill_xieli"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:02_3_001"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:01_3_020"
+      }
+    },
+    {
+      "id": "skill_xifuliusha",
+      "target": {
+        "kind": "skills",
+        "id": "skill_xifuliusha"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:01_1_003"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:16_1_014"
+      }
+    },
+    {
+      "id": "skill_xuemaidongjie",
+      "target": {
+        "kind": "skills",
+        "id": "skill_xuemaidongjie"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:10_1_002"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:10_1_014"
+      }
+    },
+    {
+      "id": "skill_xuemaijiliu",
+      "target": {
+        "kind": "skills",
+        "id": "skill_xuemaijiliu"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:03_2_001"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:03_2_016"
+      }
+    },
+    {
+      "id": "skill_xuemaikuangtao",
+      "target": {
+        "kind": "skills",
+        "id": "skill_xuemaikuangtao"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:03_2_002"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:03_2_016"
+      }
+    },
+    {
+      "id": "skill_xuemaikuosan",
+      "target": {
+        "kind": "skills",
+        "id": "skill_xuemaikuosan"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:03_1_001"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:03_1_004"
+      }
+    },
+    {
+      "id": "skill_xuemailinghua",
+      "target": {
+        "kind": "skills",
+        "id": "skill_xuemailinghua"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:03_3_003"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:03_3_006"
+      }
+    },
+    {
+      "id": "skill_xuemainiliu",
+      "target": {
+        "kind": "skills",
+        "id": "skill_xuemainiliu"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:03_3_003"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:03_3_006"
+      }
+    },
+    {
+      "id": "skill_xuemaipenzhang",
+      "target": {
+        "kind": "skills",
+        "id": "skill_xuemaipenzhang"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:03_1_002"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:03_1_004"
+      }
+    },
+    {
+      "id": "skill_xuemaixijing",
+      "target": {
+        "kind": "skills",
+        "id": "skill_xuemaixijing"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:03_3_001"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:03_3_006"
+      }
+    },
+    {
+      "id": "skill_xueyi",
+      "target": {
+        "kind": "skills",
+        "id": "skill_xueyi"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:03_3_002"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:03_3_006"
+      }
+    },
+    {
+      "id": "skill_xueyong",
+      "target": {
+        "kind": "skills",
+        "id": "skill_xueyong"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:03_3_001"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:03_3_006"
+      }
+    },
+    {
+      "id": "skill_yilingjianglin",
+      "target": {
+        "kind": "skills",
+        "id": "skill_yilingjianglin"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:07_2_002"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:16_1_014"
+      }
+    },
+    {
+      "id": "skill_yingjiao",
+      "target": {
+        "kind": "skills",
+        "id": "skill_yingjiao"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:09_1_003"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:01_1_001"
+      }
+    },
+    {
+      "id": "skill_yinyueyinji",
+      "target": {
+        "kind": "skills",
+        "id": "skill_yinyueyinji"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:07_3_001"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:16_2_004"
+      }
+    },
+    {
+      "id": "skill_yuelingfanbu",
+      "target": {
+        "kind": "skills",
+        "id": "skill_yuelingfanbu"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:09_1_003"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:09_1_012"
+      }
+    },
+    {
+      "id": "skill_yuelingxisheng",
+      "target": {
+        "kind": "skills",
+        "id": "skill_yuelingxisheng"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:09_3_003"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:09_3_011"
+      }
+    },
+    {
+      "id": "skill_yuelingzhizhu",
+      "target": {
+        "kind": "skills",
+        "id": "skill_yuelingzhizhu"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:09_3_001"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:09_3_011"
+      }
+    },
+    {
+      "id": "skill_zhaolingzhaohuan",
+      "target": {
+        "kind": "skills",
+        "id": "skill_zhaolingzhaohuan"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:01_3_001"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:16_3_018"
+      }
+    },
+    {
+      "id": "skill_zhenhou",
+      "target": {
+        "kind": "skills",
+        "id": "skill_zhenhou"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:01_2_002"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:16_2_004"
+      }
+    },
+    {
+      "id": "skill_zhihan",
+      "target": {
+        "kind": "skills",
+        "id": "skill_zhihan"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:10_3_003"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:10_3_010"
+      }
+    },
+    {
+      "id": "skill_zhimingshazhou",
+      "target": {
+        "kind": "skills",
+        "id": "skill_zhimingshazhou"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:01_2_001"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:16_2_004"
+      }
+    },
+    {
+      "id": "skill_zhongquan",
+      "target": {
+        "kind": "skills",
+        "id": "skill_zhongquan"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:01_1_003"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:01_1_016"
+      }
+    }
+  ],
+  "defaultLocale": "zh-CN",
+  "resources": [
+    {
+      "kind": "http",
+      "id": "huanlingshou-cry",
+      "source": "https://seer2-resource.yuuinih.com/sound/pet/303.mp3",
+      "mime": "audio/mpeg"
+    },
+    {
+      "kind": "http",
+      "id": "huanlingshou-fight",
+      "source": "https://seer2-pet-resource.yuuinih.com/public/fight/303.swf",
+      "mime": "application/x-shockwave-flash"
+    },
+    {
+      "kind": "http",
+      "id": "huanlingshou-icon",
+      "source": "https://seer2-resource.yuuinih.com/png/petIcon/303.png",
+      "mime": "image/png"
+    },
+    {
+      "kind": "http",
+      "id": "huanlingshou-portrait",
+      "source": "https://seer2-resource.yuuinih.com/png/pet/303.png",
+      "mime": "image/png"
+    },
+    {
+      "kind": "http",
+      "id": "icon-3403",
+      "source": "https://seer2-resource.yuuinih.com/png/markImage/3403.png",
+      "mime": "image/png"
+    },
+    {
+      "kind": "http",
+      "id": "icon-3404",
+      "source": "https://seer2-resource.yuuinih.com/png/markImage/3404.png",
+      "mime": "image/png"
+    },
+    {
+      "kind": "http",
+      "id": "icon-3405",
+      "source": "https://seer2-resource.yuuinih.com/png/markImage/3405.png",
+      "mime": "image/png"
+    },
+    {
+      "kind": "http",
+      "id": "icon-3406",
+      "source": "https://seer2-resource.yuuinih.com/png/markImage/3406.png",
+      "mime": "image/png"
+    },
+    {
+      "kind": "http",
+      "id": "icon-3407",
+      "source": "https://seer2-resource.yuuinih.com/png/markImage/3407.png",
+      "mime": "image/png"
+    },
+    {
+      "kind": "http",
+      "id": "icon-3408",
+      "source": "https://seer2-resource.yuuinih.com/png/markImage/3408.png",
+      "mime": "image/png"
+    },
+    {
+      "kind": "http",
+      "id": "icon-3448",
+      "source": "https://seer2-resource.yuuinih.com/png/markImage/3448.png",
+      "mime": "image/png"
+    },
+    {
+      "kind": "http",
+      "id": "icon-3468",
+      "source": "https://seer2-resource.yuuinih.com/png/markImage/3468.png",
+      "mime": "image/png"
+    },
+    {
+      "kind": "http",
+      "id": "icon-3469",
+      "source": "https://seer2-resource.yuuinih.com/png/markImage/3469.png",
+      "mime": "image/png"
+    },
+    {
+      "kind": "http",
+      "id": "icon-3513",
+      "source": "https://seer2-resource.yuuinih.com/png/markImage/3513.png",
+      "mime": "image/png"
+    },
+    {
+      "kind": "http",
+      "id": "icon-3514",
+      "source": "https://seer2-resource.yuuinih.com/png/markImage/3514.png",
+      "mime": "image/png"
+    },
+    {
+      "kind": "http",
+      "id": "icon-3515",
+      "source": "https://seer2-resource.yuuinih.com/png/markImage/3515.png",
+      "mime": "image/png"
+    },
+    {
+      "kind": "http",
+      "id": "icon-3517",
+      "source": "https://seer2-resource.yuuinih.com/png/markImage/3517.png",
+      "mime": "image/png"
+    },
+    {
+      "kind": "http",
+      "id": "icon-3518",
+      "source": "https://seer2-resource.yuuinih.com/png/markImage/3518.png",
+      "mime": "image/png"
+    },
+    {
+      "kind": "http",
+      "id": "icon-3573",
+      "source": "https://seer2-resource.yuuinih.com/png/markImage/3573.png",
+      "mime": "image/png"
+    },
+    {
+      "kind": "http",
+      "id": "icon-3574",
+      "source": "https://seer2-resource.yuuinih.com/png/markImage/3574.png",
+      "mime": "image/png"
+    },
+    {
+      "kind": "http",
+      "id": "icon-3575",
+      "source": "https://seer2-resource.yuuinih.com/png/markImage/3575.png",
+      "mime": "image/png"
+    },
+    {
+      "kind": "http",
+      "id": "icon-3576",
+      "source": "https://seer2-resource.yuuinih.com/png/markImage/3576.png",
+      "mime": "image/png"
+    },
+    {
+      "kind": "http",
+      "id": "icon-3618",
+      "source": "https://seer2-resource.yuuinih.com/png/markImage/3618.png",
+      "mime": "image/png"
+    },
+    {
+      "kind": "http",
+      "id": "icon-3619",
+      "source": "https://seer2-resource.yuuinih.com/png/markImage/3619.png",
+      "mime": "image/png"
+    },
+    {
+      "kind": "http",
+      "id": "icon-3620",
+      "source": "https://seer2-resource.yuuinih.com/png/markImage/3620.png",
+      "mime": "image/png"
+    },
+    {
+      "kind": "http",
+      "id": "icon-3621",
+      "source": "https://seer2-resource.yuuinih.com/png/markImage/3621.png",
+      "mime": "image/png"
+    },
+    {
+      "kind": "http",
+      "id": "icon-3622",
+      "source": "https://seer2-resource.yuuinih.com/png/markImage/3622.png",
+      "mime": "image/png"
+    },
+    {
+      "kind": "http",
+      "id": "icon-3663",
+      "source": "https://seer2-resource.yuuinih.com/png/markImage/3663.png",
+      "mime": "image/png"
+    },
+    {
+      "kind": "http",
+      "id": "icon-3664",
+      "source": "https://seer2-resource.yuuinih.com/png/markImage/3664.png",
+      "mime": "image/png"
+    },
+    {
+      "kind": "http",
+      "id": "icon-3665",
+      "source": "https://seer2-resource.yuuinih.com/png/markImage/3665.png",
+      "mime": "image/png"
+    },
+    {
+      "kind": "http",
+      "id": "icon-3666",
+      "source": "https://seer2-resource.yuuinih.com/png/markImage/3666.png",
+      "mime": "image/png"
+    },
+    {
+      "kind": "http",
+      "id": "icon-3667",
+      "source": "https://seer2-resource.yuuinih.com/png/markImage/3667.png",
+      "mime": "image/png"
+    },
+    {
+      "kind": "http",
+      "id": "icon-3668",
+      "source": "https://seer2-resource.yuuinih.com/png/markImage/3668.png",
+      "mime": "image/png"
+    },
+    {
+      "kind": "http",
+      "id": "icon-3677",
+      "source": "https://seer2-resource.yuuinih.com/png/markImage/3677.png",
+      "mime": "image/png"
+    },
+    {
+      "kind": "http",
+      "id": "icon-3678",
+      "source": "https://seer2-resource.yuuinih.com/png/markImage/3678.png",
+      "mime": "image/png"
+    },
+    {
+      "kind": "http",
+      "id": "icon-3679",
+      "source": "https://seer2-resource.yuuinih.com/png/markImage/3679.png",
+      "mime": "image/png"
+    },
+    {
+      "kind": "http",
+      "id": "icon-3680",
+      "source": "https://seer2-resource.yuuinih.com/png/markImage/3680.png",
+      "mime": "image/png"
+    },
+    {
+      "kind": "http",
+      "id": "icon-3681",
+      "source": "https://seer2-resource.yuuinih.com/png/markImage/3681.png",
+      "mime": "image/png"
+    },
+    {
+      "kind": "http",
+      "id": "icon-3688",
+      "source": "https://seer2-resource.yuuinih.com/png/markImage/3688.png",
+      "mime": "image/png"
+    },
+    {
+      "kind": "http",
+      "id": "mailingshou-cry",
+      "source": "https://seer2-resource.yuuinih.com/sound/pet/302.mp3",
+      "mime": "audio/mpeg"
+    },
+    {
+      "kind": "http",
+      "id": "mailingshou-fight",
+      "source": "https://seer2-pet-resource.yuuinih.com/public/fight/302.swf",
+      "mime": "application/x-shockwave-flash"
+    },
+    {
+      "kind": "http",
+      "id": "mailingshou-icon",
+      "source": "https://seer2-resource.yuuinih.com/png/petIcon/302.png",
+      "mime": "image/png"
+    },
+    {
+      "kind": "http",
+      "id": "mailingshou-portrait",
+      "source": "https://seer2-resource.yuuinih.com/png/pet/302.png",
+      "mime": "image/png"
+    },
+    {
+      "kind": "http",
+      "id": "mulingshou-cry",
+      "source": "https://seer2-resource.yuuinih.com/sound/pet/301.mp3",
+      "mime": "audio/mpeg"
+    },
+    {
+      "kind": "http",
+      "id": "mulingshou-fight",
+      "source": "https://seer2-pet-resource.yuuinih.com/public/fight/301.swf",
+      "mime": "application/x-shockwave-flash"
+    },
+    {
+      "kind": "http",
+      "id": "mulingshou-icon",
+      "source": "https://seer2-resource.yuuinih.com/png/petIcon/301.png",
+      "mime": "image/png"
+    },
+    {
+      "kind": "http",
+      "id": "mulingshou-portrait",
+      "source": "https://seer2-resource.yuuinih.com/png/pet/301.png",
+      "mime": "image/png"
+    },
+    {
+      "kind": "http",
+      "id": "qinlingshou-cry",
+      "source": "https://seer2-resource.yuuinih.com/sound/pet/304.mp3",
+      "mime": "audio/mpeg"
+    },
+    {
+      "kind": "http",
+      "id": "qinlingshou-fight",
+      "source": "https://seer2-pet-resource.yuuinih.com/public/fight/304.swf",
+      "mime": "application/x-shockwave-flash"
+    },
+    {
+      "kind": "http",
+      "id": "qinlingshou-icon",
+      "source": "https://seer2-resource.yuuinih.com/png/petIcon/304.png",
+      "mime": "image/png"
+    },
+    {
+      "kind": "http",
+      "id": "qinlingshou-portrait",
+      "source": "https://seer2-resource.yuuinih.com/png/pet/304.png",
+      "mime": "image/png"
+    },
+    {
+      "kind": "http",
+      "id": "sfx-11860",
+      "source": "https://seer2-resource.yuuinih.com/sound/skill/11860.mp3",
+      "mime": "audio/mpeg"
+    },
+    {
+      "kind": "http",
+      "id": "sfx-12209",
+      "source": "https://seer2-resource.yuuinih.com/sound/skill/12209.mp3",
+      "mime": "audio/mpeg"
+    },
+    {
+      "kind": "http",
+      "id": "sfx-12438",
+      "source": "https://seer2-resource.yuuinih.com/sound/skill/12438.mp3",
+      "mime": "audio/mpeg"
+    },
+    {
+      "kind": "http",
+      "id": "sfx-12594",
+      "source": "https://seer2-resource.yuuinih.com/sound/skill/12594.mp3",
+      "mime": "audio/mpeg"
+    },
+    {
+      "kind": "http",
+      "id": "sfx-12811",
+      "source": "https://seer2-resource.yuuinih.com/sound/skill/12811.mp3",
+      "mime": "audio/mpeg"
+    },
+    {
+      "kind": "http",
+      "id": "sfx-12815",
+      "source": "https://seer2-resource.yuuinih.com/sound/skill/12815.mp3",
+      "mime": "audio/mpeg"
+    },
+    {
+      "kind": "http",
+      "id": "sfx-13008",
+      "source": "https://seer2-resource.yuuinih.com/sound/skill/13008.mp3",
+      "mime": "audio/mpeg"
+    },
+    {
+      "kind": "http",
+      "id": "sfx-13103",
+      "source": "https://seer2-resource.yuuinih.com/sound/skill/13103.mp3",
+      "mime": "audio/mpeg"
+    },
+    {
+      "kind": "http",
+      "id": "yilingshou-cry",
+      "source": "https://seer2-resource.yuuinih.com/sound/pet/307.mp3",
+      "mime": "audio/mpeg"
+    },
+    {
+      "kind": "http",
+      "id": "yilingshou-fight",
+      "source": "https://seer2-pet-resource.yuuinih.com/public/fight/307.swf",
+      "mime": "application/x-shockwave-flash"
+    },
+    {
+      "kind": "http",
+      "id": "yilingshou-icon",
+      "source": "https://seer2-resource.yuuinih.com/png/petIcon/307.png",
+      "mime": "image/png"
+    },
+    {
+      "kind": "http",
+      "id": "yilingshou-portrait",
+      "source": "https://seer2-resource.yuuinih.com/png/pet/307.png",
+      "mime": "image/png"
+    },
+    {
+      "kind": "http",
+      "id": "yuelingshou-cry",
+      "source": "https://seer2-resource.yuuinih.com/sound/pet/306.mp3",
+      "mime": "audio/mpeg"
+    },
+    {
+      "kind": "http",
+      "id": "yuelingshou-fight",
+      "source": "https://seer2-pet-resource.yuuinih.com/public/fight/306.swf",
+      "mime": "application/x-shockwave-flash"
+    },
+    {
+      "kind": "http",
+      "id": "yuelingshou-icon",
+      "source": "https://seer2-resource.yuuinih.com/png/petIcon/306.png",
+      "mime": "image/png"
+    },
+    {
+      "kind": "http",
+      "id": "yuelingshou-portrait",
+      "source": "https://seer2-resource.yuuinih.com/png/pet/306.png",
+      "mime": "image/png"
+    },
+    {
+      "kind": "http",
+      "id": "zhaolingshou-cry",
+      "source": "https://seer2-resource.yuuinih.com/sound/pet/305.mp3",
+      "mime": "audio/mpeg"
+    },
+    {
+      "kind": "http",
+      "id": "zhaolingshou-fight",
+      "source": "https://seer2-pet-resource.yuuinih.com/public/fight/305.swf",
+      "mime": "application/x-shockwave-flash"
+    },
+    {
+      "kind": "http",
+      "id": "zhaolingshou-icon",
+      "source": "https://seer2-resource.yuuinih.com/png/petIcon/305.png",
+      "mime": "image/png"
+    },
+    {
+      "kind": "http",
+      "id": "zhaolingshou-portrait",
+      "source": "https://seer2-resource.yuuinih.com/png/pet/305.png",
+      "mime": "image/png"
+    }
+  ],
+  "locales": {
+    "zh-CN": {
+      "mark": {
+        "mark_ability_muling": {
+          "name": "目灵",
+          "description": "免疫不良 体力＜13%时恢复自身最大体力的13%"
+        },
+        "mark_emblem_fusu": {
+          "name": "复苏",
+          "description": "使自身获得复苏领域"
+        },
+        "mark_shengmingfusu": {
+          "name": "生命复苏",
+          "description": "恢复下只出场精灵最大体力的25%"
+        },
+        "mark_wuli": {
+          "name": "无力",
+          "description": "造成伤害减少25%"
+        },
+        "mark_hongliu": {
+          "name": "洪流",
+          "description": "每回合受到55点伤害"
+        },
+        "mark_jinghuahuti": {
+          "name": "精华护体",
+          "description": "前3回合受到物攻伤害减半 后2回合受到特攻伤害减半"
+        },
+        "mark_yichangfankui": {
+          "name": "异常反馈",
+          "description": "行动成功时复制自身异常给对手"
+        },
+        "mark_fusulingyu": {
+          "name": "复苏领域",
+          "description": "体力＜50%时恢复最大体力的9% 换场继承"
+        },
+        "mark_ability_lingmai": {
+          "name": "灵脉",
+          "description": "使自身获得不良免疫 体力为1点时回满怒气 具有血衣时抵挡暴击伤害"
+        },
+        "mark_emblem_chaoxi": {
+          "name": "潮汐",
+          "description": "出场时获得潮汐领域"
+        },
+        "mark_xueyi": {
+          "name": "血衣",
+          "description": "结束时体力降至1点 抵挡等同于剩余层数的伤害"
+        },
+        "mark_chaoxilingyu": {
+          "name": "潮汐领域",
+          "description": "体力＜50%时附加40点固伤 换场继承"
+        },
+        "mark_ability_linghuan": {
+          "name": "灵幻",
+          "description": "使自身获得不良免疫 储存怒气 怒气获得量翻倍 主动换场时恢复下只精灵自身怒气的50%"
+        },
+        "mark_emblem_liehuo": {
+          "name": "烈火",
+          "description": "出场时获得烈火领域"
+        },
+        "mark_jihuo": {
+          "name": "疾火",
+          "description": "每回合恢复10点怒气"
+        },
+        "mark_bumielieyan": {
+          "name": "不灭烈焰",
+          "description": "每层抵挡1点伤害 结束时恢复35点怒气"
+        },
+        "mark_liehuo": {
+          "name": "烈火",
+          "description": "双防值增加70点"
+        },
+        "mark_tisu": {
+          "name": "提速",
+          "description": "速度值增加35点"
+        },
+        "mark_menghuo": {
+          "name": "猛火",
+          "description": "双攻值增加35点"
+        },
+        "mark_chucunnuqi": {
+          "name": "储存怒气",
+          "description": "怒气＞100点时存储并恢复超额怒气 每层储存1点 最多100点"
+        },
+        "mark_liehuolingyu": {
+          "name": "烈火领域",
+          "description": "体力＜50%时每回合恢复10点怒气"
+        },
+        "mark_ability_lingqin": {
+          "name": "灵沁",
+          "description": "免疫冰冻 使自身获得不良免疫 没有受到伤害时恢复10点怒气"
+        },
+        "mark_emblem_hanshuang": {
+          "name": "寒霜",
+          "description": "出场时获得寒霜领域"
+        },
+        "mark_hanshuanglingyu": {
+          "name": "寒霜领域",
+          "description": "体力低于50%时暴击伤害增加15% 换场继承"
+        },
+        "mark_shuangling": {
+          "name": "霜灵",
+          "description": "5回合免疫异常 所有技能必中"
+        },
+        "mark_xuemaidongjie": {
+          "name": "血脉冻结",
+          "description": "5回合无法恢复体力"
+        },
+        "mark_tianhandidong": {
+          "name": "天寒地冻",
+          "description": "下一个技能后制-1"
+        },
+        "mark_ability_lingzhao": {
+          "name": "灵爪",
+          "description": "使自身获得不良免疫 受到暴击强化自身双攻1级"
+        },
+        "mark_emblem_shamo": {
+          "name": "沙漠",
+          "description": "出场时获得沙漠领域"
+        },
+        "mark_shazhou": {
+          "name": "沙咒",
+          "description": "受到暴击伤害提高35%"
+        },
+        "mark_shabaotunshi": {
+          "name": "沙暴吞噬",
+          "description": "每层使下一次攻击造成伤害提高10%"
+        },
+        "mark_songzang": {
+          "name": "送葬",
+          "description": "造成伤害增加60%"
+        },
+        "mark_shapo": {
+          "name": "沙魄",
+          "description": "下一个技能必中且攻击技必定造成暴击"
+        },
+        "mark_fazhou": {
+          "name": "法咒",
+          "description": "下回合开始时使双防降低1级"
+        },
+        "mark_shamolingyu": {
+          "name": "沙漠领域",
+          "description": "体力＜50%时造成伤害提高15% 换场继承"
+        },
+        "mark_ability_lingyue": {
+          "name": "灵月",
+          "description": "使自身获得不良免疫 受到暴击强化自身双防1级"
+        },
+        "mark_emblem_didun": {
+          "name": "地盾",
+          "description": "出场时获得地盾领域"
+        },
+        "mark_nuyi": {
+          "name": "奴役",
+          "description": "下回合开始时使双攻降低1级"
+        },
+        "mark_diyuehujia": {
+          "name": "地月护甲",
+          "description": "每回合吸收65点伤害"
+        },
+        "mark_dixian": {
+          "name": "地陷",
+          "description": "下回合攻击技能无效"
+        },
+        "mark_yuelinghujia": {
+          "name": "月灵护甲",
+          "description": "下回合受到伤害减少60%"
+        },
+        "mark_didunlingyu": {
+          "name": "地盾领域",
+          "description": "体力＜50%时受到伤害降低15% 换场继承"
+        },
+        "mark_ability_xueyi": {
+          "name": "血翼",
+          "description": "使自身获得不良免疫 闪避时恢复35点体力"
+        },
+        "mark_emblem_kongyu": {
+          "name": "空域",
+          "description": "出场时获得空之领域"
+        },
+        "mark_tengfei": {
+          "name": "腾飞",
+          "description": "每受到1次攻击获得1层升空状态 最高4层"
+        },
+        "mark_shengkong": {
+          "name": "升空",
+          "description": "每层闪避率提高15% 最高4层 受到暴击后消失"
+        },
+        "mark_kongbu": {
+          "name": "空步",
+          "description": "下回合抵挡并反弹伤害的35% 无上限"
+        },
+        "mark_caihongyu": {
+          "name": "彩虹羽",
+          "description": "若给对手造成暴击则自己失去100点体力"
+        },
+        "mark_lingkonglingyu": {
+          "name": "空之领域",
+          "description": "体力＜50%时闪避率提高15% 换场继承"
+        },
+        "mark_yinyueyinji": {
+          "name": "银月印记",
+          "description": "使下一只上场的精灵第一回合获得70%的闪避率"
+        }
+      },
+      "skill": {
+        "skill_tida": {
+          "name": "踢打",
+          "description": "5%弱化对手物防1级"
+        },
+        "skill_lvguang": {
+          "name": "绿光",
+          "description": "5%弱化对手特防1级"
+        },
+        "skill_jinghua": {
+          "name": "精华",
+          "description": "恢复自身最大体力的25%"
+        },
+        "skill_boduo": {
+          "name": "剥夺",
+          "description": "使对手获得无力"
+        },
+        "skill_lingmuzhiguang": {
+          "name": "灵目之光",
+          "description": "附加65点固伤"
+        },
+        "skill_xieli": {
+          "name": "卸力",
+          "description": "弱化对手双攻1级"
+        },
+        "skill_shengmingtongdao": {
+          "name": "生命通道",
+          "description": "恢复自身并附加对手当前体力13%的体力 最多100点"
+        },
+        "skill_shengminghongliu": {
+          "name": "生命洪流",
+          "description": "使对手获得洪流"
+        },
+        "skill_shengmingdaoliu": {
+          "name": "生命倒流",
+          "description": "体力＞50%时消耗65点体力并恢复15点怒气"
+        },
+        "skill_chunjingzhiye": {
+          "name": "纯净之叶",
+          "description": "解除自身弱化"
+        },
+        "skill_shengmingjiliu": {
+          "name": "生命激流",
+          "description": "体力＜50%时吸收对手65点体力"
+        },
+        "skill_jinghuahuti": {
+          "name": "精华护体",
+          "description": "使自身获得精华护体"
+        },
+        "skill_tiancaojianglin": {
+          "name": "天草降临",
+          "description": "必中 恢复自身当前体力的50%"
+        },
+        "skill_shengmingfusu": {
+          "name": "生命复苏",
+          "description": "恢复自身最大体力的25%并获得生命复苏"
+        },
+        "skill_huiguiyuandian": {
+          "name": "回归原点",
+          "description": "恢复双方最大体力的50%"
+        },
+        "skill_lingmu": {
+          "name": "灵目",
+          "description": "使自身获得异常反馈"
+        },
+        "skill_shenmu": {
+          "name": "神目",
+          "description": "必中 造成伤害不低于200点"
+        },
+        "skill_paiji": {
+          "name": "拍击",
+          "description": "5%弱化对手特攻1级"
+        },
+        "skill_jilang": {
+          "name": "激浪",
+          "description": "5%弱化对手物攻1级"
+        },
+        "skill_ningxue": {
+          "name": "凝血",
+          "description": "强化自身特攻1级 50%消耗50点体力效果2倍 对手溺水时必定生效"
+        },
+        "skill_xueyi": {
+          "name": "血衣",
+          "description": "先制+1 使自身获得自身当前体力点数的血衣 再次使用消耗当前体力的30%并回满血衣"
+        },
+        "skill_xuemaijiliu": {
+          "name": "血脉激流",
+          "description": "消耗35点体力增加50点威力"
+        },
+        "skill_xuemaikuosan": {
+          "name": "血脉扩散",
+          "description": "消耗45点体力附加60点伤害"
+        },
+        "skill_xueyong": {
+          "name": "血涌",
+          "description": "使对手溺水"
+        },
+        "skill_penyong": {
+          "name": "喷涌",
+          "description": "对手溺水时连击2次"
+        },
+        "skill_huanbu": {
+          "name": "缓步",
+          "description": "弱化对手速度1级"
+        },
+        "skill_xuemaikuangtao": {
+          "name": "血脉狂涛",
+          "description": "消耗55点体力伤害增加65%"
+        },
+        "skill_feixue": {
+          "name": "沸血",
+          "description": "消耗65点体力暴击率增加75%"
+        },
+        "skill_xuemailinghua": {
+          "name": "血脉灵化",
+          "description": "强化自身物防1级并获得弱化免疫"
+        },
+        "skill_haitianyise": {
+          "name": "海天一色",
+          "description": "必中 使自身获得异常免疫"
+        },
+        "skill_xuemaipenzhang": {
+          "name": "血脉喷张",
+          "description": "附加自身最大体力20%的固伤"
+        },
+        "skill_xuemaixijing": {
+          "name": "血脉洗净",
+          "description": "清除对手强化"
+        },
+        "skill_xuemainiliu": {
+          "name": "血脉逆流",
+          "description": "回满怒气并消耗等值的体力"
+        },
+        "skill_shenmai": {
+          "name": "神脉",
+          "description": "必中 造成伤害不低于200点"
+        },
+        "skill_tupo": {
+          "name": "突破",
+          "description": "5%弱化对手物防1级"
+        },
+        "skill_chiti": {
+          "name": "炽蹄",
+          "description": "5%弱化对手特攻1级"
+        },
+        "skill_huanyan": {
+          "name": "幻焰",
+          "description": "强化自身物攻1级"
+        },
+        "skill_huoyingwuzong": {
+          "name": "火影无踪",
+          "description": "先制+1"
+        },
+        "skill_nuyanzhao": {
+          "name": "怒焰爪",
+          "description": "恢复自身25点怒气"
+        },
+        "skill_huankonghuo": {
+          "name": "幻空火",
+          "description": "怒气＞50点时增加50点威力"
+        },
+        "skill_shayan": {
+          "name": "刹焰",
+          "description": "强化自身特攻1级"
+        },
+        "skill_shiyanlian": {
+          "name": "噬焰链",
+          "description": "解除自身弱化"
+        },
+        "skill_baoyantu": {
+          "name": "爆炎突",
+          "description": "无视对手双防强化"
+        },
+        "skill_jihuozhisu": {
+          "name": "疾火之速",
+          "description": "强化自身速度1级并获得疾火"
+        },
+        "skill_huanlingtuxi": {
+          "name": "幻灵突袭",
+          "description": "必中"
+        },
+        "skill_bumielieyan": {
+          "name": "不灭烈焰",
+          "description": "使自身获得不灭烈焰"
+        },
+        "skill_fenhuotianqu": {
+          "name": "焚火天躯",
+          "description": "必中 附加自身存储怒气的伤害"
+        },
+        "skill_huanyingchilian": {
+          "name": "幻影赤炼",
+          "description": "使自身获得35点提速"
+        },
+        "skill_menghuoranshao": {
+          "name": "猛火燃烧",
+          "description": "强化自身双攻1级并获得猛火"
+        },
+        "skill_huanlingchengjie": {
+          "name": "幻灵惩戒",
+          "description": "50%使对手烧伤"
+        },
+        "skill_shenhuan": {
+          "name": "神幻",
+          "description": "必中 造成伤害不低于200点"
+        },
+        "skill_pusha": {
+          "name": "扑杀",
+          "description": "5%弱化对手物防1级"
+        },
+        "skill_bingfeng": {
+          "name": "冰封",
+          "description": "5%弱化对手特攻1级"
+        },
+        "skill_zhihan": {
+          "name": "至寒",
+          "description": "强化自身物攻1级"
+        },
+        "skill_qinlingdongjie": {
+          "name": "沁灵冻结",
+          "description": "先制+1 30%使对手冰冻 对手单项强化＞2级时必定冰冻"
+        },
+        "skill_hanbingjienan": {
+          "name": "寒冰劫难",
+          "description": "对手冰冻时必定暴击"
+        },
+        "skill_hanfengcigu": {
+          "name": "寒风刺骨",
+          "description": "使对手冻伤"
+        },
+        "skill_hanbingzhui": {
+          "name": "寒冰锥",
+          "description": "对手冻伤时附加100点固伤"
+        },
+        "skill_hanbingxueci": {
+          "name": "寒冰血刺",
+          "description": "使对手强力流血 对手强力流血时恢复自身50点体力"
+        },
+        "skill_shuangling": {
+          "name": "霜灵",
+          "description": "使自身获得霜灵"
+        },
+        "skill_xuemaidongjie": {
+          "name": "血脉冻结",
+          "description": "使对手获得血脉冻结"
+        },
+        "skill_rulvbobing": {
+          "name": "如履薄冰",
+          "description": "弱化对手速度1级"
+        },
+        "skill_bingdongkongjian": {
+          "name": "冰冻空间",
+          "description": "必中"
+        },
+        "skill_tianhandidong": {
+          "name": "天寒地冻",
+          "description": "使对手获得天寒地冻"
+        },
+        "skill_qinlingjuexing": {
+          "name": "沁灵觉醒",
+          "description": "强化自身物攻特防1级"
+        },
+        "skill_qinlingzhixi": {
+          "name": "沁灵之息",
+          "description": "解除自身弱化 每级弱化恢复自身最大体力的7%"
+        },
+        "skill_qinlingzhiying": {
+          "name": "沁灵之影",
+          "description": "70%使对手冻伤 30%强化自身速度1级 对手冻伤时必定强化"
+        },
+        "skill_shenqin": {
+          "name": "神沁",
+          "description": "必中 造成伤害不低于200点"
+        },
+        "skill_zhongquan": {
+          "name": "重拳",
+          "description": "10%弱化对手速度1级"
+        },
+        "skill_zhenhou": {
+          "name": "震吼",
+          "description": "10%弱化对手物防1级"
+        },
+        "skill_shashipifu": {
+          "name": "沙石皮肤",
+          "description": "强化自身物攻1级"
+        },
+        "skill_lingzhaofazhou": {
+          "name": "灵爪法咒",
+          "description": "使对手获得法咒"
+        },
+        "skill_shabaoquan": {
+          "name": "沙暴拳",
+          "description": "对手具有弱化时恢复自身30点怒气"
+        },
+        "skill_baolishaquan": {
+          "name": "暴戾沙拳",
+          "description": "对手每级强化提高20%暴击率"
+        },
+        "skill_zhimingshazhou": {
+          "name": "致命沙咒",
+          "description": "使对手获得沙咒"
+        },
+        "skill_xifuliusha": {
+          "name": "吸附流沙",
+          "description": "恢复造成伤害25%的体力"
+        },
+        "skill_shashunshen": {
+          "name": "砂瞬身",
+          "description": "先制+1"
+        },
+        "skill_shalinglizhao": {
+          "name": "沙灵利爪",
+          "description": "必中"
+        },
+        "skill_shalingfenghua": {
+          "name": "沙灵风化",
+          "description": "10%使对手石化 暴击时效果6倍"
+        },
+        "skill_shabaotunshi": {
+          "name": "沙暴吞噬",
+          "description": "解除自身弱化 每级使自身获得1层沙暴吞噬"
+        },
+        "skill_shapubaimuzang": {
+          "name": "沙瀑百墓葬",
+          "description": "必中 使自身获得送葬"
+        },
+        "skill_buhuoshahun": {
+          "name": "捕获沙魂",
+          "description": "击败对手使自身获得沙魄"
+        },
+        "skill_zhaolingzhaohuan": {
+          "name": "爪灵召唤",
+          "description": "强化自身双攻1级"
+        },
+        "skill_huangquanshabao": {
+          "name": "黄泉沙暴",
+          "description": "自身体力降至1点并附加失去体力的威力 附加威力最多514点"
+        },
+        "skill_shenzhao": {
+          "name": "神爪",
+          "description": "必中 造成伤害不低于200点"
+        },
+        "skill_yingjiao": {
+          "name": "硬角",
+          "description": "5%弱化对手特攻1级"
+        },
+        "skill_fazhou": {
+          "name": "法咒",
+          "description": "5%弱化对手物攻1级"
+        },
+        "skill_dihu": {
+          "name": "地护",
+          "description": "强化自身物防1级"
+        },
+        "skill_nuyi": {
+          "name": "奴役",
+          "description": "使对手获得奴役"
+        },
+        "skill_dizhen": {
+          "name": "地震",
+          "description": "对手具有弱化时造成伤害提升50%"
+        },
+        "skill_qiangzhenbo": {
+          "name": "强震波",
+          "description": "20%使对手昏迷 对手满体力时效果1.75倍"
+        },
+        "skill_diyuehujia": {
+          "name": "地月护甲",
+          "description": "使自身获得地月护甲"
+        },
+        "skill_dixian": {
+          "name": "地陷",
+          "description": "使对手获得地陷 连续使用无效"
+        },
+        "skill_yuelingfanbu": {
+          "name": "月灵反哺",
+          "description": "恢复造成伤害25%的体力"
+        },
+        "skill_jiayu": {
+          "name": "驾驭",
+          "description": "50%强化自身物攻1级"
+        },
+        "skill_lingyuedixi": {
+          "name": "灵月地袭",
+          "description": "必中"
+        },
+        "skill_lingyuejinghua": {
+          "name": "灵月净化",
+          "description": "解除自身弱化"
+        },
+        "skill_shanbengdilie": {
+          "name": "山崩地裂",
+          "description": "必中 使自身获得月灵护甲"
+        },
+        "skill_juedituxi": {
+          "name": "掘地突袭",
+          "description": "造成伤害不低于100点 使对手强力流血"
+        },
+        "skill_yuelingzhizhu": {
+          "name": "月灵之助",
+          "description": "强化自身双防1级"
+        },
+        "skill_yuelingxisheng": {
+          "name": "月灵牺牲",
+          "description": "体力降为1点 使对手最高的2项能力值弱化不低于2级 体力＜20%时无效"
+        },
+        "skill_shenyue": {
+          "name": "神月",
+          "description": "必中 造成伤害不低于200点"
+        },
+        "skill_jianjiao": {
+          "name": "尖角",
+          "description": "5%弱化对手特防1级"
+        },
+        "skill_lingti": {
+          "name": "灵蹄",
+          "description": "5%弱化对手速度1级"
+        },
+        "skill_linghua": {
+          "name": "灵化",
+          "description": "强化自身特攻1级"
+        },
+        "skill_kongzhizhuzai": {
+          "name": "空之主宰",
+          "description": "使自身获得腾飞"
+        },
+        "skill_fuchongcaita": {
+          "name": "俯冲踩踏",
+          "description": "每层升空提高20点威力"
+        },
+        "skill_wucailingbo": {
+          "name": "五彩凌波",
+          "description": "每层升空恢复5点怒气"
+        },
+        "skill_yinyueyinji": {
+          "name": "银月印记",
+          "description": "恢复自身最大体力的25%并获得银月印记"
+        },
+        "skill_caihongyu": {
+          "name": "彩虹羽",
+          "description": "使对手获得彩虹羽"
+        },
+        "skill_caihongxili": {
+          "name": "彩虹洗礼",
+          "description": "清除对手强化 解除自身弱化"
+        },
+        "skill_yilingjianglin": {
+          "name": "翼灵降临",
+          "description": "先制+1"
+        },
+        "skill_dujiaochuanci": {
+          "name": "独角穿刺",
+          "description": "无视对手双防强化"
+        },
+        "skill_jingzuanti": {
+          "name": "晶钻蹄",
+          "description": "必中"
+        },
+        "skill_qicaishenghongbo": {
+          "name": "七彩圣虹波",
+          "description": "必中 使对手沉默"
+        },
+        "skill_lingjue": {
+          "name": "灵觉",
+          "description": "强化自身特攻特防1级"
+        },
+        "skill_lingyikongbu": {
+          "name": "灵翼空步",
+          "description": "使自身获得空步 连续使用无效"
+        },
+        "skill_lingyibenxi": {
+          "name": "灵翼奔袭",
+          "description": "后出手时强化自身速度1级"
+        },
+        "skill_shenyi": {
+          "name": "神翼",
+          "description": "造成伤害不低于200点"
+        }
+      },
+      "species": {
+        "pet_mulingshou": {
+          "name": "目灵兽",
+          "description": "精灵王之双目 草目氏族不朽的守护兽"
+        },
+        "pet_mailingshou": {
+          "name": "脉灵兽",
+          "description": "精灵王之血脉 水脉氏族不朽的守护兽"
+        },
+        "pet_huanlingshou": {
+          "name": "幻灵兽",
+          "description": "精灵王之躯体 火幻氏族不朽的守护兽"
+        },
+        "pet_qinlingshou": {
+          "name": "沁灵兽",
+          "description": "精灵王之心脏 冰沁氏族不朽的守护兽"
+        },
+        "pet_zhaolingshou": {
+          "name": "爪灵兽",
+          "description": "精灵王之利爪 沙爪氏族不朽的守护兽"
+        },
+        "pet_yuelingshou": {
+          "name": "月灵兽",
+          "description": "精灵王之犄角 地月氏族不朽的守护兽"
+        },
+        "pet_yilingshou": {
+          "name": "翼灵兽",
+          "description": "精灵王之双翼 飞翼氏族不朽的守护兽"
+        }
+      }
+    }
+  }
+}

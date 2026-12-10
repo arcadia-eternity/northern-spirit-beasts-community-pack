@@ -1,0 +1,4686 @@
+{
+  "data": {
+    "species": [
+      {
+        "id": "pet_huanlingshou",
+        "num": 303,
+        "element": "Fire",
+        "baseStats": {
+          "hp": 190,
+          "atk": 180,
+          "def": 165,
+          "spa": 180,
+          "spd": 165,
+          "spe": 165
+        },
+        "heightRange": [
+          98,
+          103
+        ],
+        "weightRange": [
+          100,
+          105
+        ],
+        "genderRatio": [
+          0,
+          10
+        ],
+        "ability": [
+          {
+            "$ref": {
+              "projectId": "northern-spirit-beasts-community",
+              "kind": "mark",
+              "id": "mark_ability_linghuan"
+            }
+          }
+        ],
+        "emblem": [
+          {
+            "$ref": {
+              "projectId": "northern-spirit-beasts-community",
+              "kind": "mark",
+              "id": "mark_emblem_liehuo"
+            }
+          }
+        ],
+        "learnable_skills": [
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_tupo"
+              }
+            },
+            "level": 1,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_chiti"
+              }
+            },
+            "level": 5,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_huanyan"
+              }
+            },
+            "level": 10,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_huoyingwuzong"
+              }
+            },
+            "level": 15,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_nuyanzhao"
+              }
+            },
+            "level": 20,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_huankonghuo"
+              }
+            },
+            "level": 25,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_shayan"
+              }
+            },
+            "level": 30,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_shiyanlian"
+              }
+            },
+            "level": 35,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_baoyantu"
+              }
+            },
+            "level": 40,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_jihuozhisu"
+              }
+            },
+            "level": 45,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_huanlingtuxi"
+              }
+            },
+            "level": 50,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_bumielieyan"
+              }
+            },
+            "level": 55,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_fenhuotianqu"
+              }
+            },
+            "level": 60,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_huanyingchilian"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_menghuoranshao"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_huanlingchengjie"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_shenhuan"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          }
+        ]
+      },
+      {
+        "id": "pet_mailingshou",
+        "num": 302,
+        "element": "Water",
+        "baseStats": {
+          "hp": 195,
+          "atk": 165,
+          "def": 170,
+          "spa": 180,
+          "spd": 165,
+          "spe": 160
+        },
+        "heightRange": [
+          87,
+          92
+        ],
+        "weightRange": [
+          105,
+          110
+        ],
+        "genderRatio": [
+          10,
+          0
+        ],
+        "ability": [
+          {
+            "$ref": {
+              "projectId": "northern-spirit-beasts-community",
+              "kind": "mark",
+              "id": "mark_ability_lingmai"
+            }
+          }
+        ],
+        "emblem": [
+          {
+            "$ref": {
+              "projectId": "northern-spirit-beasts-community",
+              "kind": "mark",
+              "id": "mark_emblem_chaoxi"
+            }
+          }
+        ],
+        "learnable_skills": [
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_paiji"
+              }
+            },
+            "level": 1,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_jilang"
+              }
+            },
+            "level": 5,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_ningxue"
+              }
+            },
+            "level": 10,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_xueyi"
+              }
+            },
+            "level": 15,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_xuemaijiliu"
+              }
+            },
+            "level": 20,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_xuemaikuosan"
+              }
+            },
+            "level": 25,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_xueyong"
+              }
+            },
+            "level": 30,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_penyong"
+              }
+            },
+            "level": 35,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_huanbu"
+              }
+            },
+            "level": 40,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_xuemaikuangtao"
+              }
+            },
+            "level": 45,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_feixue"
+              }
+            },
+            "level": 50,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_xuemailinghua"
+              }
+            },
+            "level": 55,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_haitianyise"
+              }
+            },
+            "level": 60,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_xuemaipenzhang"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_xuemaixijing"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_xuemainiliu"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_shenmai"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          }
+        ]
+      },
+      {
+        "id": "pet_mulingshou",
+        "num": 301,
+        "element": "Grass",
+        "baseStats": {
+          "hp": 200,
+          "atk": 155,
+          "def": 185,
+          "spa": 160,
+          "spd": 180,
+          "spe": 155
+        },
+        "heightRange": [
+          110,
+          115
+        ],
+        "weightRange": [
+          65,
+          70
+        ],
+        "genderRatio": [
+          0,
+          10
+        ],
+        "ability": [
+          {
+            "$ref": {
+              "projectId": "northern-spirit-beasts-community",
+              "kind": "mark",
+              "id": "mark_ability_muling"
+            }
+          }
+        ],
+        "emblem": [
+          {
+            "$ref": {
+              "projectId": "northern-spirit-beasts-community",
+              "kind": "mark",
+              "id": "mark_emblem_fusu"
+            }
+          }
+        ],
+        "learnable_skills": [
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_tida"
+              }
+            },
+            "level": 1,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_lvguang"
+              }
+            },
+            "level": 5,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_jinghua"
+              }
+            },
+            "level": 10,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_boduo"
+              }
+            },
+            "level": 15,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_lingmuzhiguang"
+              }
+            },
+            "level": 20,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_xieli"
+              }
+            },
+            "level": 25,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_shengmingtongdao"
+              }
+            },
+            "level": 30,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_shengminghongliu"
+              }
+            },
+            "level": 35,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_shengmingdaoliu"
+              }
+            },
+            "level": 40,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_chunjingzhiye"
+              }
+            },
+            "level": 45,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_shengmingjiliu"
+              }
+            },
+            "level": 50,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_jinghuahuti"
+              }
+            },
+            "level": 55,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_tiancaojianglin"
+              }
+            },
+            "level": 60,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_shengmingfusu"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_huiguiyuandian"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_lingmu"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_shenmu"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          }
+        ]
+      },
+      {
+        "id": "pet_qinlingshou",
+        "num": 304,
+        "element": "Ice",
+        "baseStats": {
+          "hp": 190,
+          "atk": 180,
+          "def": 165,
+          "spa": 170,
+          "spd": 170,
+          "spe": 160
+        },
+        "heightRange": [
+          98,
+          103
+        ],
+        "weightRange": [
+          100,
+          105
+        ],
+        "genderRatio": [
+          0,
+          10
+        ],
+        "ability": [
+          {
+            "$ref": {
+              "projectId": "northern-spirit-beasts-community",
+              "kind": "mark",
+              "id": "mark_ability_lingqin"
+            }
+          }
+        ],
+        "emblem": [
+          {
+            "$ref": {
+              "projectId": "northern-spirit-beasts-community",
+              "kind": "mark",
+              "id": "mark_emblem_hanshuang"
+            }
+          }
+        ],
+        "learnable_skills": [
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_pusha"
+              }
+            },
+            "level": 1,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_bingfeng"
+              }
+            },
+            "level": 5,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_zhihan"
+              }
+            },
+            "level": 10,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_qinlingdongjie"
+              }
+            },
+            "level": 15,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_hanbingjienan"
+              }
+            },
+            "level": 20,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_hanfengcigu"
+              }
+            },
+            "level": 25,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_hanbingzhui"
+              }
+            },
+            "level": 30,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_hanbingxueci"
+              }
+            },
+            "level": 35,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_shuangling"
+              }
+            },
+            "level": 40,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_xuemaidongjie"
+              }
+            },
+            "level": 45,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_rulvbobing"
+              }
+            },
+            "level": 50,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_bingdongkongjian"
+              }
+            },
+            "level": 55,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_tianhandidong"
+              }
+            },
+            "level": 60,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_qinlingjuexing"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_qinlingzhixi"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_qinlingzhiying"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_shenqin"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          }
+        ]
+      },
+      {
+        "id": "pet_yilingshou",
+        "num": 307,
+        "element": "Flying",
+        "baseStats": {
+          "hp": 190,
+          "atk": 165,
+          "def": 165,
+          "spa": 180,
+          "spd": 165,
+          "spe": 170
+        },
+        "heightRange": [
+          120,
+          125
+        ],
+        "weightRange": [
+          52,
+          57
+        ],
+        "genderRatio": [
+          10,
+          0
+        ],
+        "ability": [
+          {
+            "$ref": {
+              "projectId": "northern-spirit-beasts-community",
+              "kind": "mark",
+              "id": "mark_ability_xueyi"
+            }
+          }
+        ],
+        "emblem": [
+          {
+            "$ref": {
+              "projectId": "northern-spirit-beasts-community",
+              "kind": "mark",
+              "id": "mark_emblem_kongyu"
+            }
+          }
+        ],
+        "learnable_skills": [
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_jianjiao"
+              }
+            },
+            "level": 1,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_lingti"
+              }
+            },
+            "level": 5,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_linghua"
+              }
+            },
+            "level": 10,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_kongzhizhuzai"
+              }
+            },
+            "level": 15,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_fuchongcaita"
+              }
+            },
+            "level": 20,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_wucailingbo"
+              }
+            },
+            "level": 25,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_yinyueyinji"
+              }
+            },
+            "level": 30,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_caihongyu"
+              }
+            },
+            "level": 35,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_caihongxili"
+              }
+            },
+            "level": 40,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_yilingjianglin"
+              }
+            },
+            "level": 45,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_dujiaochuanci"
+              }
+            },
+            "level": 50,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_jingzuanti"
+              }
+            },
+            "level": 55,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_qicaishenghongbo"
+              }
+            },
+            "level": 60,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_lingjue"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_lingyikongbu"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_lingyibenxi"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_shenyi"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          }
+        ]
+      },
+      {
+        "id": "pet_yuelingshou",
+        "num": 306,
+        "element": "Ground",
+        "baseStats": {
+          "hp": 195,
+          "atk": 175,
+          "def": 170,
+          "spa": 165,
+          "spd": 170,
+          "spe": 160
+        },
+        "heightRange": [
+          87,
+          92
+        ],
+        "weightRange": [
+          105,
+          110
+        ],
+        "genderRatio": [
+          0,
+          10
+        ],
+        "ability": [
+          {
+            "$ref": {
+              "projectId": "northern-spirit-beasts-community",
+              "kind": "mark",
+              "id": "mark_ability_lingyue"
+            }
+          }
+        ],
+        "emblem": [
+          {
+            "$ref": {
+              "projectId": "northern-spirit-beasts-community",
+              "kind": "mark",
+              "id": "mark_emblem_didun"
+            }
+          }
+        ],
+        "learnable_skills": [
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_yingjiao"
+              }
+            },
+            "level": 1,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_fazhou"
+              }
+            },
+            "level": 5,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_dihu"
+              }
+            },
+            "level": 10,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_nuyi"
+              }
+            },
+            "level": 15,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_dizhen"
+              }
+            },
+            "level": 20,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_qiangzhenbo"
+              }
+            },
+            "level": 25,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_diyuehujia"
+              }
+            },
+            "level": 30,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_dixian"
+              }
+            },
+            "level": 35,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_yuelingfanbu"
+              }
+            },
+            "level": 40,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_jiayu"
+              }
+            },
+            "level": 45,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_lingyuedixi"
+              }
+            },
+            "level": 50,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_lingyuejinghua"
+              }
+            },
+            "level": 55,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_shanbengdilie"
+              }
+            },
+            "level": 60,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_juedituxi"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_yuelingzhizhu"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_yuelingxisheng"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_shenyue"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          }
+        ]
+      },
+      {
+        "id": "pet_zhaolingshou",
+        "num": 305,
+        "element": "Desert",
+        "baseStats": {
+          "hp": 195,
+          "atk": 180,
+          "def": 165,
+          "spa": 165,
+          "spd": 170,
+          "spe": 160
+        },
+        "heightRange": [
+          88,
+          93
+        ],
+        "weightRange": [
+          110,
+          115
+        ],
+        "genderRatio": [
+          0,
+          10
+        ],
+        "ability": [
+          {
+            "$ref": {
+              "projectId": "northern-spirit-beasts-community",
+              "kind": "mark",
+              "id": "mark_ability_lingzhao"
+            }
+          }
+        ],
+        "emblem": [
+          {
+            "$ref": {
+              "projectId": "northern-spirit-beasts-community",
+              "kind": "mark",
+              "id": "mark_emblem_shamo"
+            }
+          }
+        ],
+        "learnable_skills": [
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_zhongquan"
+              }
+            },
+            "level": 1,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_zhenhou"
+              }
+            },
+            "level": 5,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_shashipifu"
+              }
+            },
+            "level": 10,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_lingzhaofazhou"
+              }
+            },
+            "level": 15,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_shabaoquan"
+              }
+            },
+            "level": 20,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_baolishaquan"
+              }
+            },
+            "level": 25,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_zhimingshazhou"
+              }
+            },
+            "level": 30,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_xifuliusha"
+              }
+            },
+            "level": 35,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_shashunshen"
+              }
+            },
+            "level": 40,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_shalinglizhao"
+              }
+            },
+            "level": 45,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_shalingfenghua"
+              }
+            },
+            "level": 50,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_shabaotunshi"
+              }
+            },
+            "level": 55,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_shapubaimuzang"
+              }
+            },
+            "level": 60,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_buhuoshahun"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_zhaolingzhaohuan"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_huangquanshabao"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "skill",
+                "id": "skill_shenzhao"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          }
+        ]
+      }
+    ],
+    "skills": [
+      {
+        "id": "skill_baolishaquan",
+        "element": "Desert",
+        "category": "Physical",
+        "power": 80,
+        "rage": 20,
+        "accuracy": 100,
+        "behaviors": [
+          {
+            "useId": "effect_skill_add_20_crit_rate_per_target_boost_stage",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "effect_skill_add_20_crit_rate_per_target_boost_stage"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_baoyantu",
+        "element": "Fire",
+        "category": "Physical",
+        "power": 110,
+        "rage": 25,
+        "accuracy": 100,
+        "ignoreOpponentStageStrategy": "positive"
+      },
+      {
+        "id": "skill_bingdongkongjian",
+        "element": "Ice",
+        "category": "Physical",
+        "power": 115,
+        "rage": 25,
+        "accuracy": 100,
+        "sureHit": true
+      },
+      {
+        "id": "skill_bingfeng",
+        "element": "Ice",
+        "category": "Special",
+        "power": 65,
+        "rage": 5,
+        "accuracy": 100,
+        "effect": [
+          "effect_skill_reduce_opponent_spa_1_stage_5_percent"
+        ]
+      },
+      {
+        "id": "skill_boduo",
+        "element": "Normal",
+        "category": "Physical",
+        "power": 70,
+        "rage": 10,
+        "accuracy": 100,
+        "behaviors": [
+          {
+            "useId": "inflict-wuli",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "inflict-wuli"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_buhuoshahun",
+        "element": "Desert",
+        "category": "Physical",
+        "power": 100,
+        "rage": 20,
+        "accuracy": 100,
+        "behaviors": [
+          {
+            "useId": "effect_skill_gain_shapo_on_defeat",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "effect_skill_gain_shapo_on_defeat"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_bumielieyan",
+        "element": "Fire",
+        "category": "Status",
+        "power": 0,
+        "rage": 20,
+        "accuracy": 100,
+        "behaviors": [
+          {
+            "useId": "effect_skill_add_self_shield_150_and_defenses_70",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "effect_skill_add_self_shield_150_and_defenses_70"
+              }
+            }
+          }
+        ],
+        "target": "self"
+      },
+      {
+        "id": "skill_caihongxili",
+        "element": "Flying",
+        "category": "Status",
+        "power": 0,
+        "rage": 20,
+        "accuracy": 100,
+        "effect": [
+          "effect_skill_opponent_clear_stage",
+          "effect_skill_clear_self_negative_stage"
+        ],
+        "target": "opponent"
+      },
+      {
+        "id": "skill_caihongyu",
+        "element": "Flying",
+        "category": "Special",
+        "power": 95,
+        "rage": 20,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "inflict-rainbow-feather-on-hit",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "inflict-rainbow-feather-on-hit"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_chiti",
+        "element": "Fire",
+        "category": "Special",
+        "power": 65,
+        "rage": 5,
+        "accuracy": 100,
+        "effect": [
+          "effect_skill_reduce_opponent_spa_1_stage_5_percent"
+        ]
+      },
+      {
+        "id": "skill_chunjingzhiye",
+        "element": "Grass",
+        "category": "Status",
+        "power": 0,
+        "rage": 20,
+        "accuracy": 100,
+        "effect": [
+          "effect_skill_clear_self_negative_stage"
+        ],
+        "target": "self"
+      },
+      {
+        "id": "skill_dihu",
+        "element": "Ground",
+        "category": "Status",
+        "power": 0,
+        "rage": 10,
+        "accuracy": 100,
+        "effect": [
+          "effect_skill_raise_def_1_stage"
+        ],
+        "target": "self"
+      },
+      {
+        "id": "skill_dixian",
+        "element": "Ground",
+        "category": "Special",
+        "power": 85,
+        "rage": 20,
+        "accuracy": 100,
+        "behaviors": [
+          {
+            "useId": "apply-ground-collapse-on-nonconsecutive-use",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "apply-ground-collapse-on-nonconsecutive-use"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_diyuehujia",
+        "element": "Ground",
+        "category": "Status",
+        "power": 0,
+        "rage": 20,
+        "accuracy": 100,
+        "behaviors": [
+          {
+            "useId": "grant-earth-moon-armor",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "grant-earth-moon-armor"
+              }
+            }
+          }
+        ],
+        "target": "self"
+      },
+      {
+        "id": "skill_dizhen",
+        "element": "Ground",
+        "category": "Physical",
+        "power": 80,
+        "rage": 15,
+        "accuracy": 100,
+        "behaviors": [
+          {
+            "useId": "increase-damage-against-weakened-target",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "increase-damage-against-weakened-target"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_dujiaochuanci",
+        "element": "Flying",
+        "category": "Physical",
+        "power": 100,
+        "rage": 25,
+        "accuracy": 100,
+        "ignoreOpponentStageStrategy": "positive"
+      },
+      {
+        "id": "skill_fazhou",
+        "element": "Ground",
+        "category": "Special",
+        "power": 65,
+        "rage": 5,
+        "accuracy": 100,
+        "effect": [
+          "effect_skill_reduce_opponent_atk_1_stage_5_percent"
+        ]
+      },
+      {
+        "id": "skill_feixue",
+        "element": "Water",
+        "category": "Special",
+        "power": 110,
+        "rage": 45,
+        "accuracy": 100,
+        "behaviors": [
+          {
+            "useId": "pay-65-hp-for-75-crit",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "pay-65-hp-for-75-crit"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_fenhuotianqu",
+        "element": "Fire",
+        "category": "Climax",
+        "power": 175,
+        "rage": 100,
+        "accuracy": 100,
+        "behaviors": [
+          {
+            "useId": "effect_skill_add_damage_equal_to_stored_rage_before_payment",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "effect_skill_add_damage_equal_to_stored_rage_before_payment"
+              }
+            }
+          }
+        ],
+        "sureHit": true
+      },
+      {
+        "id": "skill_fuchongcaita",
+        "element": "Flying",
+        "category": "Physical",
+        "power": 90,
+        "rage": 20,
+        "accuracy": 100,
+        "behaviors": [
+          {
+            "useId": "add-20-power-per-altitude",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "add-20-power-per-altitude"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_haitianyise",
+        "element": "Water",
+        "category": "Climax",
+        "power": 175,
+        "rage": 100,
+        "accuracy": 100,
+        "effect": [
+          "effect_skill_add_mark_self_mianyiyichang_for_3_turns_after_check"
+        ],
+        "sureHit": true
+      },
+      {
+        "id": "skill_hanbingjienan",
+        "element": "Ice",
+        "category": "Physical",
+        "power": 90,
+        "rage": 20,
+        "accuracy": 100,
+        "effect": [
+          "effect_skill_sure_crit_if_opponent_bingdong"
+        ]
+      },
+      {
+        "id": "skill_hanbingxueci",
+        "element": "Ice",
+        "category": "Physical",
+        "power": 85,
+        "rage": 20,
+        "accuracy": 100,
+        "behaviors": [
+          {
+            "useId": "apply-strong-bleed-and-heal-50-if-present",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "apply-strong-bleed-and-heal-50-if-present"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_hanbingzhui",
+        "element": "Ice",
+        "category": "Special",
+        "power": 90,
+        "rage": 20,
+        "accuracy": 100,
+        "behaviors": [
+          {
+            "useId": "add-100-damage-against-frostbite",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "add-100-damage-against-frostbite"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_hanfengcigu",
+        "element": "Ice",
+        "category": "Status",
+        "power": 0,
+        "rage": 15,
+        "accuracy": 100,
+        "behaviors": [
+          {
+            "useId": "apply-frostbite-on-hit",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "apply-frostbite-on-hit"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_huanbu",
+        "element": "Water",
+        "category": "Status",
+        "power": 0,
+        "rage": 10,
+        "accuracy": 100,
+        "effect": [
+          "effect_skill_reduce_opponent_spe_1_stage"
+        ]
+      },
+      {
+        "id": "skill_huangquanshabao",
+        "element": "Desert",
+        "category": "Physical",
+        "power": 80,
+        "rage": 25,
+        "accuracy": 100,
+        "behaviors": [
+          {
+            "useId": "effect_skill_reduce_hp_to_one_add_lost_hp_power_max_514",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "effect_skill_reduce_hp_to_one_add_lost_hp_power_max_514"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_huankonghuo",
+        "element": "Fire",
+        "category": "Special",
+        "power": 90,
+        "rage": 25,
+        "accuracy": 100,
+        "behaviors": [
+          {
+            "useId": "effect_skill_add_power_50_if_rage_above_50",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "effect_skill_add_power_50_if_rage_above_50"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_huanlingchengjie",
+        "element": "Fire",
+        "category": "Special",
+        "power": 110,
+        "rage": 30,
+        "accuracy": 100,
+        "effect": [
+          "effect_skill_add_mark_opponent_shaoshang_50_percent"
+        ]
+      },
+      {
+        "id": "skill_huanlingtuxi",
+        "element": "Normal",
+        "category": "Physical",
+        "power": 110,
+        "rage": 25,
+        "accuracy": 100,
+        "sureHit": true
+      },
+      {
+        "id": "skill_huanyan",
+        "element": "Fire",
+        "category": "Status",
+        "power": 0,
+        "rage": 10,
+        "accuracy": 100,
+        "effect": [
+          "effect_skill_raise_atk_1_stage"
+        ],
+        "target": "self"
+      },
+      {
+        "id": "skill_huanyingchilian",
+        "element": "Fire",
+        "category": "Physical",
+        "power": 140,
+        "rage": 40,
+        "accuracy": 100,
+        "behaviors": [
+          {
+            "useId": "effect_skill_add_mark_self_tisu_35",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "effect_skill_add_mark_self_tisu_35"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_huiguiyuandian",
+        "element": "Grass",
+        "category": "Status",
+        "power": 0,
+        "rage": 40,
+        "accuracy": 100,
+        "behaviors": [
+          {
+            "useId": "heal-both-half-max-health",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "heal-both-half-max-health"
+              }
+            }
+          }
+        ],
+        "target": "self"
+      },
+      {
+        "id": "skill_huoyingwuzong",
+        "element": "Fire",
+        "category": "Physical",
+        "power": 70,
+        "rage": 15,
+        "accuracy": 100,
+        "priority": 1
+      },
+      {
+        "id": "skill_jianjiao",
+        "element": "Normal",
+        "category": "Physical",
+        "power": 50,
+        "rage": 0,
+        "accuracy": 100,
+        "effect": [
+          "effect_skill_reduce_opponent_spd_1_stage_5_percent"
+        ]
+      },
+      {
+        "id": "skill_jiayu",
+        "element": "Ground",
+        "category": "Special",
+        "power": 95,
+        "rage": 25,
+        "accuracy": 100,
+        "effect": [
+          "effect_skill_raise_self_atk_1_stage_50_percent"
+        ]
+      },
+      {
+        "id": "skill_jihuozhisu",
+        "element": "Fire",
+        "category": "Status",
+        "power": 0,
+        "rage": 15,
+        "accuracy": 100,
+        "effect": [
+          "effect_skill_raise_spe_1_stage"
+        ],
+        "behaviors": [
+          {
+            "useId": "effect_skill_add_mark_self_jihuo",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "effect_skill_add_mark_self_jihuo"
+              }
+            }
+          }
+        ],
+        "target": "self"
+      },
+      {
+        "id": "skill_jilang",
+        "element": "Water",
+        "category": "Special",
+        "power": 65,
+        "rage": 5,
+        "accuracy": 100,
+        "effect": [
+          "effect_skill_reduce_opponent_atk_1_stage_5_percent"
+        ]
+      },
+      {
+        "id": "skill_jinghua",
+        "element": "Grass",
+        "category": "Status",
+        "power": 0,
+        "rage": 20,
+        "accuracy": 100,
+        "effect": [
+          "effect_skill_heal_self_quarter"
+        ],
+        "target": "self"
+      },
+      {
+        "id": "skill_jinghuahuti",
+        "element": "Grass",
+        "category": "Status",
+        "power": 0,
+        "rage": 20,
+        "accuracy": 100,
+        "behaviors": [
+          {
+            "useId": "grant-jinghuahuti",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "grant-jinghuahuti"
+              }
+            }
+          }
+        ],
+        "target": "self"
+      },
+      {
+        "id": "skill_jingzuanti",
+        "element": "Flying",
+        "category": "Special",
+        "power": 110,
+        "rage": 25,
+        "accuracy": 100,
+        "sureHit": true
+      },
+      {
+        "id": "skill_juedituxi",
+        "element": "Ground",
+        "category": "Physical",
+        "power": 100,
+        "rage": 30,
+        "accuracy": 100,
+        "effect": [
+          "effect_skill_min_damage_100"
+        ],
+        "behaviors": [
+          {
+            "useId": "apply-strong-bleed",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "apply-strong-bleed"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_kongzhizhuzai",
+        "element": "Flying",
+        "category": "Special",
+        "power": 75,
+        "rage": 15,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "grant-ascent-on-hit",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "grant-ascent-on-hit"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_linghua",
+        "element": "Flying",
+        "category": "Status",
+        "power": 0,
+        "rage": 10,
+        "accuracy": 100,
+        "effect": [
+          "effect_skill_raise_spa_1_stage"
+        ],
+        "target": "self"
+      },
+      {
+        "id": "skill_lingjue",
+        "element": "Flying",
+        "category": "Status",
+        "power": 0,
+        "rage": 20,
+        "accuracy": 100,
+        "effect": [
+          "effect_skill_raise_spa_1_stage",
+          "effect_skill_raise_spd_1_stage"
+        ],
+        "target": "self"
+      },
+      {
+        "id": "skill_lingmu",
+        "element": "Normal",
+        "category": "Status",
+        "power": 0,
+        "rage": 20,
+        "accuracy": 100,
+        "behaviors": [
+          {
+            "useId": "grant-yichangfankui",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "grant-yichangfankui"
+              }
+            }
+          }
+        ],
+        "target": "self"
+      },
+      {
+        "id": "skill_lingmuzhiguang",
+        "element": "Normal",
+        "category": "Special",
+        "power": 80,
+        "rage": 15,
+        "accuracy": 100,
+        "behaviors": [
+          {
+            "useId": "add-65-fixed-damage",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "add-65-fixed-damage"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_lingti",
+        "element": "Flying",
+        "category": "Special",
+        "power": 65,
+        "rage": 5,
+        "accuracy": 100,
+        "effect": [
+          "effect_skill_reduce_opponent_spe_1_stage_5_percent"
+        ]
+      },
+      {
+        "id": "skill_lingyibenxi",
+        "element": "Flying",
+        "category": "Physical",
+        "power": 100,
+        "rage": 25,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "raise-speed-one-stage-when-moving-second",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "raise-speed-one-stage-when-moving-second"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_lingyikongbu",
+        "element": "Flying",
+        "category": "Status",
+        "power": 0,
+        "rage": 25,
+        "accuracy": 100,
+        "behaviors": [
+          {
+            "useId": "grant-air-step-on-nonconsecutive-hit",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "grant-air-step-on-nonconsecutive-hit"
+              }
+            }
+          }
+        ],
+        "target": "self"
+      },
+      {
+        "id": "skill_lingyuedixi",
+        "element": "Ground",
+        "category": "Physical",
+        "power": 110,
+        "rage": 25,
+        "accuracy": 100,
+        "sureHit": true
+      },
+      {
+        "id": "skill_lingyuejinghua",
+        "element": "Ground",
+        "category": "Status",
+        "power": 0,
+        "rage": 15,
+        "accuracy": 100,
+        "effect": [
+          "effect_skill_clear_self_negative_stage"
+        ],
+        "target": "self"
+      },
+      {
+        "id": "skill_lingzhaofazhou",
+        "element": "Desert",
+        "category": "Special",
+        "power": 70,
+        "rage": 15,
+        "accuracy": 100,
+        "behaviors": [
+          {
+            "useId": "effect_skill_add_fazhou_to_target",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "effect_skill_add_fazhou_to_target"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_lvguang",
+        "element": "Grass",
+        "category": "Special",
+        "power": 65,
+        "rage": 5,
+        "accuracy": 100,
+        "effect": [
+          "effect_skill_reduce_opponent_spd_1_stage_5_percent"
+        ]
+      },
+      {
+        "id": "skill_menghuoranshao",
+        "element": "Fire",
+        "category": "Status",
+        "power": 0,
+        "rage": 20,
+        "accuracy": 100,
+        "effect": [
+          "effect_skill_raise_atk_spa_1_stage"
+        ],
+        "behaviors": [
+          {
+            "useId": "effect_skill_add_mark_self_menghuo",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "effect_skill_add_mark_self_menghuo"
+              }
+            }
+          }
+        ],
+        "target": "self"
+      },
+      {
+        "id": "skill_ningxue",
+        "element": "Water",
+        "category": "Status",
+        "power": 0,
+        "rage": 10,
+        "accuracy": 100,
+        "effect": [
+          "effect_skill_raise_spa_1_stage"
+        ],
+        "behaviors": [
+          {
+            "useId": "pay-50-hp-for-extra-special-attack",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "pay-50-hp-for-extra-special-attack"
+              }
+            }
+          }
+        ],
+        "target": "self"
+      },
+      {
+        "id": "skill_nuyanzhao",
+        "element": "Fire",
+        "category": "Physical",
+        "power": 85,
+        "rage": 15,
+        "accuracy": 100,
+        "effect": [
+          "effect_skill_add_rage_25"
+        ]
+      },
+      {
+        "id": "skill_nuyi",
+        "element": "Ground",
+        "category": "Physical",
+        "power": 70,
+        "rage": 15,
+        "accuracy": 100,
+        "behaviors": [
+          {
+            "useId": "apply-next-round-attack-drops",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "apply-next-round-attack-drops"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_paiji",
+        "element": "Normal",
+        "category": "Physical",
+        "power": 50,
+        "rage": 0,
+        "accuracy": 100,
+        "effect": [
+          "effect_skill_reduce_opponent_spa_1_stage_5_percent"
+        ]
+      },
+      {
+        "id": "skill_penyong",
+        "element": "Water",
+        "category": "Special",
+        "power": 75,
+        "rage": 15,
+        "accuracy": 100,
+        "behaviors": [
+          {
+            "useId": "add-hit-against-drowning",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "add-hit-against-drowning"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_pusha",
+        "element": "Normal",
+        "category": "Physical",
+        "power": 50,
+        "rage": 0,
+        "accuracy": 100,
+        "effect": [
+          "effect_skill_reduce_opponent_def_1_stage_5_percent"
+        ]
+      },
+      {
+        "id": "skill_qiangzhenbo",
+        "element": "Ground",
+        "category": "Special",
+        "power": 80,
+        "rage": 25,
+        "accuracy": 100,
+        "behaviors": [
+          {
+            "useId": "stun-more-often-against-full-hp",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "stun-more-often-against-full-hp"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_qicaishenghongbo",
+        "element": "Flying",
+        "category": "Climax",
+        "power": 175,
+        "rage": 100,
+        "accuracy": 100,
+        "sureHit": true,
+        "effect": [
+          "effect_skill_add_mark_opponent_chenmo"
+        ]
+      },
+      {
+        "id": "skill_qinlingdongjie",
+        "element": "Ice",
+        "category": "Physical",
+        "power": 70,
+        "rage": 20,
+        "accuracy": 100,
+        "priority": 1,
+        "behaviors": [
+          {
+            "useId": "freeze-30-or-guaranteed-against-stage-above-two",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "freeze-30-or-guaranteed-against-stage-above-two"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_qinlingjuexing",
+        "element": "Ice",
+        "category": "Status",
+        "power": 0,
+        "rage": 20,
+        "accuracy": 100,
+        "target": "self",
+        "effect": [
+          "effect_skill_raise_atk_1_stage",
+          "effect_skill_raise_spd_1_stage"
+        ]
+      },
+      {
+        "id": "skill_qinlingzhixi",
+        "element": "Ice",
+        "category": "Special",
+        "power": 90,
+        "rage": 20,
+        "accuracy": 100,
+        "behaviors": [
+          {
+            "useId": "clear-negative-stages-and-heal-seven-percent-per-level",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "clear-negative-stages-and-heal-seven-percent-per-level"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_qinlingzhiying",
+        "element": "Ice",
+        "category": "Physical",
+        "power": 70,
+        "rage": 20,
+        "accuracy": 100,
+        "behaviors": [
+          {
+            "useId": "raise-speed-30-or-guaranteed-against-frostbite",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "raise-speed-30-or-guaranteed-against-frostbite"
+              }
+            }
+          },
+          {
+            "useId": "apply-frostbite-70-percent",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "apply-frostbite-70-percent"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_rulvbobing",
+        "element": "Ice",
+        "category": "Status",
+        "power": 0,
+        "rage": 10,
+        "accuracy": 100,
+        "effect": [
+          "effect_skill_reduce_opponent_spe_1_stage"
+        ]
+      },
+      {
+        "id": "skill_shabaoquan",
+        "element": "Desert",
+        "category": "Physical",
+        "power": 80,
+        "rage": 15,
+        "accuracy": 100,
+        "behaviors": [
+          {
+            "useId": "effect_skill_gain_30_rage_if_target_has_stat_drop",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "effect_skill_gain_30_rage_if_target_has_stat_drop"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_shabaotunshi",
+        "element": "Desert",
+        "category": "Status",
+        "power": 0,
+        "rage": 20,
+        "accuracy": 100,
+        "target": "self",
+        "behaviors": [
+          {
+            "useId": "effect_skill_gain_shabaotunshi_per_cleared_negative_stage",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "effect_skill_gain_shabaotunshi_per_cleared_negative_stage"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_shalingfenghua",
+        "element": "Desert",
+        "category": "Special",
+        "power": 90,
+        "rage": 20,
+        "accuracy": 100,
+        "behaviors": [
+          {
+            "useId": "effect_skill_petrify_10_percent_or_60_on_crit",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "effect_skill_petrify_10_percent_or_60_on_crit"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_shalinglizhao",
+        "element": "Desert",
+        "category": "Physical",
+        "power": 110,
+        "rage": 25,
+        "accuracy": 100,
+        "sureHit": true
+      },
+      {
+        "id": "skill_shanbengdilie",
+        "element": "Ground",
+        "category": "Climax",
+        "power": 170,
+        "rage": 100,
+        "accuracy": 100,
+        "behaviors": [
+          {
+            "useId": "grant-next-round-moon-armor",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "grant-next-round-moon-armor"
+              }
+            }
+          }
+        ],
+        "sureHit": true
+      },
+      {
+        "id": "skill_shapubaimuzang",
+        "element": "Desert",
+        "category": "Climax",
+        "power": 170,
+        "rage": 100,
+        "accuracy": 100,
+        "sureHit": true,
+        "behaviors": [
+          {
+            "useId": "effect_skill_add_songzang_to_self",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "effect_skill_add_songzang_to_self"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_shashipifu",
+        "element": "Desert",
+        "category": "Status",
+        "power": 0,
+        "rage": 10,
+        "accuracy": 100,
+        "target": "self",
+        "effect": [
+          "effect_skill_raise_atk_1_stage"
+        ]
+      },
+      {
+        "id": "skill_shashunshen",
+        "element": "Desert",
+        "category": "Physical",
+        "power": 60,
+        "rage": 15,
+        "accuracy": 100,
+        "priority": 1
+      },
+      {
+        "id": "skill_shayan",
+        "element": "Fire",
+        "category": "Status",
+        "power": 0,
+        "rage": 10,
+        "accuracy": 100,
+        "effect": [
+          "effect_skill_raise_spa_1_stage"
+        ],
+        "target": "self"
+      },
+      {
+        "id": "skill_shengmingdaoliu",
+        "element": "Grass",
+        "category": "Physical",
+        "power": 75,
+        "rage": 20,
+        "accuracy": 100,
+        "behaviors": [
+          {
+            "useId": "pay-65-hp-gain-15-rage-above-half",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "pay-65-hp-gain-15-rage-above-half"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_shengmingfusu",
+        "element": "Grass",
+        "category": "Status",
+        "power": 0,
+        "rage": 40,
+        "accuracy": 100,
+        "effect": [
+          "effect_skill_heal_self_quarter"
+        ],
+        "behaviors": [
+          {
+            "useId": "grant-shengmingfusu",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "grant-shengmingfusu"
+              }
+            }
+          }
+        ],
+        "target": "self"
+      },
+      {
+        "id": "skill_shengminghongliu",
+        "element": "Grass",
+        "category": "Special",
+        "power": 75,
+        "rage": 20,
+        "accuracy": 100,
+        "behaviors": [
+          {
+            "useId": "inflict-hongliu",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "inflict-hongliu"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_shengmingjiliu",
+        "element": "Grass",
+        "category": "Special",
+        "power": 75,
+        "rage": 15,
+        "accuracy": 100,
+        "behaviors": [
+          {
+            "useId": "drain-65-below-half-health",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "drain-65-below-half-health"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_shengmingtongdao",
+        "element": "Grass",
+        "category": "Physical",
+        "power": 70,
+        "rage": 20,
+        "accuracy": 100,
+        "behaviors": [
+          {
+            "useId": "drain-13-percent-target-hp-up-to-100",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "drain-13-percent-target-hp-up-to-100"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_shenhuan",
+        "element": "Normal",
+        "category": "Climax",
+        "power": 200,
+        "rage": 100,
+        "accuracy": 100,
+        "sureHit": true,
+        "behaviors": [
+          {
+            "useId": "minimum-200-direct-damage",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "minimum-200-direct-damage"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_shenmai",
+        "element": "Normal",
+        "category": "Climax",
+        "power": 200,
+        "rage": 100,
+        "accuracy": 100,
+        "sureHit": true,
+        "behaviors": [
+          {
+            "useId": "minimum-200-direct-damage",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "minimum-200-direct-damage"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_shenmu",
+        "element": "Normal",
+        "category": "Climax",
+        "power": 200,
+        "rage": 100,
+        "accuracy": 100,
+        "sureHit": true,
+        "behaviors": [
+          {
+            "useId": "minimum-200-direct-damage",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "minimum-200-direct-damage"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_shenqin",
+        "element": "Normal",
+        "category": "Climax",
+        "power": 200,
+        "rage": 100,
+        "accuracy": 100,
+        "sureHit": true,
+        "behaviors": [
+          {
+            "useId": "minimum-200-direct-damage",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "minimum-200-direct-damage"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_shenyi",
+        "element": "Normal",
+        "category": "Climax",
+        "power": 200,
+        "rage": 100,
+        "accuracy": 100,
+        "behaviors": [
+          {
+            "useId": "minimum-200-direct-damage",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "minimum-200-direct-damage"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_shenyue",
+        "element": "Normal",
+        "category": "Climax",
+        "power": 200,
+        "rage": 100,
+        "accuracy": 100,
+        "sureHit": true,
+        "behaviors": [
+          {
+            "useId": "minimum-200-direct-damage",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "minimum-200-direct-damage"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_shenzhao",
+        "element": "Normal",
+        "category": "Climax",
+        "power": 200,
+        "rage": 100,
+        "accuracy": 100,
+        "sureHit": true,
+        "behaviors": [
+          {
+            "useId": "minimum-200-direct-damage",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "minimum-200-direct-damage"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_shiyanlian",
+        "element": "Fire",
+        "category": "Special",
+        "power": 90,
+        "rage": 20,
+        "accuracy": 100,
+        "effect": [
+          "effect_skill_clear_self_negative_stage"
+        ]
+      },
+      {
+        "id": "skill_shuangling",
+        "element": "Ice",
+        "category": "Status",
+        "power": 0,
+        "rage": 20,
+        "accuracy": 100,
+        "target": "self",
+        "behaviors": [
+          {
+            "useId": "grant-frost-spirit",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "grant-frost-spirit"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_tiancaojianglin",
+        "element": "Grass",
+        "category": "Climax",
+        "power": 175,
+        "rage": 100,
+        "accuracy": 100,
+        "behaviors": [
+          {
+            "useId": "heal-half-current-health",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "heal-half-current-health"
+              }
+            }
+          }
+        ],
+        "sureHit": true
+      },
+      {
+        "id": "skill_tianhandidong",
+        "element": "Ice",
+        "category": "Climax",
+        "power": 175,
+        "rage": 100,
+        "accuracy": 100,
+        "behaviors": [
+          {
+            "useId": "apply-next-skill-priority-penalty",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "apply-next-skill-priority-penalty"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_tida",
+        "element": "Normal",
+        "category": "Physical",
+        "power": 50,
+        "rage": 0,
+        "accuracy": 100,
+        "effect": [
+          "effect_skill_reduce_opponent_def_1_stage_5_percent"
+        ]
+      },
+      {
+        "id": "skill_tupo",
+        "element": "Normal",
+        "category": "Physical",
+        "power": 50,
+        "rage": 0,
+        "accuracy": 100,
+        "effect": [
+          "effect_skill_reduce_opponent_def_1_stage_5_percent"
+        ]
+      },
+      {
+        "id": "skill_wucailingbo",
+        "element": "Flying",
+        "category": "Special",
+        "power": 95,
+        "rage": 20,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "restore-5-rage-per-altitude",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "restore-5-rage-per-altitude"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_xieli",
+        "element": "Normal",
+        "category": "Status",
+        "power": 0,
+        "rage": 20,
+        "accuracy": 100,
+        "effect": [
+          "effect_skill_reduce_opponent_atk_1_stage",
+          "effect_skill_reduce_opponent_spa_1_stage"
+        ],
+        "target": "opponent"
+      },
+      {
+        "id": "skill_xifuliusha",
+        "element": "Desert",
+        "category": "Physical",
+        "power": 90,
+        "rage": 20,
+        "accuracy": 100,
+        "effect": [
+          "effect_skill_heal_25_percent_damage_dealt"
+        ]
+      },
+      {
+        "id": "skill_xuemaidongjie",
+        "element": "Ice",
+        "category": "Physical",
+        "power": 100,
+        "rage": 20,
+        "accuracy": 100,
+        "behaviors": [
+          {
+            "useId": "apply-frozen-blood",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "apply-frozen-blood"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_xuemaijiliu",
+        "element": "Water",
+        "category": "Special",
+        "power": 75,
+        "rage": 15,
+        "accuracy": 100,
+        "behaviors": [
+          {
+            "useId": "pay-35-hp-for-50-power",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "pay-35-hp-for-50-power"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_xuemaikuangtao",
+        "element": "Water",
+        "category": "Special",
+        "power": 100,
+        "rage": 40,
+        "accuracy": 100,
+        "behaviors": [
+          {
+            "useId": "pay-55-hp-for-65-percent-damage",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "pay-55-hp-for-65-percent-damage"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_xuemaikuosan",
+        "element": "Water",
+        "category": "Physical",
+        "power": 80,
+        "rage": 15,
+        "accuracy": 100,
+        "behaviors": [
+          {
+            "useId": "pay-45-hp-for-60-damage",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "pay-45-hp-for-60-damage"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_xuemailinghua",
+        "element": "Water",
+        "category": "Status",
+        "power": 0,
+        "rage": 20,
+        "accuracy": 100,
+        "effect": [
+          "effect_skill_raise_def_1_stage",
+          "effect_skill_add_mark_self_mianyiruohua_after_check"
+        ],
+        "target": "self"
+      },
+      {
+        "id": "skill_xuemainiliu",
+        "element": "Water",
+        "category": "Status",
+        "power": 0,
+        "rage": 10,
+        "accuracy": 100,
+        "behaviors": [
+          {
+            "useId": "fill-rage-pay-actual-gain",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "fill-rage-pay-actual-gain"
+              }
+            }
+          }
+        ],
+        "target": "self"
+      },
+      {
+        "id": "skill_xuemaipenzhang",
+        "element": "Water",
+        "category": "Physical",
+        "power": 10,
+        "rage": 20,
+        "accuracy": 100,
+        "behaviors": [
+          {
+            "useId": "add-one-fifth-max-hp-damage",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "add-one-fifth-max-hp-damage"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_xuemaixijing",
+        "element": "Water",
+        "category": "Status",
+        "power": 0,
+        "rage": 20,
+        "accuracy": 100,
+        "effect": [
+          "effect_skill_opponent_clear_stage"
+        ]
+      },
+      {
+        "id": "skill_xueyi",
+        "element": "Water",
+        "category": "Status",
+        "power": 0,
+        "rage": 15,
+        "accuracy": 100,
+        "behaviors": [
+          {
+            "useId": "create-or-refill-blood-shield",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "create-or-refill-blood-shield"
+              }
+            }
+          }
+        ],
+        "target": "self",
+        "priority": 1
+      },
+      {
+        "id": "skill_xueyong",
+        "element": "Water",
+        "category": "Status",
+        "power": 0,
+        "rage": 15,
+        "accuracy": 100,
+        "effect": [
+          "effect_skill_add_mark_opponent_nishui"
+        ]
+      },
+      {
+        "id": "skill_yilingjianglin",
+        "element": "Flying",
+        "category": "Special",
+        "power": 60,
+        "rage": 15,
+        "accuracy": 95,
+        "priority": 1
+      },
+      {
+        "id": "skill_yingjiao",
+        "element": "Normal",
+        "category": "Physical",
+        "power": 50,
+        "rage": 0,
+        "accuracy": 100,
+        "effect": [
+          "effect_skill_reduce_opponent_spa_1_stage_5_percent"
+        ]
+      },
+      {
+        "id": "skill_yinyueyinji",
+        "element": "Flying",
+        "category": "Status",
+        "power": 0,
+        "rage": 20,
+        "accuracy": 95,
+        "effect": [
+          "effect_skill_heal_self_quarter"
+        ],
+        "behaviors": [
+          {
+            "useId": "grant-silver-moon-on-hit",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "grant-silver-moon-on-hit"
+              }
+            }
+          }
+        ],
+        "target": "self"
+      },
+      {
+        "id": "skill_yuelingfanbu",
+        "element": "Ground",
+        "category": "Physical",
+        "power": 90,
+        "rage": 20,
+        "accuracy": 100,
+        "effect": [
+          "effect_skill_heal_25_percent_damage_dealt"
+        ]
+      },
+      {
+        "id": "skill_yuelingxisheng",
+        "element": "Ground",
+        "category": "Status",
+        "power": 0,
+        "rage": 10,
+        "accuracy": 100,
+        "behaviors": [
+          {
+            "useId": "sacrifice-hp-to-weaken-highest-two-stats",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "sacrifice-hp-to-weaken-highest-two-stats"
+              }
+            }
+          }
+        ],
+        "target": "opponent"
+      },
+      {
+        "id": "skill_yuelingzhizhu",
+        "element": "Ground",
+        "category": "Status",
+        "power": 0,
+        "rage": 20,
+        "accuracy": 100,
+        "target": "self",
+        "effect": [
+          "effect_skill_raise_def_1_stage",
+          "effect_skill_raise_spd_1_stage"
+        ]
+      },
+      {
+        "id": "skill_zhaolingzhaohuan",
+        "element": "Desert",
+        "category": "Status",
+        "power": 0,
+        "rage": 20,
+        "accuracy": 100,
+        "target": "self",
+        "effect": [
+          "effect_skill_raise_atk_spa_1_stage"
+        ]
+      },
+      {
+        "id": "skill_zhenhou",
+        "element": "Desert",
+        "category": "Special",
+        "power": 65,
+        "rage": 5,
+        "accuracy": 100,
+        "effect": [
+          "effect_skill_reduce_opponent_def_1_stage_10_percent"
+        ]
+      },
+      {
+        "id": "skill_zhihan",
+        "element": "Ice",
+        "category": "Status",
+        "power": 0,
+        "rage": 10,
+        "accuracy": 100,
+        "target": "self",
+        "effect": [
+          "effect_skill_raise_atk_1_stage"
+        ]
+      },
+      {
+        "id": "skill_zhimingshazhou",
+        "element": "Desert",
+        "category": "Special",
+        "power": 90,
+        "rage": 20,
+        "accuracy": 100,
+        "behaviors": [
+          {
+            "useId": "effect_skill_add_shazhou_to_target",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "effect_skill_add_shazhou_to_target"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_zhongquan",
+        "element": "Normal",
+        "category": "Physical",
+        "power": 50,
+        "rage": 0,
+        "accuracy": 100,
+        "effect": [
+          "effect_skill_kadundudu_reduce_spe_10_percent"
+        ]
+      }
+    ],
+    "marks": [
+      {
+        "id": "mark_ability_linghuan",
+        "config": {
+          "persistent": true,
+          "keepOnSwitchOut": true,
+          "destroyable": false
+        },
+        "tags": [
+          "ability"
+        ],
+        "behaviors": [
+          {
+            "useId": "effect_ability_double_rage_store_overflow_and_transfer_half",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "effect_ability_double_rage_store_overflow_and_transfer_half"
+              }
+            }
+          }
+        ],
+        "effect": [
+          "effect_mark_immune_status"
+        ]
+      },
+      {
+        "id": "mark_ability_lingmai",
+        "config": {
+          "persistent": true,
+          "keepOnSwitchOut": true,
+          "destroyable": false
+        },
+        "tags": [
+          "ability"
+        ],
+        "behaviors": [
+          {
+            "useId": "fill-rage-at-one-hp",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "fill-rage-at-one-hp"
+              }
+            }
+          },
+          {
+            "useId": "block-critical-damage-with-blood-shield",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "block-critical-damage-with-blood-shield"
+              }
+            }
+          }
+        ],
+        "effect": [
+          "effect_mark_immune_status"
+        ]
+      },
+      {
+        "id": "mark_ability_lingqin",
+        "config": {
+          "persistent": true,
+          "keepOnSwitchOut": true,
+          "destroyable": false
+        },
+        "tags": [
+          "ability"
+        ],
+        "behaviors": [
+          {
+            "useId": "block-freeze",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "block-freeze"
+              }
+            }
+          },
+          {
+            "useId": "gain-ten-rage-after-undamaged-round",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "gain-ten-rage-after-undamaged-round"
+              }
+            }
+          }
+        ],
+        "effect": [
+          "effect_mark_immune_status"
+        ]
+      },
+      {
+        "id": "mark_ability_lingyue",
+        "config": {
+          "persistent": true,
+          "keepOnSwitchOut": true,
+          "destroyable": false
+        },
+        "tags": [
+          "ability"
+        ],
+        "behaviors": [
+          {
+            "useId": "raise-defenses-after-critical-hit",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "raise-defenses-after-critical-hit"
+              }
+            }
+          }
+        ],
+        "effect": [
+          "effect_mark_immune_status"
+        ]
+      },
+      {
+        "id": "mark_ability_lingzhao",
+        "config": {
+          "persistent": true,
+          "keepOnSwitchOut": true,
+          "destroyable": false
+        },
+        "tags": [
+          "ability"
+        ],
+        "behaviors": [
+          {
+            "useId": "effect_ability_raise_atk_spa_1_stage_on_critical_damage_taken",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "effect_ability_raise_atk_spa_1_stage_on_critical_damage_taken"
+              }
+            }
+          }
+        ],
+        "effect": [
+          "effect_mark_immune_status"
+        ]
+      },
+      {
+        "id": "mark_ability_muling",
+        "config": {
+          "persistent": true,
+          "keepOnSwitchOut": true,
+          "destroyable": false
+        },
+        "tags": [
+          "ability"
+        ],
+        "behaviors": [
+          {
+            "useId": "heal-13-percent-when-damaged-below-13-percent",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "heal-13-percent-when-damaged-below-13-percent"
+              }
+            }
+          }
+        ],
+        "effect": [
+          "effect_mark_immune_status"
+        ]
+      },
+      {
+        "id": "mark_ability_xueyi",
+        "config": {
+          "persistent": true,
+          "keepOnSwitchOut": true,
+          "destroyable": false
+        },
+        "tags": [
+          "ability"
+        ],
+        "behaviors": [
+          {
+            "useId": "heal-35-on-dodge",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "heal-35-on-dodge"
+              }
+            }
+          }
+        ],
+        "effect": [
+          "effect_mark_immune_status"
+        ]
+      },
+      {
+        "id": "mark_bumielieyan",
+        "config": {
+          "isShield": true,
+          "persistent": true,
+          "stackable": true,
+          "maxStacks": 150,
+          "stackStrategy": "replace"
+        },
+        "behaviors": [
+          {
+            "useId": "effect_mark_add_rage_35_on_shield_removal",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "effect_mark_add_rage_35_on_shield_removal"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_caihongyu",
+        "config": {
+          "persistent": true
+        },
+        "behaviors": [
+          {
+            "useId": "lose-100-hp-when-dealing-critical-hit",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "lose-100-hp-when-dealing-critical-hit"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_chaoxilingyu",
+        "config": {
+          "persistent": true,
+          "transferOnSwitch": true,
+          "inheritOnFaint": true
+        },
+        "behaviors": [
+          {
+            "useId": "add-40-damage-below-half-hp",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "add-40-damage-below-half-hp"
+              }
+            }
+          }
+        ],
+        "tags": [
+          "area"
+        ]
+      },
+      {
+        "id": "mark_chucunnuqi",
+        "config": {
+          "persistent": true,
+          "stackable": true,
+          "maxStacks": 100,
+          "stackStrategy": "stack"
+        }
+      },
+      {
+        "id": "mark_didunlingyu",
+        "config": {
+          "persistent": true,
+          "transferOnSwitch": true,
+          "inheritOnFaint": true
+        },
+        "behaviors": [
+          {
+            "useId": "reduce-incoming-damage-15-percent-below-half",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "reduce-incoming-damage-15-percent-below-half"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_dixian",
+        "config": {
+          "persistent": false,
+          "duration": 1,
+          "durationClock": {
+            "kind": "globalRound",
+            "start": "nextRound"
+          },
+          "stackable": true,
+          "maxStacks": 1,
+          "stackStrategy": "refresh"
+        },
+        "effect": [
+          "effect_mark_disable_attacking_skills_next_turn"
+        ]
+      },
+      {
+        "id": "mark_diyuehujia",
+        "config": {
+          "persistent": false,
+          "duration": 3,
+          "durationClock": {
+            "kind": "globalRound"
+          },
+          "stackable": true,
+          "maxStacks": 1,
+          "stackStrategy": "refresh"
+        },
+        "behaviors": [
+          {
+            "useId": "absorb-65-attack-damage-per-round",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "absorb-65-attack-damage-per-round"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_emblem_chaoxi",
+        "config": {
+          "persistent": true,
+          "keepOnSwitchOut": true,
+          "destroyable": false
+        },
+        "tags": [
+          "emblem"
+        ],
+        "behaviors": [
+          {
+            "useId": "grant-tide-on-entry",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "grant-tide-on-entry"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_emblem_didun",
+        "config": {
+          "persistent": true,
+          "keepOnSwitchOut": true,
+          "destroyable": false
+        },
+        "tags": [
+          "emblem"
+        ],
+        "behaviors": [
+          {
+            "useId": "grant-earth-shield-field-on-entry",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "grant-earth-shield-field-on-entry"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_emblem_fusu",
+        "config": {
+          "persistent": true,
+          "keepOnSwitchOut": true,
+          "destroyable": false
+        },
+        "tags": [
+          "emblem"
+        ],
+        "behaviors": [
+          {
+            "useId": "grant-fusulingyu-on-entry",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "grant-fusulingyu-on-entry"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_emblem_hanshuang",
+        "config": {
+          "persistent": true,
+          "keepOnSwitchOut": true,
+          "destroyable": false
+        },
+        "tags": [
+          "emblem"
+        ],
+        "behaviors": [
+          {
+            "useId": "grant-frost-field-on-entry",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "grant-frost-field-on-entry"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_emblem_kongyu",
+        "config": {
+          "persistent": true,
+          "keepOnSwitchOut": true,
+          "destroyable": false
+        },
+        "tags": [
+          "emblem"
+        ],
+        "behaviors": [
+          {
+            "useId": "grant-sky-domain-on-entry",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "grant-sky-domain-on-entry"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_emblem_liehuo",
+        "config": {
+          "persistent": true,
+          "keepOnSwitchOut": true,
+          "destroyable": false
+        },
+        "tags": [
+          "emblem"
+        ],
+        "behaviors": [
+          {
+            "useId": "effect_emblem_add_liehuolingyu_on_entry",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "effect_emblem_add_liehuolingyu_on_entry"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_emblem_shamo",
+        "config": {
+          "persistent": true,
+          "keepOnSwitchOut": true,
+          "destroyable": false
+        },
+        "tags": [
+          "emblem"
+        ],
+        "behaviors": [
+          {
+            "useId": "effect_emblem_gain_shamolingyu_on_entry",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "effect_emblem_gain_shamolingyu_on_entry"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_fazhou",
+        "config": {
+          "persistent": false,
+          "duration": 1,
+          "durationClock": {
+            "kind": "globalRound",
+            "start": "nextRound"
+          }
+        },
+        "behaviors": [
+          {
+            "useId": "effect_mark_lower_def_spd_1_stage_next_turn_start",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "effect_mark_lower_def_spd_1_stage_next_turn_start"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_fusulingyu",
+        "config": {
+          "persistent": true,
+          "transferOnSwitch": true,
+          "inheritOnFaint": true
+        },
+        "behaviors": [
+          {
+            "useId": "heal-9-percent-below-half-at-turn-end",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "heal-9-percent-below-half-at-turn-end"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_hanshuanglingyu",
+        "tags": [
+          "area"
+        ],
+        "config": {
+          "persistent": true,
+          "transferOnSwitch": true,
+          "inheritOnFaint": true,
+          "stackable": false
+        },
+        "behaviors": [
+          {
+            "useId": "increase-critical-damage-fifteen-percent-below-half",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "increase-critical-damage-fifteen-percent-below-half"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_hongliu",
+        "config": {
+          "duration": 3,
+          "persistent": false,
+          "stackable": true,
+          "maxStacks": 1,
+          "stackStrategy": "refresh"
+        },
+        "behaviors": [
+          {
+            "useId": "take-55-damage-at-turn-end",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "take-55-damage-at-turn-end"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_jihuo",
+        "config": {
+          "duration": 3,
+          "persistent": false,
+          "stackStrategy": "refresh"
+        },
+        "effect": [
+          "effect_mark_add_rage_10_per_turn"
+        ]
+      },
+      {
+        "id": "mark_jinghuahuti",
+        "config": {
+          "duration": 5,
+          "persistent": false,
+          "stackable": true,
+          "maxStacks": 1,
+          "stackStrategy": "refresh"
+        },
+        "behaviors": [
+          {
+            "useId": "halve-physical-then-special-damage",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "halve-physical-then-special-damage"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_kongbu",
+        "config": {
+          "duration": 1,
+          "persistent": false,
+          "durationClock": {
+            "kind": "globalRound",
+            "start": "nextRound"
+          }
+        },
+        "behaviors": [
+          {
+            "useId": "prevent-and-reflect-35-percent-next-round",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "prevent-and-reflect-35-percent-next-round"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_liehuo",
+        "config": {
+          "persistent": true,
+          "keepOnSwitchOut": true,
+          "stackStrategy": "refresh"
+        },
+        "behaviors": [
+          {
+            "useId": "effect_mark_raise_def_spd_70",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "effect_mark_raise_def_spd_70"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_liehuolingyu",
+        "config": {
+          "persistent": true,
+          "transferOnSwitch": true,
+          "inheritOnFaint": true,
+          "stackStrategy": "refresh"
+        },
+        "behaviors": [
+          {
+            "useId": "effect_mark_add_rage_10_at_turn_end_below_half_hp",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "effect_mark_add_rage_10_at_turn_end_below_half_hp"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_lingkonglingyu",
+        "config": {
+          "persistent": true,
+          "transferOnSwitch": true,
+          "inheritOnFaint": true
+        },
+        "behaviors": [
+          {
+            "useId": "add-15-evasion-below-half-hp",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "add-15-evasion-below-half-hp"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_menghuo",
+        "config": {
+          "persistent": true,
+          "keepOnSwitchOut": true,
+          "stackStrategy": "refresh"
+        },
+        "behaviors": [
+          {
+            "useId": "effect_mark_raise_atk_spa_35",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "effect_mark_raise_atk_spa_35"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_nuyi",
+        "config": {
+          "persistent": false,
+          "duration": 1,
+          "durationClock": {
+            "kind": "globalRound",
+            "start": "nextRound"
+          },
+          "stackable": true,
+          "maxStacks": 1,
+          "stackStrategy": "refresh"
+        },
+        "behaviors": [
+          {
+            "useId": "lower-both-attacks-next-round",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "lower-both-attacks-next-round"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_shabaotunshi",
+        "config": {
+          "persistent": true,
+          "stackable": true,
+          "maxStacks": 2147483647,
+          "defaultStacks": 1,
+          "stackStrategy": "stack"
+        },
+        "behaviors": [
+          {
+            "useId": "effect_mark_raise_next_attack_damage_10_percent_per_stack",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "effect_mark_raise_next_attack_damage_10_percent_per_stack"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_shamolingyu",
+        "config": {
+          "persistent": true,
+          "transferOnSwitch": true,
+          "inheritOnFaint": true
+        },
+        "behaviors": [
+          {
+            "useId": "effect_mark_raise_damage_15_percent_below_half_hp",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "effect_mark_raise_damage_15_percent_below_half_hp"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_shapo",
+        "config": {
+          "persistent": true
+        },
+        "behaviors": [
+          {
+            "useId": "effect_mark_sure_hit_and_attack_crit_next_skill",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "effect_mark_sure_hit_and_attack_crit_next_skill"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_shazhou",
+        "config": {
+          "persistent": true
+        },
+        "behaviors": [
+          {
+            "useId": "effect_mark_increase_incoming_crit_damage_35_percent",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "effect_mark_increase_incoming_crit_damage_35_percent"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_shengkong",
+        "config": {
+          "persistent": true,
+          "stackable": true,
+          "defaultStacks": 1,
+          "maxStacks": 4,
+          "stackStrategy": "stack"
+        },
+        "behaviors": [
+          {
+            "useId": "add-15-evasion-per-altitude-and-clear-on-critical-hit",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "add-15-evasion-per-altitude-and-clear-on-critical-hit"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_shengmingfusu",
+        "config": {
+          "persistent": true,
+          "transferOnSwitch": true,
+          "inheritOnFaint": true
+        },
+        "behaviors": [
+          {
+            "useId": "heal-next-entrant-quarter",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "heal-next-entrant-quarter"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_shuangling",
+        "config": {
+          "persistent": false,
+          "duration": 5,
+          "durationClock": {
+            "kind": "globalRound"
+          },
+          "stackable": false,
+          "stackStrategy": "refresh"
+        },
+        "effect": [
+          "effect_mark_immune_exceptional",
+          "effect_mark_skill_sure_hit"
+        ]
+      },
+      {
+        "id": "mark_songzang",
+        "config": {
+          "persistent": false,
+          "duration": 1,
+          "durationClock": {
+            "kind": "globalRound",
+            "start": "nextRound"
+          }
+        },
+        "behaviors": [
+          {
+            "useId": "effect_mark_raise_damage_60_percent_in_counting_round",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "effect_mark_raise_damage_60_percent_in_counting_round"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_tengfei",
+        "config": {
+          "persistent": true
+        },
+        "behaviors": [
+          {
+            "useId": "gain-altitude-on-noncritical-hit",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "gain-altitude-on-noncritical-hit"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_tianhandidong",
+        "config": {
+          "persistent": true,
+          "stackable": false
+        },
+        "behaviors": [
+          {
+            "useId": "reduce-next-sorted-skill-priority-by-one",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "reduce-next-sorted-skill-priority-by-one"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_tisu",
+        "config": {
+          "persistent": true,
+          "keepOnSwitchOut": true,
+          "stackStrategy": "refresh"
+        },
+        "behaviors": [
+          {
+            "useId": "effect_mark_raise_spe_35",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "effect_mark_raise_spe_35"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_wuli",
+        "config": {
+          "persistent": true
+        },
+        "behaviors": [
+          {
+            "useId": "reduce-outgoing-attack-damage-25-percent",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "reduce-outgoing-attack-damage-25-percent"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_xuemaidongjie",
+        "config": {
+          "persistent": false,
+          "duration": 5,
+          "durationClock": {
+            "kind": "globalRound"
+          },
+          "stackable": false,
+          "stackStrategy": "refresh"
+        },
+        "effect": [
+          "effect_mark_prevent_owner_healing"
+        ]
+      },
+      {
+        "id": "mark_xueyi",
+        "config": {
+          "isShield": true,
+          "persistent": true,
+          "stackable": true,
+          "maxStacks": 2147483647,
+          "stackStrategy": "replace"
+        },
+        "behaviors": [
+          {
+            "useId": "hold-overflow-and-end-at-one-hp",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "hold-overflow-and-end-at-one-hp"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_yichangfankui",
+        "config": {
+          "duration": 5,
+          "persistent": false,
+          "stackable": true,
+          "maxStacks": 1,
+          "stackStrategy": "refresh"
+        },
+        "behaviors": [
+          {
+            "useId": "copy-statuses-on-successful-action",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "copy-statuses-on-successful-action"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_yinyueyinji",
+        "config": {
+          "persistent": true,
+          "transferOnSwitch": true,
+          "inheritOnFaint": true
+        },
+        "behaviors": [
+          {
+            "useId": "grant-70-evasion-on-entry-round",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "grant-70-evasion-on-entry-round"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_yuelinghujia",
+        "config": {
+          "persistent": false,
+          "duration": 1,
+          "durationClock": {
+            "kind": "globalRound",
+            "start": "nextRound"
+          },
+          "stackable": true,
+          "maxStacks": 1,
+          "stackStrategy": "refresh"
+        },
+        "behaviors": [
+          {
+            "useId": "reduce-next-round-incoming-damage-60-percent",
+            "definitionId": {
+              "$ref": {
+                "projectId": "northern-spirit-beasts-community",
+                "kind": "behavior",
+                "id": "reduce-next-round-incoming-damage-60-percent"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "behaviors": []
+  }
+}
