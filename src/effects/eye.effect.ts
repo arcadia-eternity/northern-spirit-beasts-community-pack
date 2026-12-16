@@ -3,13 +3,14 @@ import {
   defineCodeEffect,
   defineEffectState,
   effect,
-  on,
   ops,
   targets,
   EffectTrigger as T,
   type NativeEffectContext as Frame,
   type EffectModuleContext,
   type baseMarkId,
+  contexts,
+  numberParam,
 } from '@arcadia-eternity/content-sdk'
 
 function prototype(content: EffectModuleContext, name: string) {
@@ -23,10 +24,8 @@ function grantOnHit(content: EffectModuleContext, behavior: string, mark: string
     id: content.id(behavior),
     sourceKind: 'skill',
     triggers: [T.OnHit],
-    apply(ctx) {
-      if (conditions.selfUsesSkill(ctx) && ctx.parent.actualTarget)
-        ops.addMark(prototype(content, mark))(ctx, [ctx.parent.actualTarget])
-    },
+    when: conditions.selfUsesSkill,
+    apply: targets.skillTarget.apply(ops.addMark(prototype(content, mark))),
   })
 }
 
@@ -67,53 +66,95 @@ export class GrantStatusEcho {
 
 @effect({ id: 'reduce-outgoing-attack-damage-25-percent', sourceKind: 'petMark' })
 export class ReduceOutgoingDamage {
-  @on(T.OnBeforeCalculateDamage)
-  static reduce(ctx: Frame<T.OnBeforeCalculateDamage>) {
-    if (conditions.selfUsesSkill(ctx) && ctx.parent.origin.trigger !== 'effect')
-      ops.modifyDamage({ percent: -25, delta: 0 })(ctx, [ctx.parent])
+  static create(content: EffectModuleContext) {
+    return defineCodeEffect({
+      id: content.id('reduce-outgoing-attack-damage-25-percent'),
+      sourceKind: 'petMark',
+      triggers: [T.OnBeforeCalculateDamage],
+      when: ctx => conditions.selfUsesSkill(ctx) && ctx.parent.origin.trigger !== 'effect',
+      apply: contexts.damage.apply(ops.modifyDamage({ percent: -25, delta: 0 })),
+    })
   }
 }
 
 @effect({ id: 'take-55-damage-at-turn-end', sourceKind: 'petMark' })
 export class TurnEndDamage {
-  @on(T.TurnEnd)
-  static tick(ctx: Frame<T.TurnEnd>) {
-    if (conditions.ownerIsActive(ctx)) targets.ownerPet.apply(ops.dealDamage(55))(ctx)
+  static create(content: EffectModuleContext) {
+    return defineCodeEffect({
+      id: content.id('take-55-damage-at-turn-end'),
+      sourceKind: 'petMark',
+      triggers: [T.TurnEnd],
+      when: conditions.ownerIsActive,
+      apply: targets.ownerPet.apply(ops.dealDamage(55)),
+    })
   }
 }
 
 @effect({ id: 'halve-physical-then-special-damage', sourceKind: 'petMark' })
 export class PhasedWard {
-  @on(T.OnBeforeCalculateDamage)
-  static reduce(ctx: Frame<T.OnBeforeCalculateDamage>) {
-    const ward = ctx.read(targets.sourceMark.first())
-    if (!ward || !conditions.selfBeDamaged(ctx) || ctx.parent.origin.trigger === 'effect') return
-    const category = ward.duration > 2 ? 'Physical' : 'Special'
-    if (ctx.parent.damageType === category) ops.modifyDamage({ percent: -50, delta: 0 })(ctx, [ctx.parent])
+  static create(content: EffectModuleContext) {
+    const damagePercent = numberParam({ default: -50, role: 'damagePercent' })
+    return defineCodeEffect({
+      id: content.id('halve-physical-then-special-damage'),
+      sourceKind: 'petMark',
+      triggers: [T.OnBeforeCalculateDamage],
+      parameters: { damagePercent },
+      operations: [{ operation: 'modifyDamage', parameters: { damagePercent } }],
+      apply(ctx) {
+        const ward = ctx.read(targets.sourceMark.first())
+        if (!ward || !conditions.selfBeDamaged(ctx) || ctx.parent.origin.trigger === 'effect') return
+        const category = ward.duration > 2 ? 'Physical' : 'Special'
+        if (ctx.parent.damageType === category)
+          ops.modifyDamage({ percent: damagePercent, delta: 0 })(ctx, [ctx.parent])
+      },
+    })
   }
 }
 
 @effect({ id: 'heal-next-entrant-quarter', sourceKind: 'petMark' })
 export class HealNextEntrant {
-  @on(T.OnOwnerSwitchIn)
-  static heal(ctx: Frame<T.OnOwnerSwitchIn>) {
-    const pet = ctx.read(targets.ownerPet.first())
-    if (pet) ops.heal(Math.floor(pet.stat.maxHp / 4))(ctx, [pet])
-    targets.sourceMark.apply(ops.removeMark())(ctx)
+  static create(content: EffectModuleContext) {
+    const healMaxHpPercent = numberParam({ default: 25, role: 'healMaxHpPercent' })
+    return defineCodeEffect({
+      parameters: { healMaxHpPercent },
+      id: content.id('heal-next-entrant-quarter'),
+      sourceKind: 'petMark',
+      triggers: [T.OnOwnerSwitchIn],
+      operations: [
+        { operation: 'healByMaxHp', target: 'self', parameters: { healMaxHpPercent } },
+        { operation: 'removeMark', target: 'self' },
+      ],
+      apply(ctx) {
+        const pet = ctx.read(targets.ownerPet.first())
+        if (pet) ops.healByMaxHp(healMaxHpPercent)(ctx, [pet])
+        targets.sourceMark.apply(ops.removeMark())(ctx)
+      },
+    })
   }
 }
 
 @effect({ id: 'copy-statuses-on-successful-action', sourceKind: 'petMark' })
 export class CopyStatuses {
-  @on(T.AfterUseSkillCheck)
-  static copy(ctx: Frame<T.AfterUseSkillCheck>) {
-    if (!conditions.ownerUsesSkill(ctx)) return
-    const opponent = ctx.read(targets.opponentActive.first())
-    if (!opponent) return
-    for (const mark of ctx.parent.pet.marks) {
-      if (mark.isActive && !mark.isSuppressed && mark.tags.includes('exceptional'))
-        ops.addMark(mark.base, { stack: mark.stack, duration: mark.duration })(ctx, [opponent])
-    }
+  static create(content: EffectModuleContext) {
+    return defineCodeEffect({
+      id: content.id('copy-statuses-on-successful-action'),
+      sourceKind: 'petMark',
+      triggers: [T.AfterUseSkillCheck],
+      operations: [{ operation: 'addMark', target: 'opponent' }],
+      markRelations: [
+        { operation: 'check', target: 'self', mark: { tag: 'exceptional' } },
+        { operation: 'add', target: 'opponent', mark: { tag: 'exceptional' } },
+      ],
+      apply(ctx) {
+        if (!conditions.ownerUsesSkill(ctx)) return
+        const opponent = ctx.read(targets.opponentActive.first())
+        if (!opponent) return
+        for (const mark of ctx.parent.pet.marks) {
+          if (mark.isActive && !mark.isSuppressed && mark.tags.includes('exceptional'))
+            ops.addMark(mark.base, { stack: mark.stack, duration: mark.duration })(ctx, [opponent])
+        }
+      },
+    })
   }
 }
 
@@ -124,6 +165,8 @@ export class GrantRecoveryField {
       id: content.id('grant-fusulingyu-on-entry'),
       sourceKind: 'petMark',
       triggers: [T.OnBattleStart, T.OnOwnerSwitchIn],
+      operations: [{ operation: 'addMark', target: 'self' }],
+      markRelations: [{ operation: 'add', target: 'self', markId: content.id('mark_fusulingyu') }],
       apply(ctx) {
         const pet = ctx.read(targets.ownerPet.first())
         const field = prototype(content, 'mark_fusulingyu')
@@ -136,30 +179,52 @@ export class GrantRecoveryField {
 
 @effect({ id: 'heal-9-percent-below-half-at-turn-end', sourceKind: 'petMark' })
 export class FieldRecovery {
-  @on(T.TurnEnd)
-  static heal(ctx: Frame<T.TurnEnd>) {
-    const pet = ctx.read(targets.ownerPet.first())
-    if (pet && conditions.ownerIsActive(ctx) && pet.currentHp * 2 < pet.stat.maxHp)
-      ops.heal(Math.floor((pet.stat.maxHp * 9) / 100))(ctx, [pet])
+  static create(content: EffectModuleContext) {
+    const healMaxHpPercent = numberParam({ default: 9, role: 'healMaxHpPercent' })
+    return defineCodeEffect({
+      parameters: { healMaxHpPercent },
+      id: content.id('heal-9-percent-below-half-at-turn-end'),
+      sourceKind: 'petMark',
+      triggers: [T.TurnEnd],
+      operations: [{ operation: 'healByMaxHp', target: 'self', parameters: { healMaxHpPercent } }],
+      apply(ctx) {
+        const pet = ctx.read(targets.ownerPet.first())
+        if (pet && conditions.ownerIsActive(ctx) && pet.currentHp * 2 < pet.stat.maxHp)
+          ops.healByMaxHp(healMaxHpPercent)(ctx, [pet])
+      },
+    })
   }
 }
 
 @effect({ id: 'heal-13-percent-when-damaged-below-13-percent', sourceKind: 'petMark' })
 export class LowHealthRecovery {
-  @on(T.OnDamage)
-  static heal(ctx: Frame<T.OnDamage>) {
-    const pet = ctx.parent.target
-    if (conditions.selfBeDamaged(ctx) && pet.currentHp > 0 && pet.currentHp * 100 < 13 * pet.stat.maxHp)
-      ops.heal(Math.floor((pet.stat.maxHp * 13) / 100))(ctx, [pet])
+  static create(content: EffectModuleContext) {
+    const healMaxHpPercent = numberParam({ default: 13, role: 'healMaxHpPercent' })
+    return defineCodeEffect({
+      parameters: { healMaxHpPercent },
+      id: content.id('heal-13-percent-when-damaged-below-13-percent'),
+      sourceKind: 'petMark',
+      triggers: [T.OnDamage],
+      operations: [{ operation: 'healByMaxHp', target: 'self', parameters: { healMaxHpPercent } }],
+      apply(ctx) {
+        const pet = ctx.parent.target
+        if (conditions.selfBeDamaged(ctx) && pet.currentHp > 0 && pet.currentHp * 100 < 13 * pet.stat.maxHp)
+          ops.healByMaxHp(healMaxHpPercent)(ctx, [pet])
+      },
+    })
   }
 }
 
 @effect({ id: 'add-65-fixed-damage', sourceKind: 'skill' })
 export class AddFixedDamage {
-  @on(T.OnBeforeCalculateDamage)
-  static damage(ctx: Frame<T.OnBeforeCalculateDamage>) {
-    if (conditions.selfUsesSkill(ctx) && ctx.parent.origin.trigger !== 'effect')
-      ops.modifyDamage({ percent: 0, delta: 65 })(ctx, [ctx.parent])
+  static create(content: EffectModuleContext) {
+    return defineCodeEffect({
+      id: content.id('add-65-fixed-damage'),
+      sourceKind: 'skill',
+      triggers: [T.OnBeforeCalculateDamage],
+      when: ctx => conditions.selfUsesSkill(ctx) && ctx.parent.origin.trigger !== 'effect',
+      apply: contexts.damage.apply(ops.modifyDamage({ percent: 0, delta: 65 })),
+    })
   }
 }
 
@@ -170,6 +235,7 @@ function drain(content: EffectModuleContext, behavior: string, amount: (ctx: Fra
     id: content.id(behavior),
     sourceKind: 'skill',
     triggers: [T.BeforeHit, T.OnBeforeCalculateDamage, T.OnHit],
+    operations: ['modifyDamage', { operation: 'heal', target: 'self' }],
     apply(ctx) {
       if (!conditions.selfUsesSkill(ctx)) return
       if (ctx.trigger === T.BeforeHit) ctx.ops.setEffectState(drained, amount(ctx))
@@ -203,32 +269,64 @@ export class DrainWhileInjured {
 
 @effect({ id: 'pay-65-hp-gain-15-rage-above-half', sourceKind: 'skill' })
 export class ExchangeHealthForRage {
-  @on(T.OnHit)
-  static exchange(ctx: Frame<T.OnHit>) {
-    const pet = ctx.parent.pet
-    if (conditions.selfUsesSkill(ctx) && pet.currentHp * 2 > pet.stat.maxHp) {
-      ops.dealDamage(65)(ctx, [pet])
-      ops.addRage(15)(ctx, [ctx.parent.origin])
-    }
+  static create(content: EffectModuleContext) {
+    const damage = numberParam({ default: 65, role: 'damage' })
+    const rageGain = numberParam({ default: 15, role: 'rageGain' })
+    return defineCodeEffect({
+      id: content.id('pay-65-hp-gain-15-rage-above-half'),
+      sourceKind: 'skill',
+      triggers: [T.OnHit],
+      parameters: { damage, rageGain },
+      operations: [
+        { operation: 'dealDamage', target: 'self', parameters: { damage } },
+        { operation: 'addRage', target: 'selfPlayer', parameters: { rageGain } },
+      ],
+      apply(ctx) {
+        const pet = ctx.parent.pet
+        if (conditions.selfUsesSkill(ctx) && pet.currentHp * 2 > pet.stat.maxHp) {
+          ops.dealDamage(damage)(ctx, [pet])
+          ops.addRage(rageGain)(ctx, [ctx.parent.origin])
+        }
+      },
+    })
   }
 }
 
 @effect({ id: 'heal-half-current-health', sourceKind: 'skill' })
 export class HealHalfCurrentHealth {
-  @on(T.OnHit)
-  static heal(ctx: Frame<T.OnHit>) {
-    const pet = ctx.parent.pet
-    if (conditions.selfUsesSkill(ctx)) ops.heal(Math.floor(pet.currentHp / 2))(ctx, [pet])
+  static create(content: EffectModuleContext) {
+    return defineCodeEffect({
+      id: content.id('heal-half-current-health'),
+      sourceKind: 'skill',
+      triggers: [T.OnHit],
+      operations: [{ operation: 'heal', target: 'self' }],
+      apply(ctx) {
+        const pet = ctx.parent.pet
+        if (conditions.selfUsesSkill(ctx)) ops.heal(Math.floor(pet.currentHp / 2))(ctx, [pet])
+      },
+    })
   }
 }
 
 @effect({ id: 'heal-both-half-max-health', sourceKind: 'skill' })
 export class HealBoth {
-  @on(T.OnHit)
-  static heal(ctx: Frame<T.OnHit>) {
-    if (!conditions.selfUsesSkill(ctx)) return
-    for (const pet of [ctx.parent.pet, ctx.read(targets.opponentActive.first())]) {
-      if (pet) ops.heal(Math.floor(pet.stat.maxHp / 2))(ctx, [pet])
-    }
+  static create(content: EffectModuleContext) {
+    const healMaxHpPercent = numberParam({ default: 50, role: 'healMaxHpPercent' })
+    return defineCodeEffect({
+      parameters: { healMaxHpPercent },
+      id: content.id('heal-both-half-max-health'),
+      sourceKind: 'skill',
+      triggers: [T.OnHit],
+      operations: [
+        { operation: 'healByMaxHp', target: 'self', parameters: { healMaxHpPercent } },
+        { operation: 'healByMaxHp', target: 'opponent', parameters: { healMaxHpPercent } },
+      ],
+      apply(ctx) {
+        if (!conditions.selfUsesSkill(ctx)) return
+        for (const pet of [ctx.parent.pet, ctx.read(targets.opponentActive.first())]) {
+          if (pet) ops.healByMaxHp(healMaxHpPercent)(ctx, [pet])
+        }
+      },
+    })
   }
 }

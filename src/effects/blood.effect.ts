@@ -1,11 +1,11 @@
 import {
+  numberParam,
   conditions,
   contexts,
   defineCodeEffect,
   defineEffectState,
   effect,
   EffectTrigger as T,
-  on,
   ops,
   targets,
   type baseMarkId,
@@ -22,10 +22,7 @@ function localMark(content: EffectModuleContext, name: string) {
 }
 
 function bloodShield(mark: MarkInstance) {
-  return (
-    mark.baseId === 'northern-spirit-beasts-community:mark_xueyi' ||
-    mark.baseId === 'joseph-community:mark_xueyi'
-  )
+  return mark.baseId === 'northern-spirit-beasts-community:mark_xueyi' || mark.baseId === 'joseph-community:mark_xueyi'
 }
 
 function drowning(pet?: Pet) {
@@ -41,38 +38,87 @@ function payHp(ctx: Frame, amount: number) {
 
 @effect({ id: 'pay-50-hp-for-extra-special-attack', sourceKind: 'skill' })
 export class PayHpForExtraSpecialAttack {
-  @on(T.BeforeHit)
-  static boost(ctx: Frame<T.BeforeHit>) {
-    if (!conditions.selfUsesSkill(ctx) || ctx.parent.pet.currentHp <= 50) return
-    if (drowning(ctx.read(targets.opponentActive.first())) || conditions.chance(50)(ctx)) {
-      payHp(ctx, 50)
-      ops.changeStatStage('spa', 1)(ctx, [ctx.parent.pet])
-    }
+  static create(content: EffectModuleContext) {
+    const chance = numberParam({ default: 50, role: 'triggerChance', tags: ['skill_effect_probability'] })
+    return defineCodeEffect({
+      id: content.id('pay-50-hp-for-extra-special-attack'),
+      sourceKind: 'skill',
+      parameters: { chance },
+      triggers: [T.BeforeHit],
+      operations: [
+        {
+          operation: 'changeStatStage',
+          target: 'self',
+          stat: 'spa',
+          direction: 'up',
+          parameters: { triggerChance: chance },
+        },
+        'add',
+      ],
+      markRelations: [{ operation: 'check', target: 'opponent', markId: 'mark_nishui' }],
+      apply(ctx) {
+        if (!conditions.selfUsesSkill(ctx) || ctx.parent.pet.currentHp <= 50) return
+        if (drowning(ctx.read(targets.opponentActive.first())) || conditions.chance(chance)(ctx)) {
+          payHp(ctx, 50)
+          ops.changeStatStage('spa', 1)(ctx, [ctx.parent.pet])
+        }
+      },
+    })
   }
 }
 
 @effect({ id: 'create-or-refill-blood-shield', sourceKind: 'skill' })
 export class CreateOrRefillBloodShield {
-  @on(T.OnHit)
-  static cast(ctx: Frame<T.OnHit>, content: EffectModuleContext) {
-    if (!conditions.selfUsesSkill(ctx)) return
-    const pet = ctx.parent.pet
-    const shield = pet.marks.find(mark => mark.isActive && bloodShield(mark))
-    if (shield) {
-      payHp(ctx, Math.floor(pet.currentHp * 3 / 10))
-      // Keep the same instance: destroying a blood shield first would set its owner to 1 HP.
-      const difference = pet.currentHp - shield.stack
-      if (difference > 0) ops.addStacks(difference)(ctx, [shield])
-      if (difference < 0) ops.consumeStacks(-difference)(ctx, [shield])
-    } else {
-      ops.addMark(localMark(content, 'mark_xueyi'), { stack: pet.currentHp })(ctx, [pet])
-    }
+  static create(content: EffectModuleContext) {
+    return defineCodeEffect({
+      id: content.id('create-or-refill-blood-shield'),
+      sourceKind: 'skill',
+      triggers: [T.OnHit],
+      operations: [
+        { operation: 'addStacks', target: 'self' },
+        { operation: 'consumeStacks', target: 'self' },
+        { operation: 'addMark', target: 'self' },
+        'add',
+      ],
+      markRelations: [
+        { operation: 'check', target: 'self', markId: content.id('mark_xueyi') },
+        { operation: 'add', target: 'self', markId: content.id('mark_xueyi') },
+        { operation: 'modify', target: 'self', markId: content.id('mark_xueyi') },
+        { operation: 'consume', target: 'self', markId: content.id('mark_xueyi') },
+      ],
+      apply(ctx) {
+        if (!conditions.selfUsesSkill(ctx)) return
+        const pet = ctx.parent.pet
+        const shield = pet.marks.find(mark => mark.isActive && bloodShield(mark))
+        if (shield) {
+          payHp(ctx, Math.floor((pet.currentHp * 3) / 10))
+          // Keep the same instance: destroying a blood shield first would set its owner to 1 HP.
+          const difference = pet.currentHp - shield.stack
+          if (difference > 0) ops.addStacks(difference)(ctx, [shield])
+          if (difference < 0) ops.consumeStacks(-difference)(ctx, [shield])
+        } else {
+          ops.addMark(localMark(content, 'mark_xueyi'), { stack: pet.currentHp })(ctx, [pet])
+        }
+      },
+    })
   }
 }
 
 @effect({ id: 'hold-overflow-and-end-at-one-hp', sourceKind: 'petMark' })
 export class HoldOverflowAndEndAtOneHp {
-  @on(T.Shield)
+  static create(content: EffectModuleContext) {
+    return defineCodeEffect({
+      id: content.id('hold-overflow-and-end-at-one-hp'),
+      sourceKind: 'petMark',
+      triggers: [T.Shield, T.OnMarkDestroy],
+      operations: ['preventDamage', 'assign'],
+      apply(ctx) {
+        if (ctx.trigger === T.Shield) return HoldOverflowAndEndAtOneHp.absorbOverflow(ctx)
+        if (ctx.trigger === T.OnMarkDestroy) return HoldOverflowAndEndAtOneHp.end(ctx)
+      },
+    })
+  }
+
   static absorbOverflow(ctx: Frame<T.Shield>) {
     if (!conditions.selfBeDamaged(ctx)) return
     const shield = ctx.read(targets.sourceMark.first())
@@ -80,7 +126,6 @@ export class HoldOverflowAndEndAtOneHp {
       ops.preventDamage({ amount: ctx.parent.damageResult - shield.stack })(ctx, [ctx.parent])
   }
 
-  @on(T.OnMarkDestroy)
   static end(ctx: Frame<T.OnMarkDestroy>) {
     const owner = ctx.read(targets.ownerPet.first())
     if (owner && owner.currentHp > 1) targets.ownerPet.property('currentHp').apply(ops.assign(1))(ctx)
@@ -89,11 +134,22 @@ export class HoldOverflowAndEndAtOneHp {
 
 @effect({ id: 'block-critical-damage-with-blood-shield', sourceKind: 'petMark', priority: 50 })
 export class BlockCriticalDamageWithBloodShield {
-  @on(T.OnDamageReplacement)
-  static block(ctx: Frame<T.OnDamageReplacement>) {
-    if (conditions.selfBeDamaged(ctx) && ctx.parent.origin.trigger !== 'effect' && ctx.parent.crit &&
-      ctx.parent.target.marks.some(mark => mark.isActive && !mark.isSuppressed && bloodShield(mark)))
-      ops.preventDamage()(ctx, [ctx.parent])
+  static create(content: EffectModuleContext) {
+    return defineCodeEffect({
+      id: content.id('block-critical-damage-with-blood-shield'),
+      sourceKind: 'petMark',
+      priority: 50,
+      triggers: [T.OnDamageReplacement],
+      markRelations: [{ operation: 'check', target: 'self', markId: content.id('mark_xueyi') }],
+      when: ctx =>
+        Boolean(
+          conditions.selfBeDamaged(ctx) &&
+          ctx.parent.origin.trigger !== 'effect' &&
+          ctx.parent.crit &&
+          ctx.parent.target.marks.some(mark => mark.isActive && !mark.isSuppressed && bloodShield(mark)),
+        ),
+      apply: contexts.damage.apply(ops.preventDamage()),
+    })
   }
 }
 
@@ -104,6 +160,7 @@ export class FillRageAtOneHp {
       id: id('fill-rage-at-one-hp'),
       sourceKind: 'petMark',
       triggers: [T.OnDamage, T.OnRemoveMark, T.OnOwnerSwitchIn, T.OnBattleStart, T.AfterSkillHits, T.TurnEnd],
+      operations: [{ operation: 'addRage', target: 'selfPlayer' }],
       apply(ctx) {
         if (!conditions.ownerIsActive(ctx)) return
         const pet = ctx.read(targets.ownerPet.first())
@@ -116,18 +173,33 @@ export class FillRageAtOneHp {
 
 @effect({ id: 'pay-35-hp-for-50-power', sourceKind: 'skill' })
 export class PayHpForPower {
-  @on(T.BeforeHit)
-  static boost(ctx: Frame<T.BeforeHit>) {
-    if (conditions.selfUsesSkill(ctx) && payHp(ctx, 35)) ops.addPower(50)(ctx, [ctx.parent])
+  static create(content: EffectModuleContext) {
+    const powerDelta = numberParam({ default: 50, role: 'powerDelta' })
+    return defineCodeEffect({
+      id: content.id('pay-35-hp-for-50-power'),
+      sourceKind: 'skill',
+      triggers: [T.BeforeHit],
+      parameters: { powerDelta },
+      operations: [{ operation: 'addPower', parameters: { powerDelta } }, 'add'],
+      apply(ctx) {
+        if (conditions.selfUsesSkill(ctx) && payHp(ctx, 35)) ops.addPower(powerDelta)(ctx, [ctx.parent])
+      },
+    })
   }
 }
 
-function paidDamage(content: EffectModuleContext, id: string, cost: number, change: { percent: number; delta: number }) {
+function paidDamage(
+  content: EffectModuleContext,
+  id: string,
+  cost: number,
+  change: { percent: number; delta: number },
+) {
   const paid = defineEffectState({ id: content.id(`${id}-paid`), type: 'boolean', default: false })
   return defineCodeEffect({
     id: content.id(id),
     sourceKind: 'skill',
     triggers: [T.BeforeHit, T.OnBeforeCalculateDamage],
+    operations: [{ operation: 'add', target: 'self' }, 'modifyDamage'],
     apply(ctx) {
       if (!conditions.selfUsesSkill(ctx)) return
       if (ctx.trigger === T.BeforeHit) {
@@ -148,10 +220,15 @@ export class PayHpForFlatDamage {
 
 @effect({ id: 'add-hit-against-drowning', sourceKind: 'skill' })
 export class AddHitAgainstDrowning {
-  @on(T.BeforeMultiHit)
-  static hit(ctx: Frame<T.BeforeMultiHit>) {
-    if (conditions.selfUsesSkill(ctx) && drowning(ctx.parent.actualTarget))
-      ops.addMultihitResult(1)(ctx, [ctx.parent])
+  static create(content: EffectModuleContext) {
+    return defineCodeEffect({
+      id: content.id('add-hit-against-drowning'),
+      sourceKind: 'skill',
+      triggers: [T.BeforeMultiHit],
+      markRelations: [{ operation: 'check', target: 'skillTarget', markId: 'mark_nishui' }],
+      when: ctx => Boolean(conditions.selfUsesSkill(ctx) && drowning(ctx.parent.actualTarget)),
+      apply: contexts.skillUse.apply(ops.addMultihitResult(1)),
+    })
   }
 }
 
@@ -164,32 +241,58 @@ export class PayHpForPercentDamage {
 
 @effect({ id: 'pay-65-hp-for-75-crit', sourceKind: 'skill' })
 export class PayHpForCriticalChance {
-  @on(T.AfterUseSkillCheck)
-  static boost(ctx: Frame<T.AfterUseSkillCheck>) {
-    if (conditions.selfUsesSkill(ctx) && payHp(ctx, 65)) ops.addCritRate(75)(ctx, [ctx.parent])
+  static create(content: EffectModuleContext) {
+    const critRateDelta = numberParam({ default: 75, role: 'critRateDelta' })
+    return defineCodeEffect({
+      id: content.id('pay-65-hp-for-75-crit'),
+      sourceKind: 'skill',
+      triggers: [T.AfterUseSkillCheck],
+      parameters: { critRateDelta },
+      operations: [{ operation: 'addCritRate', parameters: { critRateDelta } }, 'add'],
+      apply(ctx) {
+        if (conditions.selfUsesSkill(ctx) && payHp(ctx, 65)) ops.addCritRate(critRateDelta)(ctx, [ctx.parent])
+      },
+    })
   }
 }
 
 @effect({ id: 'add-one-fifth-max-hp-damage', sourceKind: 'skill' })
 export class AddOneFifthMaxHpDamage {
-  @on(T.OnBeforeCalculateDamage)
-  static boost(ctx: Frame<T.OnBeforeCalculateDamage>) {
-    const pet = ctx.read(targets.ownerPet.first())
-    if (pet && conditions.selfUsesSkill(ctx) && ctx.parent.origin.trigger !== 'effect')
-      ops.modifyDamage({ percent: 0, delta: Math.floor(pet.stat.maxHp / 5) })(ctx, [ctx.parent])
+  static create(content: EffectModuleContext) {
+    return defineCodeEffect({
+      id: content.id('add-one-fifth-max-hp-damage'),
+      sourceKind: 'skill',
+      triggers: [T.OnBeforeCalculateDamage],
+      operations: ['modifyDamage'],
+      apply(ctx) {
+        const pet = ctx.read(targets.ownerPet.first())
+        if (pet && conditions.selfUsesSkill(ctx) && ctx.parent.origin.trigger !== 'effect')
+          ops.modifyDamage({ percent: 0, delta: Math.floor(pet.stat.maxHp / 5) })(ctx, [ctx.parent])
+      },
+    })
   }
 }
 
 @effect({ id: 'fill-rage-pay-actual-gain', sourceKind: 'skill' })
 export class FillRagePayActualGain {
-  @on(T.OnHit)
-  static cast(ctx: Frame<T.OnHit>) {
-    if (!conditions.selfUsesSkill(ctx)) return
-    const player = ctx.parent.origin
-    const before = player.currentRage
-    ops.addRage(player.maxRage - before)(ctx, [player])
-    const gained = player.currentRage - before
-    if (gained > 0) ops.dealDamage(gained)(ctx, [ctx.parent.pet])
+  static create(content: EffectModuleContext) {
+    return defineCodeEffect({
+      id: content.id('fill-rage-pay-actual-gain'),
+      sourceKind: 'skill',
+      triggers: [T.OnHit],
+      operations: [
+        { operation: 'addRage', target: 'selfPlayer' },
+        { operation: 'dealDamage', target: 'self' },
+      ],
+      apply(ctx) {
+        if (!conditions.selfUsesSkill(ctx)) return
+        const player = ctx.parent.origin
+        const before = player.currentRage
+        ops.addRage(player.maxRage - before)(ctx, [player])
+        const gained = player.currentRage - before
+        if (gained > 0) ops.dealDamage(gained)(ctx, [ctx.parent.pet])
+      },
+    })
   }
 }
 
@@ -201,11 +304,12 @@ export class GrantTideOnEntry {
       id: content.id('grant-tide-on-entry'),
       sourceKind: 'petMark',
       triggers: [T.OnBattleStart, T.OnOwnerSwitchIn],
+      operations: [{ operation: 'addMark', target: 'self' }],
+      markRelations: [{ operation: 'add', target: 'self', markId: content.id('mark_chaoxilingyu') }],
       apply(ctx) {
         if (!conditions.ownerIsActive(ctx)) return
         const pet = ctx.read(targets.ownerPet.first())
-        if (pet && !pet.marks.some(mark => mark.isActive && mark.baseId === tide.id))
-          ops.addMark(tide)(ctx, [pet])
+        if (pet && !pet.marks.some(mark => mark.isActive && mark.baseId === tide.id)) ops.addMark(tide)(ctx, [pet])
       },
     })
   }
@@ -213,10 +317,24 @@ export class GrantTideOnEntry {
 
 @effect({ id: 'add-40-damage-below-half-hp', sourceKind: 'petMark' })
 export class AddDamageBelowHalfHp {
-  @on(T.OnBeforeCalculateDamage)
-  static boost(ctx: Frame<T.OnBeforeCalculateDamage>) {
-    const cast = contexts.nearestSkillUse(ctx)
-    if (cast && conditions.selfUsesSkill(ctx) && ctx.parent.origin.trigger !== 'effect' && cast.pet.currentHp * 2 < cast.pet.stat.maxHp)
-      ops.modifyDamage({ percent: 0, delta: 40 })(ctx, [ctx.parent])
+  static create(content: EffectModuleContext) {
+    const damageDelta = numberParam({ default: 40, role: 'damageDelta' })
+    return defineCodeEffect({
+      id: content.id('add-40-damage-below-half-hp'),
+      sourceKind: 'petMark',
+      triggers: [T.OnBeforeCalculateDamage],
+      parameters: { damageDelta },
+      operations: [{ operation: 'modifyDamage', parameters: { damageDelta } }],
+      apply(ctx) {
+        const cast = contexts.nearestSkillUse(ctx)
+        if (
+          cast &&
+          conditions.selfUsesSkill(ctx) &&
+          ctx.parent.origin.trigger !== 'effect' &&
+          cast.pet.currentHp * 2 < cast.pet.stat.maxHp
+        )
+          ops.modifyDamage({ percent: 0, delta: damageDelta })(ctx, [ctx.parent])
+      },
+    })
   }
 }

@@ -2,7 +2,6 @@ import {
   conditions,
   defineEffectState,
   effect,
-  on,
   ops,
   targets,
   EffectTrigger as T,
@@ -11,6 +10,9 @@ import {
   type NativeEffectContext as Frame,
   type Pet,
   type baseMarkId,
+  defineCodeEffect,
+  contexts,
+  numberParam,
 } from '@arcadia-eternity/content-sdk'
 
 function localMark(content: EffectModuleContext, id: string): BaseMark {
@@ -31,13 +33,38 @@ const passingRage = defineEffectState({
 
 @effect({ id: 'effect_ability_double_rage_store_overflow_and_transfer_half', sourceKind: 'petMark' })
 export class RageReserve {
-  @on(T.BeforeRageGain)
+  static create(content: EffectModuleContext) {
+    return defineCodeEffect({
+      id: content.id('effect_ability_double_rage_store_overflow_and_transfer_half'),
+      sourceKind: 'petMark',
+      triggers: [T.BeforeRageGain, T.OnRageGain, T.OnRageLoss, T.OnOwnerSwitchOut],
+      operations: [
+        'modifyRage',
+        { operation: 'addMark', target: 'self' },
+        'addRage',
+        { operation: 'consumeStacks', target: 'self' },
+        'setRage',
+        { operation: 'removeMark', target: 'self' },
+      ],
+      markRelations: [
+        { operation: 'add', target: 'self', markId: content.id('mark_chucunnuqi') },
+        { operation: 'consume', target: 'self', markId: content.id('mark_chucunnuqi') },
+        { operation: 'remove', target: 'self', markId: content.id('mark_chucunnuqi') },
+      ],
+      apply(ctx) {
+        if (ctx.trigger === T.BeforeRageGain) return RageReserve.double(ctx)
+        if (ctx.trigger === T.OnRageGain) return RageReserve.store(ctx, content)
+        if (ctx.trigger === T.OnRageLoss) return RageReserve.restore(ctx, content)
+        if (ctx.trigger === T.OnOwnerSwitchOut) return RageReserve.pass(ctx, content)
+      },
+    })
+  }
+
   static double(ctx: Frame<T.BeforeRageGain>) {
     if (conditions.ownerIsActive(ctx) && conditions.ownerReceivesRage(ctx))
       ops.modifyRage({ percent: 100, delta: 0 })(ctx, [ctx.parent])
   }
 
-  @on(T.OnRageGain)
   static store(ctx: Frame<T.OnRageGain>, content: EffectModuleContext) {
     if (!conditions.ownerIsActive(ctx) || !conditions.ownerReceivesRage(ctx)) return
     const event = ctx.parent
@@ -60,7 +87,6 @@ export class RageReserve {
       ])
   }
 
-  @on(T.OnRageLoss)
   static restore(ctx: Frame<T.OnRageLoss>, content: EffectModuleContext) {
     const event = ctx.parent
     if (event.reason === 'switch' && event.parent.type === 'switch-pet') {
@@ -83,7 +109,6 @@ export class RageReserve {
     }
   }
 
-  @on(T.OnOwnerSwitchOut)
   static pass(ctx: Frame<T.OnOwnerSwitchOut>, content: EffectModuleContext) {
     const outgoing = ctx.parent.switchOutPet
     const reserve = outgoing && storedRage(outgoing, content)
@@ -95,9 +120,14 @@ export class RageReserve {
 
 @effect({ id: 'effect_skill_add_power_50_if_rage_above_50', sourceKind: 'skill' })
 export class RagePower {
-  @on(T.BeforeUseSkillCheck)
-  static power(ctx: Frame<T.BeforeUseSkillCheck>) {
-    if (conditions.selfUsesSkill(ctx) && ctx.parent.origin.currentRage > 50) ops.addPower(50)(ctx, [ctx.parent])
+  static create(content: EffectModuleContext) {
+    return defineCodeEffect({
+      id: content.id('effect_skill_add_power_50_if_rage_above_50'),
+      sourceKind: 'skill',
+      triggers: [T.BeforeUseSkillCheck],
+      when: ctx => conditions.selfUsesSkill(ctx) && ctx.parent.origin.currentRage > 50,
+      apply: contexts.skillUse.apply(ops.addPower(50)),
+    })
   }
 }
 
@@ -109,13 +139,24 @@ const storedAtCast = defineEffectState({
 
 @effect({ id: 'effect_skill_add_damage_equal_to_stored_rage_before_payment', sourceKind: 'skill' })
 export class StoredRageDamage {
-  @on(T.BeforeUseSkillCheck)
+  static create(content: EffectModuleContext) {
+    return defineCodeEffect({
+      id: content.id('effect_skill_add_damage_equal_to_stored_rage_before_payment'),
+      sourceKind: 'skill',
+      triggers: [T.BeforeUseSkillCheck, T.OnBeforeCalculateDamage],
+      operations: ['modifyDamage'],
+      apply(ctx) {
+        if (ctx.trigger === T.BeforeUseSkillCheck) return StoredRageDamage.capture(ctx, content)
+        if (ctx.trigger === T.OnBeforeCalculateDamage) return StoredRageDamage.add(ctx)
+      },
+    })
+  }
+
   static capture(ctx: Frame<T.BeforeUseSkillCheck>, content: EffectModuleContext) {
     if (conditions.selfUsesSkill(ctx))
       ctx.ops.setEffectState(storedAtCast, storedRage(ctx.parent.pet, content)?.stack ?? 0)
   }
 
-  @on(T.OnBeforeCalculateDamage)
   static add(ctx: Frame<T.OnBeforeCalculateDamage>) {
     if (conditions.selfUsesSkill(ctx) && ctx.parent.origin.trigger !== 'effect')
       ops.modifyDamage({ percent: 0, delta: ctx.getEffectState(storedAtCast) })(ctx, [ctx.parent])
@@ -124,11 +165,23 @@ export class StoredRageDamage {
 
 @effect({ id: 'effect_emblem_add_liehuolingyu_on_entry', sourceKind: 'petMark' })
 export class FlameDomain {
-  @on(T.OnBattleStart)
+  static create(content: EffectModuleContext) {
+    return defineCodeEffect({
+      id: content.id('effect_emblem_add_liehuolingyu_on_entry'),
+      sourceKind: 'petMark',
+      triggers: [T.OnBattleStart, T.OnOwnerSwitchIn],
+      operations: [{ operation: 'addMark', target: 'self' }],
+      markRelations: [{ operation: 'add', target: 'self', markId: content.id('mark_liehuolingyu') }],
+      apply(ctx) {
+        if (ctx.trigger === T.OnBattleStart) return FlameDomain.start(ctx, content)
+        if (ctx.trigger === T.OnOwnerSwitchIn) return FlameDomain.enter(ctx, content)
+      },
+    })
+  }
+
   static start(ctx: Frame<T.OnBattleStart>, content: EffectModuleContext) {
     if (conditions.ownerIsActive(ctx)) targets.ownerPet.apply(ops.addMark(localMark(content, 'mark_liehuolingyu')))(ctx)
   }
-  @on(T.OnOwnerSwitchIn)
   static enter(ctx: Frame<T.OnOwnerSwitchIn>, content: EffectModuleContext) {
     targets.ownerPet.apply(ops.addMark(localMark(content, 'mark_liehuolingyu')))(ctx)
   }
@@ -136,10 +189,20 @@ export class FlameDomain {
 
 @effect({ id: 'effect_mark_add_rage_10_at_turn_end_below_half_hp', sourceKind: 'petMark' })
 export class LowHpRage {
-  @on(T.TurnEnd)
-  static recover(ctx: Frame<T.TurnEnd>) {
-    const pet = ctx.read(targets.ownerPet.first())
-    if (pet && conditions.ownerIsActive(ctx) && pet.currentHp * 2 < pet.stat.maxHp) ops.addRage(10)(ctx, [pet])
+  static create(content: EffectModuleContext) {
+    const rageGain = numberParam({ default: 10, role: 'rageGain' })
+    return defineCodeEffect({
+      id: content.id('effect_mark_add_rage_10_at_turn_end_below_half_hp'),
+      sourceKind: 'petMark',
+      triggers: [T.TurnEnd],
+      parameters: { rageGain },
+      operations: [{ operation: 'addRage', target: 'self', parameters: { rageGain } }],
+      apply(ctx) {
+        const pet = ctx.read(targets.ownerPet.first())
+        if (pet && conditions.ownerIsActive(ctx) && pet.currentHp * 2 < pet.stat.maxHp)
+          ops.addRage(rageGain)(ctx, [pet])
+      },
+    })
   }
 }
 
@@ -149,67 +212,115 @@ function grantOnHit(ctx: Frame<T.OnHit>, content: EffectModuleContext, mark: str
 
 @effect({ id: 'effect_skill_add_mark_self_jihuo', sourceKind: 'skill' })
 export class GiveRapidFire {
-  @on(T.OnHit)
-  static grant(ctx: Frame<T.OnHit>, content: EffectModuleContext) {
-    grantOnHit(ctx, content, 'mark_jihuo')
+  static create(content: EffectModuleContext) {
+    return defineCodeEffect({
+      id: content.id('effect_skill_add_mark_self_jihuo'),
+      sourceKind: 'skill',
+      triggers: [T.OnHit],
+      when: conditions.selfUsesSkill,
+      apply: targets.ownerPet.apply(ops.addMark(localMark(content, 'mark_jihuo'), { stack: 1 })),
+    })
   }
 }
 
 @effect({ id: 'effect_skill_add_self_shield_150_and_defenses_70', sourceKind: 'skill' })
 export class GiveShieldAndDefenses {
-  @on(T.OnHit)
-  static grant(ctx: Frame<T.OnHit>, content: EffectModuleContext) {
-    grantOnHit(ctx, content, 'mark_bumielieyan', 150)
-    grantOnHit(ctx, content, 'mark_liehuo')
+  static create(content: EffectModuleContext) {
+    return defineCodeEffect({
+      id: content.id('effect_skill_add_self_shield_150_and_defenses_70'),
+      sourceKind: 'skill',
+      triggers: [T.OnHit],
+      operations: [{ operation: 'addMark', target: 'self' }],
+      markRelations: [
+        { operation: 'add', target: 'self', markId: content.id('mark_bumielieyan') },
+        { operation: 'add', target: 'self', markId: content.id('mark_liehuo') },
+      ],
+      apply(ctx) {
+        grantOnHit(ctx, content, 'mark_bumielieyan', 150)
+        grantOnHit(ctx, content, 'mark_liehuo')
+      },
+    })
   }
 }
 
 @effect({ id: 'effect_mark_raise_def_spd_70', sourceKind: 'petMark' })
 export class IncreaseDefenses {
-  @on(T.OnMarkCreated)
-  static apply(ctx: Frame<T.OnMarkCreated>) {
-    targets.ownerPet.apply(ops.addAttributeModifier('def', 'delta', 70))(ctx)
-    targets.ownerPet.apply(ops.addAttributeModifier('spd', 'delta', 70))(ctx)
+  static create(content: EffectModuleContext) {
+    return defineCodeEffect({
+      id: content.id('effect_mark_raise_def_spd_70'),
+      sourceKind: 'petMark',
+      triggers: [T.OnMarkCreated],
+      operations: [{ operation: 'addAttributeModifier', target: 'self' }],
+      apply(ctx) {
+        targets.ownerPet.apply(ops.addAttributeModifier('def', 'delta', 70))(ctx)
+        targets.ownerPet.apply(ops.addAttributeModifier('spd', 'delta', 70))(ctx)
+      },
+    })
   }
 }
 
 @effect({ id: 'effect_mark_add_rage_35_on_shield_removal', sourceKind: 'petMark' })
 export class ShieldRage {
-  @on(T.OnMarkDestroy)
-  static recover(ctx: Frame<T.OnMarkDestroy>) {
-    targets.ownerPet.apply(ops.addRage(35))(ctx)
+  static create(content: EffectModuleContext) {
+    return defineCodeEffect({
+      id: content.id('effect_mark_add_rage_35_on_shield_removal'),
+      sourceKind: 'petMark',
+      triggers: [T.OnMarkDestroy],
+      apply: targets.ownerPet.apply(ops.addRage(35)),
+    })
   }
 }
 
 @effect({ id: 'effect_skill_add_mark_self_tisu_35', sourceKind: 'skill' })
 export class GrantSpeed {
-  @on(T.OnHit)
-  static grant(ctx: Frame<T.OnHit>, content: EffectModuleContext) {
-    grantOnHit(ctx, content, 'mark_tisu')
+  static create(content: EffectModuleContext) {
+    return defineCodeEffect({
+      id: content.id('effect_skill_add_mark_self_tisu_35'),
+      sourceKind: 'skill',
+      triggers: [T.OnHit],
+      when: conditions.selfUsesSkill,
+      apply: targets.ownerPet.apply(ops.addMark(localMark(content, 'mark_tisu'), { stack: 1 })),
+    })
   }
 }
 
 @effect({ id: 'effect_mark_raise_spe_35', sourceKind: 'petMark' })
 export class IncreaseSpeed {
-  @on(T.OnMarkCreated)
-  static apply(ctx: Frame<T.OnMarkCreated>) {
-    targets.ownerPet.apply(ops.addAttributeModifier('spe', 'delta', 35))(ctx)
+  static create(content: EffectModuleContext) {
+    return defineCodeEffect({
+      id: content.id('effect_mark_raise_spe_35'),
+      sourceKind: 'petMark',
+      triggers: [T.OnMarkCreated],
+      apply: targets.ownerPet.apply(ops.addAttributeModifier('spe', 'delta', 35)),
+    })
   }
 }
 
 @effect({ id: 'effect_skill_add_mark_self_menghuo', sourceKind: 'skill' })
 export class GrantBlaze {
-  @on(T.OnHit)
-  static grant(ctx: Frame<T.OnHit>, content: EffectModuleContext) {
-    grantOnHit(ctx, content, 'mark_menghuo')
+  static create(content: EffectModuleContext) {
+    return defineCodeEffect({
+      id: content.id('effect_skill_add_mark_self_menghuo'),
+      sourceKind: 'skill',
+      triggers: [T.OnHit],
+      when: conditions.selfUsesSkill,
+      apply: targets.ownerPet.apply(ops.addMark(localMark(content, 'mark_menghuo'), { stack: 1 })),
+    })
   }
 }
 
 @effect({ id: 'effect_mark_raise_atk_spa_35', sourceKind: 'petMark' })
 export class IncreaseOffenses {
-  @on(T.OnMarkCreated)
-  static apply(ctx: Frame<T.OnMarkCreated>) {
-    targets.ownerPet.apply(ops.addAttributeModifier('atk', 'delta', 35))(ctx)
-    targets.ownerPet.apply(ops.addAttributeModifier('spa', 'delta', 35))(ctx)
+  static create(content: EffectModuleContext) {
+    return defineCodeEffect({
+      id: content.id('effect_mark_raise_atk_spa_35'),
+      sourceKind: 'petMark',
+      triggers: [T.OnMarkCreated],
+      operations: [{ operation: 'addAttributeModifier', target: 'self' }],
+      apply(ctx) {
+        targets.ownerPet.apply(ops.addAttributeModifier('atk', 'delta', 35))(ctx)
+        targets.ownerPet.apply(ops.addAttributeModifier('spa', 'delta', 35))(ctx)
+      },
+    })
   }
 }
