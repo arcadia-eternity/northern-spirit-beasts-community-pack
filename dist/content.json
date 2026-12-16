@@ -4423,6 +4423,7 @@
         "id": "mark_shengkong",
         "config": {
           "persistent": true,
+          "keepOnSwitchOut": true,
           "stackable": true,
           "defaultStacks": 1,
           "maxStacks": 4,
@@ -4503,7 +4504,8 @@
       {
         "id": "mark_tengfei",
         "config": {
-          "persistent": true
+          "persistent": true,
+          "keepOnSwitchOut": true
         },
         "behaviors": [
           {
@@ -4595,6 +4597,7 @@
         "config": {
           "isShield": true,
           "persistent": true,
+          "keepOnSwitchOut": true,
           "stackable": true,
           "maxStacks": 2147483647,
           "stackStrategy": "replace"
