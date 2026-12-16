@@ -12,7 +12,7 @@ function strikesOn(battle, pet) {
 }
 
 test('血衣再用扣三成当前体力并重新充满 破盾时剩1体力且回满怒气', async t => {
-  const { a, b, battle, round } = await scenario(t, 302, ['xueyi'])
+  const { a, b, battle, round } = await scenario(t, 302, ['xueyi'], { bench: true })
   t.mock.method(battle, 'random', () => 0.5)
   const pet = a.activePet
   const shield = () => pet.marks.find(m => m.baseId === mark('xueyi') && m.isActive)
@@ -25,6 +25,13 @@ test('血衣再用扣三成当前体力并重新充满 破盾时剩1体力且回
   assert.equal(shield()?.id, shieldId)
   assert.equal(shield()?.stack, 7)
   assert.equal(pet.currentHp, 7)
+  await round('switch')
+  assert.equal(pet.currentHp, 7)
+  assert.equal(has(a.activePet, mark('xueyi')), false)
+  await round('switch')
+  assert.equal(a.activePet, pet)
+  assert.equal(shield()?.id, shieldId)
+  assert.equal(shield()?.stack, 7)
   const hits = strikesOn(battle, pet)
   b.currentRage = 100
   await round(undefined, 'skill_lizhua')

@@ -38,6 +38,7 @@
   config:
     isShield: true
     persistent: true
+    keepOnSwitchOut: true
     stackable: true
     maxStacks: 2147483647
     stackStrategy: replace
