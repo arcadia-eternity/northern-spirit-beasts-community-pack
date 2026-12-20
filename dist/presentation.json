@@ -3024,7 +3024,7 @@
         },
         "skill_tiancaojianglin": {
           "name": "天草降临",
-          "description": "必中 恢复自身当前体力的50%"
+          "description": "<guaranteedHit>必中</guaranteedHit> 恢复自身当前体力的50%"
         },
         "skill_shengmingfusu": {
           "name": "生命复苏",
@@ -3040,7 +3040,7 @@
         },
         "skill_shenmu": {
           "name": "神目",
-          "description": "必中 造成伤害不低于200点"
+          "description": "<guaranteedHit>必中</guaranteedHit> 造成伤害不低于200点"
         },
         "skill_paiji": {
           "name": "拍击",
@@ -3092,7 +3092,7 @@
         },
         "skill_haitianyise": {
           "name": "海天一色",
-          "description": "必中 使自身获得异常免疫"
+          "description": "<guaranteedHit>必中</guaranteedHit> 使自身获得异常免疫"
         },
         "skill_xuemaipenzhang": {
           "name": "血脉喷张",
@@ -3108,7 +3108,7 @@
         },
         "skill_shenmai": {
           "name": "神脉",
-          "description": "必中 造成伤害不低于200点"
+          "description": "<guaranteedHit>必中</guaranteedHit> 造成伤害不低于200点"
         },
         "skill_tupo": {
           "name": "突破",
@@ -3160,7 +3160,7 @@
         },
         "skill_fenhuotianqu": {
           "name": "焚火天躯",
-          "description": "必中 附加自身存储怒气的伤害"
+          "description": "<guaranteedHit>必中</guaranteedHit> 附加自身存储怒气的伤害"
         },
         "skill_huanyingchilian": {
           "name": "幻影赤炼",
@@ -3176,7 +3176,7 @@
         },
         "skill_shenhuan": {
           "name": "神幻",
-          "description": "必中 造成伤害不低于200点"
+          "description": "<guaranteedHit>必中</guaranteedHit> 造成伤害不低于200点"
         },
         "skill_pusha": {
           "name": "扑杀",
@@ -3228,7 +3228,7 @@
         },
         "skill_tianhandidong": {
           "name": "天寒地冻",
-          "description": "使对手获得天寒地冻"
+          "description": "<guaranteedHit>必中</guaranteedHit> 使对手获得天寒地冻"
         },
         "skill_qinlingjuexing": {
           "name": "沁灵觉醒",
@@ -3244,7 +3244,7 @@
         },
         "skill_shenqin": {
           "name": "神沁",
-          "description": "必中 造成伤害不低于200点"
+          "description": "<guaranteedHit>必中</guaranteedHit> 造成伤害不低于200点"
         },
         "skill_zhongquan": {
           "name": "重拳",
@@ -3296,7 +3296,7 @@
         },
         "skill_shapubaimuzang": {
           "name": "沙瀑百墓葬",
-          "description": "必中 使自身获得送葬"
+          "description": "<guaranteedHit>必中</guaranteedHit> 使自身获得送葬"
         },
         "skill_buhuoshahun": {
           "name": "捕获沙魂",
@@ -3312,7 +3312,7 @@
         },
         "skill_shenzhao": {
           "name": "神爪",
-          "description": "必中 造成伤害不低于200点"
+          "description": "<guaranteedHit>必中</guaranteedHit> 造成伤害不低于200点"
         },
         "skill_yingjiao": {
           "name": "硬角",
@@ -3364,7 +3364,7 @@
         },
         "skill_shanbengdilie": {
           "name": "山崩地裂",
-          "description": "必中 使自身获得月灵护甲"
+          "description": "<guaranteedHit>必中</guaranteedHit> 使自身获得月灵护甲"
         },
         "skill_juedituxi": {
           "name": "掘地突袭",
@@ -3380,7 +3380,7 @@
         },
         "skill_shenyue": {
           "name": "神月",
-          "description": "必中 造成伤害不低于200点"
+          "description": "<guaranteedHit>必中</guaranteedHit> 造成伤害不低于200点"
         },
         "skill_jianjiao": {
           "name": "尖角",
@@ -3432,7 +3432,7 @@
         },
         "skill_qicaishenghongbo": {
           "name": "七彩圣虹波",
-          "description": "必中 使对手沉默"
+          "description": "<guaranteedHit>必中</guaranteedHit> 使对手沉默"
         },
         "skill_lingjue": {
           "name": "灵觉",
@@ -3448,7 +3448,7 @@
         },
         "skill_shenyi": {
           "name": "神翼",
-          "description": "造成伤害不低于200点"
+          "description": "<guaranteedHit>必中</guaranteedHit> 造成伤害不低于200点"
         }
       },
       "species": {

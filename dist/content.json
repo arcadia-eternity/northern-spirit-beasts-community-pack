@@ -3063,6 +3063,7 @@
         "power": 200,
         "rage": 100,
         "accuracy": 100,
+        "sureHit": true,
         "behaviors": [
           {
             "useId": "minimum-200-direct-damage",
@@ -3178,6 +3179,7 @@
         "power": 175,
         "rage": 100,
         "accuracy": 100,
+        "sureHit": true,
         "behaviors": [
           {
             "useId": "apply-next-skill-priority-penalty",
