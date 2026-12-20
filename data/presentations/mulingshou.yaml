@@ -13,16 +13,12 @@
   target:
     kind: marks
     id: mark_ability_muling
-  icon:
-    namespace: base
-    id: mark:default-ability
+  icon: feature-icon-1147
 - id: mark_emblem_fusu
   target:
     kind: marks
     id: mark_emblem_fusu
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-300137
 - id: mark_shengmingfusu
   target:
     kind: marks

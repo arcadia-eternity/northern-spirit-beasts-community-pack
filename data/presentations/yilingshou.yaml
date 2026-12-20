@@ -13,16 +13,12 @@
   target:
     kind: marks
     id: mark_ability_xueyi
-  icon:
-    namespace: base
-    id: mark:default-ability
+  icon: feature-icon-1153
 - id: mark_emblem_kongyu
   target:
     kind: marks
     id: mark_emblem_kongyu
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-300153
 - id: mark_tengfei
   target:
     kind: marks

@@ -13,16 +13,12 @@
   target:
     kind: marks
     id: mark_ability_linghuan
-  icon:
-    namespace: base
-    id: mark:default-ability
+  icon: feature-icon-1149
 - id: mark_emblem_liehuo
   target:
     kind: marks
     id: mark_emblem_liehuo
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-300149
 - id: mark_jihuo
   target:
     kind: marks

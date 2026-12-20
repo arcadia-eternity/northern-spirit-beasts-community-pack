@@ -13,16 +13,12 @@
   target:
     kind: marks
     id: mark_ability_lingqin
-  icon:
-    namespace: base
-    id: mark:default-ability
+  icon: feature-icon-1150
 - id: mark_emblem_hanshuang
   target:
     kind: marks
     id: mark_emblem_hanshuang
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-300150
 - id: mark_hanshuanglingyu
   target:
     kind: marks

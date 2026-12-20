@@ -13,16 +13,12 @@
   target:
     kind: marks
     id: mark_ability_lingyue
-  icon:
-    namespace: base
-    id: mark:default-ability
+  icon: feature-icon-1152
 - id: mark_emblem_didun
   target:
     kind: marks
     id: mark_emblem_didun
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-300152
 - id: mark_nuyi
   target:
     kind: marks

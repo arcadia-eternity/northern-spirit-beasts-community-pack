@@ -13,16 +13,12 @@
   target:
     kind: marks
     id: mark_ability_lingzhao
-  icon:
-    namespace: base
-    id: mark:default-ability
+  icon: feature-icon-1151
 - id: mark_emblem_shamo
   target:
     kind: marks
     id: mark_emblem_shamo
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-300151
 - id: mark_shazhou
   target:
     kind: marks

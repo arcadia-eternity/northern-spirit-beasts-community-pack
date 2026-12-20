@@ -13,16 +13,12 @@
   target:
     kind: marks
     id: mark_ability_lingmai
-  icon:
-    namespace: base
-    id: mark:default-ability
+  icon: feature-icon-1148
 - id: mark_emblem_chaoxi
   target:
     kind: marks
     id: mark_emblem_chaoxi
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-300148
 - id: mark_xueyi
   target:
     kind: marks
