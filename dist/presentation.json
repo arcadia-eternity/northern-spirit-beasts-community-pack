@@ -63,6 +63,7 @@
         "kind": "marks",
         "id": "mark_bumielieyan"
       },
+      "shieldColor": "#FF4627",
       "icon": "icon-3514"
     },
     {
@@ -367,6 +368,7 @@
         "kind": "marks",
         "id": "mark_xueyi"
       },
+      "shieldColor": "#24458C",
       "icon": "icon-3468"
     },
     {
