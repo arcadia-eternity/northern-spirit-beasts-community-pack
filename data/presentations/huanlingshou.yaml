@@ -28,6 +28,7 @@
   target:
     kind: marks
     id: mark_bumielieyan
+  shieldColor: '#FF4627'
   icon: icon-3514
 - id: mark_tisu
   target:
