@@ -2796,11 +2796,11 @@
         },
         "mark_jinghuahuti": {
           "name": "精华护体",
-          "description": "前3回合<damage>受到物攻伤害减半</damage> 后2回合<damage>受到特攻伤害减半</damage>"
+          "description": "前3回合<damage>受到物攻伤害减半</damage> 后2回合<damage>受到特攻伤害减半</damage>。换场保留"
         },
         "mark_yichangfankui": {
           "name": "异常反馈",
-          "description": "行动成功时复制自身<status>异常</status>给对手"
+          "description": "行动成功时复制自身<status>异常</status>给对手。换场保留"
         },
         "mark_fusulingyu": {
           "name": "复苏领域",
@@ -2832,7 +2832,7 @@
         },
         "mark_jihuo": {
           "name": "疾火",
-          "description": "每回合<rage>恢复10点怒气</rage>"
+          "description": "每回合<rage>恢复10点怒气</rage>。换场保留"
         },
         "mark_bumielieyan": {
           "name": "不灭烈焰",
@@ -2872,7 +2872,7 @@
         },
         "mark_shuangling": {
           "name": "霜灵",
-          "description": "5回合免疫<status>异常</status> 所有技能<guaranteedHit>必中</guaranteedHit>"
+          "description": "5回合免疫<status>异常</status> 所有技能<guaranteedHit>必中</guaranteedHit>。换场保留"
         },
         "mark_xuemaidongjie": {
           "name": "血脉冻结",
@@ -2896,7 +2896,7 @@
         },
         "mark_shabaotunshi": {
           "name": "沙暴吞噬",
-          "description": "每层使下一次攻击<damage>造成伤害提高10%</damage>"
+          "description": "每层使下一次攻击<damage>造成伤害提高10%</damage>。换场保留"
         },
         "mark_songzang": {
           "name": "送葬",
@@ -2904,7 +2904,7 @@
         },
         "mark_shapo": {
           "name": "沙魄",
-          "description": "下一个技能<guaranteedHit>必中</guaranteedHit>且攻击技<buff>必定造成暴击</buff>"
+          "description": "下一个技能<guaranteedHit>必中</guaranteedHit>且攻击技<buff>必定造成暴击</buff>。换场保留"
         },
         "mark_fazhou": {
           "name": "法咒",
@@ -2928,7 +2928,7 @@
         },
         "mark_diyuehujia": {
           "name": "地月护甲",
-          "description": "每回合<shield>吸收65点伤害</shield>"
+          "description": "每回合<shield>吸收65点伤害</shield>。换场保留"
         },
         "mark_dixian": {
           "name": "地陷",

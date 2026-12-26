@@ -3909,6 +3909,7 @@
         "id": "mark_diyuehujia",
         "config": {
           "persistent": false,
+          "keepOnSwitchOut": true,
           "duration": 3,
           "durationClock": {
             "kind": "globalRound"
@@ -4185,6 +4186,7 @@
         "config": {
           "duration": 3,
           "persistent": false,
+          "keepOnSwitchOut": true,
           "stackStrategy": "refresh"
         },
         "effect": [
@@ -4196,6 +4198,7 @@
         "config": {
           "duration": 5,
           "persistent": false,
+          "keepOnSwitchOut": true,
           "stackable": true,
           "maxStacks": 1,
           "stackStrategy": "refresh"
@@ -4347,6 +4350,7 @@
         "id": "mark_shabaotunshi",
         "config": {
           "persistent": true,
+          "keepOnSwitchOut": true,
           "stackable": true,
           "maxStacks": 2147483647,
           "defaultStacks": 1,
@@ -4388,7 +4392,8 @@
       {
         "id": "mark_shapo",
         "config": {
-          "persistent": true
+          "persistent": true,
+          "keepOnSwitchOut": true
         },
         "behaviors": [
           {
@@ -4468,6 +4473,7 @@
         "id": "mark_shuangling",
         "config": {
           "persistent": false,
+          "keepOnSwitchOut": true,
           "duration": 5,
           "durationClock": {
             "kind": "globalRound"
@@ -4622,6 +4628,7 @@
         "config": {
           "duration": 5,
           "persistent": false,
+          "keepOnSwitchOut": true,
           "stackable": true,
           "maxStacks": 1,
           "stackStrategy": "refresh"
