@@ -105,11 +105,11 @@ export class RagePerAltitude {
       id: content.id('restore-5-rage-per-altitude'),
       sourceKind: 'skill',
       triggers: [T.OnHit],
-      operations: [{ operation: 'addRage', target: 'selfPlayer' }],
+      operations: [{ operation: 'addRage', target: 'self' }],
       markRelations: [{ operation: 'check', target: 'self', markId: content.id('mark_shengkong') }],
       apply(ctx) {
         const layers = altitude(ctx.parent.pet, content)
-        if (layers && conditions.selfUsesSkill(ctx)) ops.addRage(5 * layers)(ctx, [ctx.parent.origin])
+        if (layers && conditions.selfUsesSkill(ctx)) ops.addRage(5 * layers)(ctx, [ctx.parent.pet])
       },
     })
   }

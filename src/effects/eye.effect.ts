@@ -282,13 +282,13 @@ export class ExchangeHealthForRage {
       parameters: { damage, rageGain },
       operations: [
         { operation: 'dealDamage', target: 'self', parameters: { damage } },
-        { operation: 'addRage', target: 'selfPlayer', parameters: { rageGain } },
+        { operation: 'addRage', target: 'self', parameters: { rageGain } },
       ],
       apply(ctx) {
         const pet = ctx.parent.pet
         if (conditions.selfUsesSkill(ctx) && pet.currentHp * 2 > pet.stat.maxHp) {
           ops.dealDamage(damage)(ctx, [pet])
-          ops.addRage(rageGain)(ctx, [ctx.parent.origin])
+          ops.addRage(rageGain)(ctx, [ctx.parent.pet])
         }
       },
     })

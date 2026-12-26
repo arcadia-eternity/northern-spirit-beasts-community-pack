@@ -77,7 +77,7 @@ export class GainRageAgainstWeakened {
       triggers: [T.OnHit],
       markRelations: [{ operation: 'check', target: 'skillTarget', markId: drops }],
       when: ctx => Boolean(conditions.selfUsesSkill(ctx) && stages(ctx.parent.actualTarget, 'down') > 0),
-      apply: targets.selfPlayer.apply(ops.addRage(30)),
+      apply: targets.ownerPet.apply(ops.addRage(30)),
     })
   }
 }

@@ -14,6 +14,7 @@ import {
   type NativeEffectContext as Frame,
   type Pet,
 } from '@arcadia-eternity/content-sdk'
+import { rageCap } from './rage'
 
 function localMark(content: EffectModuleContext, name: string) {
   const mark = content.marks.get(content.id(name) as baseMarkId)
@@ -160,12 +161,13 @@ export class FillRageAtOneHp {
       id: id('fill-rage-at-one-hp'),
       sourceKind: 'petMark',
       triggers: [T.OnDamage, T.OnRemoveMark, T.OnOwnerSwitchIn, T.OnBattleStart, T.AfterSkillHits, T.TurnEnd],
-      operations: [{ operation: 'addRage', target: 'selfPlayer' }],
+      operations: [{ operation: 'addRage', target: 'self' }],
       apply(ctx) {
         if (!conditions.ownerIsActive(ctx)) return
         const pet = ctx.read(targets.ownerPet.first())
-        if (pet?.currentHp === 1 && pet.owner && pet.owner.currentRage < pet.owner.maxRage)
-          ops.addRage(pet.owner.maxRage - pet.owner.currentRage)(ctx, [pet.owner])
+        if (pet?.currentHp !== 1) return
+        const missing = rageCap(pet) - pet.currentRage
+        if (missing > 0) ops.addRage(missing)(ctx, [pet])
       },
     })
   }
@@ -281,16 +283,16 @@ export class FillRagePayActualGain {
       sourceKind: 'skill',
       triggers: [T.OnHit],
       operations: [
-        { operation: 'addRage', target: 'selfPlayer' },
+        { operation: 'addRage', target: 'self' },
         { operation: 'dealDamage', target: 'self' },
       ],
       apply(ctx) {
         if (!conditions.selfUsesSkill(ctx)) return
-        const player = ctx.parent.origin
-        const before = player.currentRage
-        ops.addRage(player.maxRage - before)(ctx, [player])
-        const gained = player.currentRage - before
-        if (gained > 0) ops.dealDamage(gained)(ctx, [ctx.parent.pet])
+        const pet = ctx.parent.pet
+        const before = pet.currentRage
+        ops.addRage(rageCap(pet) - before)(ctx, [pet])
+        const gained = pet.currentRage - before
+        if (gained > 0) ops.dealDamage(gained)(ctx, [pet])
       },
     })
   }

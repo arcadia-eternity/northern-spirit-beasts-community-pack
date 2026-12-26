@@ -14,6 +14,7 @@ import {
   contexts,
   numberParam,
 } from '@arcadia-eternity/content-sdk'
+import { rageCap } from './rage'
 
 function localMark(content: EffectModuleContext, id: string): BaseMark {
   const mark = content.marks.get(content.id(id) as baseMarkId)
@@ -41,9 +42,9 @@ export class RageReserve {
       operations: [
         'modifyRage',
         { operation: 'addMark', target: 'self' },
-        { operation: 'addRage', target: 'selfPlayer' },
+        { operation: 'addRage', target: 'self' },
         { operation: 'consumeStacks', target: 'self' },
-        { operation: 'setRage', target: 'selfPlayer' },
+        { operation: 'setRage', target: 'self' },
         { operation: 'removeMark', target: 'self' },
       ],
       markRelations: [
@@ -69,12 +70,13 @@ export class RageReserve {
   static store(ctx: Frame<T.OnRageGain>, content: EffectModuleContext) {
     if (!conditions.ownerIsActive(ctx) || !conditions.ownerReceivesRage(ctx)) return
     const event = ctx.parent
-    if (event.target.currentRage < event.target.maxRage) return
+    const pet = ctx.read(targets.ownerPet.first())
+    if (!pet || pet.currentRage < rageCap(pet)) return
     const [percent, delta] = event.modified
     const requested = Math.floor((event.value * (100 + percent)) / 100 + delta)
     // SDK 6 exposes the applied change and numeric modifiers. The base gain limiter
     // reads its cap from the owning mark's stack, including when the gauge is full.
-    const cap = event.target.activePet.marks.reduce(
+    const cap = pet.marks.reduce(
       (smallest, mark) =>
         mark.isActive && !mark.isSuppressed && mark.effects.some(effect => effect.id === 'effect_mark_limit_rage_gain')
           ? Math.min(smallest, mark.stack)
@@ -83,9 +85,7 @@ export class RageReserve {
     )
     const overflow = Math.min(requested, cap) - event.rageChangeResult
     if (overflow > 0)
-      ops.addMark(localMark(content, 'mark_chucunnuqi'), { stack: Math.min(100, overflow) })(ctx, [
-        event.target.activePet,
-      ])
+      ops.addMark(localMark(content, 'mark_chucunnuqi'), { stack: Math.min(100, overflow) })(ctx, [pet])
   }
 
   static restore(ctx: Frame<T.OnRageLoss>, content: EffectModuleContext) {
@@ -95,18 +95,20 @@ export class RageReserve {
       if (owner && 'switchOutPet' in event.parent && event.parent.switchOutPet === owner) {
         const amount = ctx.getEffectState(passingRage)
         ctx.ops.setEffectState(passingRage, 0)
-        if (amount > 0) ops.addRage(amount)(ctx, [event.target])
+        if (amount > 0) ops.addRage(amount)(ctx, [event.parent.switchInPet])
       }
       return
     }
     if (!conditions.ownerIsActive(ctx) || !conditions.ownerReceivesRage(ctx)) return
-    const reserve = storedRage(event.target.activePet, content)
+    const pet = ctx.read(targets.ownerPet.first())
+    if (!pet) return
+    const reserve = storedRage(pet, content)
     if (!reserve) return
-    const amount = Math.min(event.target.maxRage - event.target.currentRage, reserve.stack)
+    const amount = Math.min(rageCap(pet) - pet.currentRage, reserve.stack)
     if (amount > 0) {
       ops.consumeStacks(amount)(ctx, [reserve])
       // Moving existing points back to the main gauge must not generate another doubled gain.
-      ops.setRage(event.target.currentRage + amount)(ctx, [event.target])
+      ops.setRage(pet.currentRage + amount)(ctx, [pet])
     }
   }
 
@@ -126,7 +128,7 @@ export class RagePower {
       id: content.id('effect_skill_add_power_50_if_rage_above_50'),
       sourceKind: 'skill',
       triggers: [T.BeforeUseSkillCheck],
-      when: ctx => conditions.selfUsesSkill(ctx) && ctx.parent.origin.currentRage > 50,
+      when: ctx => conditions.selfUsesSkill(ctx) && ctx.parent.pet.currentRage > 50,
       apply: contexts.skillUse.apply(ops.addPower(50)),
     })
   }
