@@ -248,7 +248,7 @@ export class CaptureDefeatedSoul {
       markRelations: [{ operation: 'add', target: 'self', markId: content.id('mark_shapo') }],
       apply(ctx) {
         const skill = ctx.read(targets.sourceSkill.first())
-        if (skill && ctx.parent.skill === skill && ctx.parent.killer && ctx.parent.target !== ctx.parent.killer)
+        if (skill && ctx.parent.skill === skill && ctx.parent.killer && ctx.parent.target.owner !== ctx.parent.killer.owner)
           ops.addMark(mark(content, 'mark_shapo'))(ctx, [ctx.parent.killer])
       },
     })
