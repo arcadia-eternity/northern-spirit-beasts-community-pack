@@ -1,3 +1,4 @@
+import { boosts, drops } from './stat-stages'
 import {
   defineCodeEffect,
   numberParam,
@@ -34,6 +35,7 @@ export class FreezeBoostedTarget {
       triggers: [T.OnHit],
       operations: [{ operation: 'addMark', target: 'skillTarget', parameters: { triggerChance: chance } }],
       markRelations: [
+        { operation: 'check', target: 'skillTarget', markId: boosts },
         { operation: 'add', target: 'skillTarget', markId: 'mark_bingdong', parameters: { probability: chance } },
       ],
       apply(ctx) {
@@ -186,6 +188,7 @@ export class RecoverFromWeakening {
       id: content.id('clear-negative-stages-and-heal-seven-percent-per-level'),
       sourceKind: 'skill',
       triggers: [T.BeforeHit],
+      markRelations: [{ operation: 'check', target: 'self', markId: drops }],
       operations: [
         { operation: 'clearStatStages', target: 'self' },
         { operation: 'heal', target: 'self' },
@@ -264,6 +267,7 @@ export class FreezeImmunity {
       id: content.id('block-freeze'),
       sourceKind: 'petMark',
       triggers: [T.OnBeforeAddMark],
+      markRelations: [{ operation: 'check', target: 'self', markId: 'mark_bingdong' }],
       operations: ['disableContext'],
       apply(ctx) {
         if (conditions.ownerReceivesMark(ctx) && ctx.parent.baseMark.id === 'mark_bingdong')

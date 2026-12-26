@@ -1,3 +1,4 @@
+import { boosts, drops } from './stat-stages'
 import {
   defineCodeEffect,
   numberParam,
@@ -74,6 +75,7 @@ export class GainRageAgainstWeakened {
       id: content.id('effect_skill_gain_30_rage_if_target_has_stat_drop'),
       sourceKind: 'skill',
       triggers: [T.OnHit],
+      markRelations: [{ operation: 'check', target: 'skillTarget', markId: drops }],
       when: ctx => Boolean(conditions.selfUsesSkill(ctx) && stages(ctx.parent.actualTarget, 'down') > 0),
       apply: targets.selfPlayer.apply(ops.addRage(30)),
     })
@@ -87,6 +89,7 @@ export class CritPerTargetBoost {
       id: content.id('effect_skill_add_20_crit_rate_per_target_boost_stage'),
       sourceKind: 'skill',
       triggers: [T.AfterUseSkillCheck],
+      markRelations: [{ operation: 'check', target: 'skillTarget', markId: boosts }],
       operations: ['addCritRate'],
       apply(ctx) {
         if (conditions.selfUsesSkill(ctx))
@@ -160,7 +163,10 @@ export class ConvertWeaknessToDamage {
         { operation: 'clearStatStages', target: 'self' },
         { operation: 'addMark', target: 'self' },
       ],
-      markRelations: [{ operation: 'add', target: 'self', markId: content.id('mark_shabaotunshi') }],
+      markRelations: [
+        { operation: 'check', target: 'self', markId: drops },
+        { operation: 'add', target: 'self', markId: content.id('mark_shabaotunshi') },
+      ],
       apply(ctx) {
         if (!conditions.selfUsesSkill(ctx)) return
         const pet = ctx.parent.pet

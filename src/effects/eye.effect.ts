@@ -166,7 +166,10 @@ export class GrantRecoveryField {
       sourceKind: 'petMark',
       triggers: [T.OnBattleStart, T.OnOwnerSwitchIn],
       operations: [{ operation: 'addMark', target: 'self' }],
-      markRelations: [{ operation: 'add', target: 'self', markId: content.id('mark_fusulingyu') }],
+      markRelations: [
+        { operation: 'check', target: 'self', markId: content.id('mark_fusulingyu') },
+        { operation: 'add', target: 'self', markId: content.id('mark_fusulingyu') },
+      ],
       apply(ctx) {
         const pet = ctx.read(targets.ownerPet.first())
         const field = prototype(content, 'mark_fusulingyu')

@@ -1,3 +1,4 @@
+import { combatStats, boosts, drops } from './stat-stages'
 import {
   conditions,
   damagePoints,
@@ -71,6 +72,7 @@ export class DamageAgainstWeakened {
       id: content.id('increase-damage-against-weakened-target'),
       sourceKind: 'skill',
       triggers: [T.OnBeforeCalculateDamage],
+      markRelations: [{ operation: 'check', target: 'skillTarget', markId: drops }],
       parameters: { damagePercent },
       operations: [{ operation: 'modifyDamage', parameters: { damagePercent } }],
       apply(ctx) {
@@ -238,8 +240,7 @@ export class StrongBleed {
   }
 }
 
-const stats = ['atk', 'def', 'spa', 'spd', 'spe'] as const
-function stageOf(pet: Pet, stat: (typeof stats)[number]) {
+function stageOf(pet: Pet, stat: (typeof combatStats)[number]) {
   const prefix = 'stat_stage_' + stat
   return pet.marks.reduce(
     (sum, m) =>
@@ -257,12 +258,18 @@ export class SacrificeForWeakening {
       id: content.id('sacrifice-hp-to-weaken-highest-two-stats'),
       sourceKind: 'skill',
       triggers: [T.BeforeHit],
-      operations: ['assign', { operation: 'changeStatStage', target: 'skillTarget' }],
+      markRelations: [{ operation: 'check', target: 'skillTarget', markId: [...boosts, ...drops] }],
+      operations: [
+        'assign',
+        ...combatStats.map(
+          stat => ({ operation: 'changeStatStage', target: 'skillTarget', stat, direction: 'down' }) as const,
+        ),
+      ],
       apply(ctx) {
         const { pet, actualTarget: target } = ctx.parent
         if (!target || !conditions.selfUsesSkill(ctx) || pet.currentHp * 5 < pet.stat.maxHp) return
         const targetStat = selectFrom([target]).first()
-        const highest = stats
+        const highest = combatStats
           .map(stat => ({ stat, value: ctx.read(targetStat.attribute(stat)) ?? 0 }))
           .sort((a, b) => b.value - a.value)
           .slice(0, 2)
@@ -304,7 +311,10 @@ export class GrantEarthShieldField {
       sourceKind: 'petMark',
       triggers: [T.OnBattleStart, T.OnOwnerSwitchIn],
       operations: [{ operation: 'addMark', target: 'self' }],
-      markRelations: [{ operation: 'add', target: 'self', markId: content.id('mark_didunlingyu') }],
+      markRelations: [
+        { operation: 'check', target: 'self', markId: content.id('mark_didunlingyu') },
+        { operation: 'add', target: 'self', markId: content.id('mark_didunlingyu') },
+      ],
       apply(ctx) {
         if (!conditions.ownerIsActive(ctx)) return
         const field = markPrototype(content, 'mark_didunlingyu')

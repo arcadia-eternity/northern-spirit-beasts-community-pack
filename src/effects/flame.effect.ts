@@ -41,12 +41,13 @@ export class RageReserve {
       operations: [
         'modifyRage',
         { operation: 'addMark', target: 'self' },
-        'addRage',
+        { operation: 'addRage', target: 'selfPlayer' },
         { operation: 'consumeStacks', target: 'self' },
-        'setRage',
+        { operation: 'setRage', target: 'selfPlayer' },
         { operation: 'removeMark', target: 'self' },
       ],
       markRelations: [
+        { operation: 'check', target: 'self', markId: content.id('mark_chucunnuqi') },
         { operation: 'add', target: 'self', markId: content.id('mark_chucunnuqi') },
         { operation: 'consume', target: 'self', markId: content.id('mark_chucunnuqi') },
         { operation: 'remove', target: 'self', markId: content.id('mark_chucunnuqi') },
@@ -144,6 +145,7 @@ export class StoredRageDamage {
       id: content.id('effect_skill_add_damage_equal_to_stored_rage_before_payment'),
       sourceKind: 'skill',
       triggers: [T.BeforeUseSkillCheck, T.OnBeforeCalculateDamage],
+      markRelations: [{ operation: 'check', target: 'self', markId: content.id('mark_chucunnuqi') }],
       operations: ['modifyDamage'],
       apply(ctx) {
         if (ctx.trigger === T.BeforeUseSkillCheck) return StoredRageDamage.capture(ctx, content)
