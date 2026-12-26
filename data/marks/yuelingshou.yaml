@@ -48,6 +48,7 @@
 - id: mark_diyuehujia
   config:
     persistent: false
+    keepOnSwitchOut: true
     duration: 3
     durationClock:
       kind: globalRound

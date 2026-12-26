@@ -41,6 +41,7 @@
 - id: mark_shabaotunshi
   config:
     persistent: true
+    keepOnSwitchOut: true
     stackable: true
     maxStacks: 2147483647
     defaultStacks: 1
@@ -69,6 +70,7 @@
 - id: mark_shapo
   config:
     persistent: true
+    keepOnSwitchOut: true
   behaviors:
   - useId: effect_mark_sure_hit_and_attack_crit_next_skill
     definitionId:

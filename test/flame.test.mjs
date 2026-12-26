@@ -73,6 +73,22 @@ test('不灭烈焰重复施放刷新150点护盾 护盾击破后双防保留', a
   assert.equal(a.currentRage, 100)
 })
 
+test('疾火随原精灵保留，后备时不给队友回怒，换回后继续生效', async t => {
+  const { a, round } = await scenario(t, 303, ['jihuozhisu'], { bench: true })
+  const owner = a.activePet
+  a.currentRage = 15
+  await round('jihuozhisu')
+  a.currentRage = 0
+  await round('switch')
+  assert.ok(has(owner, mark('jihuo')))
+  assert.equal(has(a.activePet, mark('jihuo')), false)
+  assert.equal(a.currentRage, 15)
+  a.currentRage = 0
+  await round('switch')
+  assert.equal(a.activePet, owner)
+  assert.equal(a.currentRage, 50)
+})
+
 test('疾火按三回合回怒 结束后只剩普通回合回怒', async t => {
   const { a, round } = await scenario(t, 303, ['jihuozhisu'])
   a.currentRage = 15

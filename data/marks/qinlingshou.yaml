@@ -52,6 +52,7 @@
 - id: mark_shuangling
   config:
     persistent: false
+    keepOnSwitchOut: true
     duration: 5
     durationClock:
       kind: globalRound

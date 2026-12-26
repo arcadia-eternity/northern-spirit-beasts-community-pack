@@ -32,6 +32,7 @@
   config:
     duration: 3
     persistent: false
+    keepOnSwitchOut: true
     stackStrategy: refresh
   effect:
   - effect_mark_add_rage_10_per_turn
