@@ -1,15 +1,8 @@
 import assert from 'node:assert/strict'
 import { after, before, test } from 'node:test'
-import { resolve } from 'node:path'
-import { pathToFileURL } from 'node:url'
-
-// The pinned singles SDK cannot run doubles. Set ARCADIA_WORKSPACE to a built Arcadia checkout.
-const root = process.env.ARCADIA_WORKSPACE
-const load = (pkg, entry, specifier) =>
-  import(root ? pathToFileURL(resolve(root, 'packages', pkg, 'dist', entry + '.js')) : '@arcadia-eternity/' + specifier)
-const { prepareContentPack, setGlobalLogger } = await load('content-dev', 'testing', 'content-sdk/testing')
-const { prepareSandboxContent } = await load('battle', 'sandbox-effects', 'battle/sandbox/effects')
-const {
+import { prepareContentPack, setGlobalLogger } from '@arcadia-eternity/content-sdk/testing'
+import { prepareSandboxContent } from '@arcadia-eternity/battle/sandbox/effects'
+import {
   BattleStartPhase,
   TurnContext,
   UseSkillContext,
@@ -20,7 +13,8 @@ const {
   changeRage,
   SwitchPetPhase,
   SwitchPetContext,
-} = await load('battle', 'engine', 'battle/engine')
+} from '@arcadia-eternity/battle/engine'
+
 const ns = 'northern-spirit-beasts-community:'
 let project, sandbox
 before(async () => {
@@ -69,7 +63,7 @@ function setup(t, { move, mark, holder = 'rear' } = {}) {
     sandbox.endSession()
     assert.deepEqual(failures, [])
   })
-  assert.equal(battle.format, 'doubles', 'Use a doubles-capable engine via ARCADIA_WORKSPACE')
+  assert.equal(battle.format, 'doubles', 'Expected a doubles battle')
   const [front, rear, reserve] = a.team
   const [target, partner] = b.team
   const turn = new TurnContext(battle)
